@@ -3,8 +3,8 @@ url: /blog/cost-of-british-education/
 url_pair: /ru/blog/stoimost-obrazovaniya-v-britanii/
 lang: en
 page_type: article
-title: Cost of British Education: School and University | ALBION Oxford
-description: What a private school and a university cost in the UK for a family abroad: termly fees, course fees, living costs and what the figures leave out.
+title: "Cost of British Education: School and University | ALBION Oxford"
+description: "What a private school and a university cost in the UK for a family abroad: termly fees, course fees, living costs and what the figures leave out."
 publish: true
 ---
 

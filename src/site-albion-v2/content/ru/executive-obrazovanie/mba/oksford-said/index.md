@@ -3,8 +3,8 @@ url: /ru/executive-obrazovanie/mba/oksford-said/
 url_pair: /executive-education/mba/oxford-said/
 lang: ru
 page_type: money
-title: MBA Оксфорд Saïd: подача, эссе, интервью — ALBION Oxford
-description: Сопровождение заявки на MBA в Saïd Business School Оксфорда: профиль, позиционирование, эссе, рекомендации, интервью. 10+ клиентов окончили программы Saïd.
+title: "MBA Оксфорд Saïd: подача, эссе, интервью — ALBION Oxford"
+description: "Сопровождение заявки на MBA в Saïd Business School Оксфорда: профиль, позиционирование, эссе, рекомендации, интервью. 10+ клиентов окончили программы Saïd."
 publish: true
 ---
 

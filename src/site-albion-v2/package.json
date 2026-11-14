@@ -11,7 +11,8 @@
     "check:tutors": "node scripts/build-tutors.mjs --check",
     "import:tutors": "node scripts/import-tutors-csv.mjs",
     "prebuild": "node scripts/build-content.mjs && node scripts/build-tutors.mjs",
-    "postbuild": "node scripts/prefix-build.mjs"
+    "postbuild": "node scripts/prefix-build.mjs",
+    "cms": "tinacms dev -c \"node scripts/dev-cms.mjs\""
   },
   "dependencies": {
     "dotenv": "17.3.1",
@@ -23,6 +24,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.1.17",
+    "@tinacms/cli": "^4.0.5",
     "@types/node": "22.19.15",
     "@types/pg": "8.18.0",
     "@types/react": "19.2.14",
@@ -30,8 +32,10 @@
     "drizzle-kit": "0.31.10",
     "eslint": "9.39.4",
     "eslint-config-next": "16.2.6",
+    "js-yaml": "^4.1.0",
     "postcss": "8.5.8",
     "tailwindcss": "4.1.17",
+    "tinacms": "^3.15.2",
     "typescript": "5.9.3"
   }
 }

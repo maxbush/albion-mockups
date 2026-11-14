@@ -4,7 +4,7 @@ url_pair: /university-admissions/usa/
 lang: ru
 page_type: service
 title: Поступление в американские университеты — ALBION Oxford
-description: Лига Плюща и другие университеты США: выбор вузов, стратегия подачи, личные эссе, SAT, GMAT и GRE с тьюторами ALBION. Первый шаг — анкета.
+description: "Лига Плюща и другие университеты США: выбор вузов, стратегия подачи, личные эссе, SAT, GMAT и GRE с тьюторами ALBION. Первый шаг — анкета."
 publish: true
 ---
 

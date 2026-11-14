@@ -4,7 +4,7 @@ url_pair: /private-schools/day-schools/
 lang: ru
 page_type: money
 title: Частные дневные школы Лондона и UK — ALBION Oxford
-description: Дневные школы Лондона и Великобритании: prep и senior, точки входа 7+, 8+, 11+, география, честная стоимость. Подбор и поступление ведёт одна команда ALBION.
+description: "Дневные школы Лондона и Великобритании: prep и senior, точки входа 7+, 8+, 11+, география, честная стоимость. Подбор и поступление ведёт одна команда ALBION."
 publish: true
 ---
 

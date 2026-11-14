@@ -3,8 +3,8 @@ url: /about/mission/
 url_pair: /ru/o-kompanii/missiya/
 lang: en
 page_type: trust
-title: ALBION Mission: Independent Education Advice | ALBION Oxford
-description: Why ALBION exists and what guides its advice on British schools and universities: no commission from schools, a fallback before every application, honest limits.
+title: "ALBION Mission: Independent Education Advice | ALBION Oxford"
+description: "Why ALBION exists and what guides its advice on British schools and universities: no commission from schools, a fallback before every application, honest limits."
 publish: true
 ---
 

@@ -7,6 +7,7 @@ import { crumbsFor, pageByUrl, siloOf, type Block, type ContentPageData } from "
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { CONTACT, REVIEW_LINKS } from "@/lib/site";
 import { TUTOR_BLOCKS } from "@/lib/tutors";
+import TinaEditBridge from "@cms-bridge";
 
 const strip = (s: string) => s.replace(/<[^>]+>/g, "");
 
@@ -159,6 +160,7 @@ export default function ContentPage({ page }: { page: ContentPageData }) {
 
   return (
     <>
+      <TinaEditBridge file={page.file} />
       <JsonLd page={page} />
       <PageBand
         crumbs={crumbs}

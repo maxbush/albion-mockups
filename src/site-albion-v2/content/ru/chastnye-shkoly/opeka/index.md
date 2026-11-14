@@ -3,8 +3,8 @@ url: /ru/chastnye-shkoly/opeka/
 url_pair: /private-schools/guardianship/
 lang: ru
 page_type: service
-title: Опека над ребёнком в Англии: опекун в школе — ALBION Oxford
-description: Что делает опекун британской школы и как опека устроена в ALBION: консультант с этапа поступления, сеть специалистов, стандарт AEGIS, ограниченное число мест.
+title: "Опека над ребёнком в Англии: опекун в школе — ALBION Oxford"
+description: "Что делает опекун британской школы и как опека устроена в ALBION: консультант с этапа поступления, сеть специалистов, стандарт AEGIS, ограниченное число мест."
 publish: true
 ---
 

@@ -3,7 +3,7 @@ url: /ru/o-kompanii/rezultaty/
 url_pair: /about/results/
 lang: ru
 page_type: trust
-title: Цифры и результаты ALBION: что они значат — ALBION Oxford
+title: "Цифры и результаты ALBION: что они значат — ALBION Oxford"
 description: 96% учеников получают место в выбранной школе, 3 из 4 подопечных приглашены на интервью в Оксбридж. Что значит каждая цифра ALBION и чего она не значит.
 publish: true
 ---

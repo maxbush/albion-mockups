@@ -3,8 +3,8 @@ url: /ru/akademicheskaya-otsenka/apt/
 url_pair: /assessment/apt/
 lang: ru
 page_type: service
-title: APT: Academic Profiling Test, 6–16 лет — ALBION Oxford
-description: Что такое APT: адаптивный онлайн-тест для детей 6–16 лет по английскому, математике и логике, баллы в сравнении с ровесниками. Как ALBION читает результат.
+title: "APT: Academic Profiling Test, 6–16 лет — ALBION Oxford"
+description: "Что такое APT: адаптивный онлайн-тест для детей 6–16 лет по английскому, математике и логике, баллы в сравнении с ровесниками. Как ALBION читает результат."
 publish: true
 ---
 

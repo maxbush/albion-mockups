@@ -4,7 +4,7 @@ url_pair: /ru/sobytiya/den-otkrytyh-dverey/
 lang: en
 page_type: funnel
 title: Open Day in Oxford and Oxbridge Open Days | ALBION Oxford
-description: Two separate offers: planning and attending Oxbridge college open days (£350 per visit, each part) and an ALBION open day in Oxford.
+description: "Two separate offers: planning and attending Oxbridge college open days (£350 per visit, each part) and an ALBION open day in Oxford."
 publish: true
 ---
 

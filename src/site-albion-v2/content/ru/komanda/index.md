@@ -3,7 +3,7 @@ url: /ru/komanda/
 url_pair: /team/
 lang: ru
 page_type: trust
-title: Команда ALBION: консультанты и тьюторы — ALBION Oxford
+title: "Команда ALBION: консультанты и тьюторы — ALBION Oxford"
 description: Со-основатели, академический директор, директор по развитию и специалист по отбору тьюторов ALBION, регалии и опыт. Плюс 150+ тьюторов в разных часовых поясах.
 publish: true
 ---

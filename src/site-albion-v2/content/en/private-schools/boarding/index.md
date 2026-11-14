@@ -3,8 +3,8 @@ url: /private-schools/boarding/
 url_pair: /ru/chastnye-shkoly/pansiony/
 lang: en
 page_type: money
-title: Boarding Schools in the UK: Admissions Support | ALBION Oxford
-description: UK boarding school admissions handled by one team: assessment, tutors, applications, guardianship. A list of ten schools, a final five, no school commission.
+title: "Boarding Schools in the UK: Admissions Support | ALBION Oxford"
+description: "UK boarding school admissions handled by one team: assessment, tutors, applications, guardianship. A list of ten schools, a final five, no school commission."
 publish: true
 ---
 

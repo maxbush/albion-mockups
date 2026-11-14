@@ -3,8 +3,8 @@ url: /ru/sobytiya/den-otkrytyh-dverey/
 url_pair: /events/open-day/
 lang: ru
 page_type: funnel
-title: День открытых дверей: Оксфорд и Оксбридж — ALBION Oxford
-description: Два разных формата: услуга по планированию дней открытых дверей Oxbridge (£350 за визит) и событие ALBION в Оксфорде.
+title: "День открытых дверей: Оксфорд и Оксбридж — ALBION Oxford"
+description: "Два разных формата: услуга по планированию дней открытых дверей Oxbridge (£350 за визит) и событие ALBION в Оксфорде."
 publish: true
 ---
 

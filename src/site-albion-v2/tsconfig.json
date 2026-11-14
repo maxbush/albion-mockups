@@ -21,6 +21,9 @@
     "paths": {
       "@/*": [
         "./src/*"
+      ],
+      "@cms-bridge": [
+        "./src/components/cms/NoopBridge.tsx"
       ]
     },
     "plugins": [

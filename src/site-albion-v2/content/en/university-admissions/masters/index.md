@@ -4,7 +4,7 @@ url_pair: /ru/postuplenie-v-universitety/magistratura/
 lang: en
 page_type: money
 title: Master's Admissions in the UK and US | ALBION Oxford
-description: Master's admissions support for UK and US universities: a shortlist of up to three programmes, academic CV, personal statement, references and interview prep.
+description: "Master's admissions support for UK and US universities: a shortlist of up to three programmes, academic CV, personal statement, references and interview prep."
 publish: true
 ---
 

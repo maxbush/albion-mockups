@@ -4,7 +4,7 @@ url_pair: /ru/letnie-shkoly/oksford/
 lang: en
 page_type: money
 title: Oxford Day Camps and Summer Options for Teens | ALBION Oxford
-description: Oxford summer programmes explained: day camps for ages 6–12 at £595 a week, how to judge courses for high school students, and how summer ties to Oxbridge plans.
+description: "Oxford summer programmes explained: day camps for ages 6–12 at £595 a week, how to judge courses for high school students, and how summer ties to Oxbridge plans."
 publish: true
 ---
 

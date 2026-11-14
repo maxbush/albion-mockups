@@ -3,7 +3,7 @@ url: /ru/blog/skolko-postupaet-v-oksford/
 url_pair: /blog/oxford-acceptance-rate/
 lang: ru
 page_type: article
-title: Процент поступления в Оксфорд: статистика 2024 — ALBION Oxford
+title: "Процент поступления в Оксфорд: статистика 2024 — ALBION Oxford"
 description: Сколько заявок подаётся в Оксфорд и Кембридж, сколько заканчивается оффером и зачислением, как цифры зависят от курса и страны и как их читать.
 publish: true
 ---

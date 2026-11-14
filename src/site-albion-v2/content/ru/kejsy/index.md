@@ -4,7 +4,7 @@ url_pair: /cases/
 lang: ru
 page_type: trust
 title: Кейсы поступления в британские школы и вузы — ALBION Oxford
-description: Обезличенные истории ALBION: школы, университеты и Oxbridge, MBA и executive, опека. Цифры и честные оговорки к кейсам.
+description: "Обезличенные истории ALBION: школы, университеты и Oxbridge, MBA и executive, опека. Цифры и честные оговорки к кейсам."
 publish: true
 ---
 

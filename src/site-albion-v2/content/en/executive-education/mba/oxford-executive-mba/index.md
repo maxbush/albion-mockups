@@ -3,8 +3,8 @@ url: /executive-education/mba/oxford-executive-mba/
 url_pair: /ru/executive-obrazovanie/mba/oksford-emba/
 lang: en
 page_type: money
-title: Oxford Executive MBA (EMBA): Admissions Support | ALBION Oxford
-description: How ALBION prepares an Executive MBA application for Oxford: positioning a senior profile, essays, references and interview, built around a working schedule.
+title: "Oxford Executive MBA (EMBA): Admissions Support | ALBION Oxford"
+description: "How ALBION prepares an Executive MBA application for Oxford: positioning a senior profile, essays, references and interview, built around a working schedule."
 publish: true
 ---
 

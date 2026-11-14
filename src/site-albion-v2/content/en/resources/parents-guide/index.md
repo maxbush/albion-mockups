@@ -4,7 +4,7 @@ url_pair: /ru/resursy/gid-dlya-roditeley/
 lang: en
 page_type: guide
 title: Parents' Guide to British Schools | ALBION Oxford
-description: How British schools work for international families: entry at 7+, 11+, 13+ and 16+, prep and senior, boarding or day, who decides what, and where families go wrong.
+description: "How British schools work for international families: entry at 7+, 11+, 13+ and 16+, prep and senior, boarding or day, who decides what, and where families go wrong."
 publish: true
 ---
 

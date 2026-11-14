@@ -3,8 +3,8 @@ url: /cases/
 url_pair: /ru/kejsy/
 lang: en
 page_type: trust
-title: Case Studies: UK School Admission, Universities, MBA | ALBION Oxford
-description: Anonymised ALBION case studies: school admission, universities and Oxbridge, MBA and executive study, guardianship. Results, with caveats.
+title: "Case Studies: UK School Admission, Universities, MBA | ALBION Oxford"
+description: "Anonymised ALBION case studies: school admission, universities and Oxbridge, MBA and executive study, guardianship. Results, with caveats."
 publish: true
 ---
 

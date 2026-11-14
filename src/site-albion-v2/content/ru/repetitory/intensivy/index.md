@@ -4,7 +4,7 @@ url_pair: /tutors/revision-courses/
 lang: ru
 page_type: pillar
 title: Интенсивные курсы GCSE, A-Level и IB — ALBION Oxford
-description: Revision-курсы с тьюторами ALBION перед экзаменами GCSE, A-Level и IB: диагностика, past papers, разбор ошибок. Онлайн и очно по согласованию. Анкета на сайте.
+description: "Revision-курсы с тьюторами ALBION перед экзаменами GCSE, A-Level и IB: диагностика, past papers, разбор ошибок. Онлайн и очно по согласованию. Анкета на сайте."
 publish: true
 ---
 

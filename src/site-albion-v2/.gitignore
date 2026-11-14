@@ -5,3 +5,7 @@ node_modules/
 out/
 tsconfig.tsbuildinfo
 public/images/tutors/_fixture-*
+
+# TinaCMS
+tina/__generated__/
+public/admin/

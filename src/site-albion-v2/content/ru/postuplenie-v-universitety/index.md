@@ -4,7 +4,7 @@ url_pair: /university-admissions/
 lang: ru
 page_type: pillar
 title: Поступление в университеты Англии и UK — ALBION Oxford
-description: Поступление в британские университеты: UCAS, personal statement, тесты, интервью. Полная программа £6 000, консультация £350 с письменным отчётом.
+description: "Поступление в британские университеты: UCAS, personal statement, тесты, интервью. Полная программа £6 000, консультация £350 с письменным отчётом."
 publish: true
 ---
 

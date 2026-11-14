@@ -3,7 +3,7 @@ url: /ru/resursy/gid-po-intervyu/
 url_pair: /resources/interview-guide/
 lang: ru
 page_type: guide
-title: Гид по вступительному интервью: школа и Оксбридж — ALBION Oxford
+title: "Гид по вступительному интервью: школа и Оксбридж — ALBION Oxford"
 description: Что слушают на интервью в школу и в Оксфорд или Кембридж, как говорить вслух о личном заявлении, как проходят пробные сессии и какие ошибки мешают больше всего.
 publish: true
 ---

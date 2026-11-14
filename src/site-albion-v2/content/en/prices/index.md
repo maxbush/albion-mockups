@@ -4,7 +4,7 @@ url_pair: /ru/tseny/
 lang: en
 page_type: funnel
 title: Prices & Packages for University Admissions | ALBION Oxford
-description: ALBION fees in the open: initial consultation £350 (£500 Oxbridge), full university programme from £6,000, tutors from £65 an hour. What is billed separately.
+description: "ALBION fees in the open: initial consultation £350 (£500 Oxbridge), full university programme from £6,000, tutors from £65 an hour. What is billed separately."
 publish: true
 ---
 

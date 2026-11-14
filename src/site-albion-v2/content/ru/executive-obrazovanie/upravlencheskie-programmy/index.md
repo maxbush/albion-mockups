@@ -4,7 +4,7 @@ url_pair: /executive-education/management-programmes/
 lang: ru
 page_type: service
 title: Управленческие программы для руководителей — ALBION Oxford
-description: Masters, MBA, EMBA, Executive Diploma и краткосрочные программы: как ALBION выбирает формат и готовит CV, эссе, рекомендации и интервью. Начните с анкеты.
+description: "Masters, MBA, EMBA, Executive Diploma и краткосрочные программы: как ALBION выбирает формат и готовит CV, эссе, рекомендации и интервью. Начните с анкеты."
 publish: true
 ---
 

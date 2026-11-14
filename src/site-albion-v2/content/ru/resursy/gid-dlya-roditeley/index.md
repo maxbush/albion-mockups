@@ -3,8 +3,8 @@ url: /ru/resursy/gid-dlya-roditeley/
 url_pair: /resources/parents-guide/
 lang: ru
 page_type: guide
-title: Гид для родителей: британские школы — ALBION Oxford
-description: Как устроены британские школы: ступени, prep и senior, пансион и дневная школа, точки входа 7+, 11+, 13+, 16+, путь поступления, опека и частые ошибки семей.
+title: "Гид для родителей: британские школы — ALBION Oxford"
+description: "Как устроены британские школы: ступени, prep и senior, пансион и дневная школа, точки входа 7+, 11+, 13+, 16+, путь поступления, опека и частые ошибки семей."
 publish: true
 ---
 

@@ -3,6 +3,7 @@
 // content/{ru,en}/**/index.md  (wave1-v2 format: frontmatter, # H1, ## blocks, FAQ, <!-- QA -->)  ->  src/generated/pages.json
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
+import yaml from "js-yaml";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -37,10 +38,7 @@ function frontmatter(text) {
   const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
   const fm = {};
   if (!m) return { fm, body: text };
-  for (const line of m[1].split(/\r?\n/)) {
-    const i = line.indexOf(":");
-    if (i > 0) fm[line.slice(0, i).trim()] = line.slice(i + 1).trim();
-  }
+  for (const [k, v] of Object.entries(yaml.load(m[1]) ?? {})) fm[k] = v == null ? "" : String(v);
   return { fm, body: text.slice(m[0].length) };
 }
 

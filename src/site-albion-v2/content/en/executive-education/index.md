@@ -4,7 +4,7 @@ url_pair: /ru/executive-obrazovanie/
 lang: en
 page_type: pillar
 title: Executive Education Admissions in Oxford | ALBION Oxford
-description: Application support for Executive MBA, MBA, management master's and short leadership programmes: profile review, essays, references, interview. Start with the form.
+description: "Application support for Executive MBA, MBA, management master's and short leadership programmes: profile review, essays, references, interview. Start with the form."
 publish: true
 ---
 

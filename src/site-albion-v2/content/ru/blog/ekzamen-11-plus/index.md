@@ -3,8 +3,8 @@ url: /ru/blog/ekzamen-11-plus/
 url_pair: /blog/11-plus-exam/
 lang: ru
 page_type: article
-title: Экзамен 11+: частные школы и grammar schools — ALBION Oxford
-description: Что такое 11+: отбор в государственные grammar schools и вступительные испытания частных школ, чем они различаются и как к ним готовиться.
+title: "Экзамен 11+: частные школы и grammar schools — ALBION Oxford"
+description: "Что такое 11+: отбор в государственные grammar schools и вступительные испытания частных школ, чем они различаются и как к ним готовиться."
 publish: true
 ---
 

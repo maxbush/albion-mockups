@@ -3,7 +3,7 @@ url: /about/
 url_pair: /ru/o-kompanii/
 lang: en
 page_type: trust
-title: About ALBION: Education Consultants in Oxford | ALBION Oxford
+title: "About ALBION: Education Consultants in Oxford | ALBION Oxford"
 description: ALBION is an Oxford education consultancy working since 2010. We take no commission from schools or universities, and consultants and tutors share one team.
 publish: true
 ---

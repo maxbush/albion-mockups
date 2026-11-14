@@ -3,7 +3,7 @@ url: /ru/resursy/gid-po-testam/
 url_pair: /resources/entrance-tests-guide/
 lang: ru
 page_type: guide
-title: Гид по вступительным тестам: школы и вузы — ALBION Oxford
+title: "Гид по вступительным тестам: школы и вузы — ALBION Oxford"
 description: Что проверяют ISEB Pre-Test, CAT4, UKiset и Common Entrance, какие тесты привязаны к курсам вузов (LNAT, TMUA, UCAT, TARA) и как готовиться без лишней паники.
 publish: true
 ---

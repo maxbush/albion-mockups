@@ -3,7 +3,7 @@ url: /team/
 url_pair: /ru/komanda/
 lang: en
 page_type: trust
-title: Our Team: Consultants, Academics and Tutors | ALBION Oxford
+title: "Our Team: Consultants, Academics and Tutors | ALBION Oxford"
 description: Meet the ALBION founders, Academic Director, Director of Development and Head of tutor selection, with qualifications, plus 150+ tutors working across time zones.
 publish: true
 ---

@@ -4,7 +4,7 @@ url_pair: /ru/postuplenie-v-universitety/doktorantura/
 lang: en
 page_type: service
 title: PhD Admissions Support in the UK and US | ALBION Oxford
-description: Support for PhD and MPhil applications in the UK and US: roadmap, supervisor matching, statement, references, interviews and funding choices. Send an enquiry.
+description: "Support for PhD and MPhil applications in the UK and US: roadmap, supervisor matching, statement, references, interviews and funding choices. Send an enquiry."
 publish: true
 ---
 

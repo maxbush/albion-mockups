@@ -3,7 +3,7 @@ url: /ru/blog/a-level-ili-ib/
 url_pair: /blog/a-level-or-ib/
 lang: ru
 page_type: article
-title: A-Level или IB: что выбрать под вуз — ALBION Oxford
+title: "A-Level или IB: что выбрать под вуз — ALBION Oxford"
 description: Как устроены A-Level и IB Diploma, что просят Оксфорд и Кембридж и как выбрать диплом под нужный курс, школу и сильные стороны ученика.
 publish: true
 ---

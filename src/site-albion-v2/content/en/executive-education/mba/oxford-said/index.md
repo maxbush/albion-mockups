@@ -3,8 +3,8 @@ url: /executive-education/mba/oxford-said/
 url_pair: /ru/executive-obrazovanie/mba/oksford-said/
 lang: en
 page_type: money
-title: MBA Oxford: Saïd Requirements, Essays, Fees | ALBION Oxford
-description: ALBION guides Oxford Said MBA applications: profile, essays, references, interview. Over 10 adult clients completed Saïd Business School programmes last year.
+title: "MBA Oxford: Saïd Requirements, Essays, Fees | ALBION Oxford"
+description: "ALBION guides Oxford Said MBA applications: profile, essays, references, interview. Over 10 adult clients completed Saïd Business School programmes last year."
 publish: true
 ---
 

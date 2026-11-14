@@ -4,7 +4,7 @@ url_pair: /ru/repetitory/intensivy/paskha/
 lang: en
 page_type: money
 title: Easter Revision Courses (A-Level, GCSE) | ALBION Oxford
-description: Easter revision courses for A-Level and GCSE with ALBION tutors: exam technique, past papers and error analysis. Course dates are published once confirmed.
+description: "Easter revision courses for A-Level and GCSE with ALBION tutors: exam technique, past papers and error analysis. Course dates are published once confirmed."
 publish: true
 ---
 

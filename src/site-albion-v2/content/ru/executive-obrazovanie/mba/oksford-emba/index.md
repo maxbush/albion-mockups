@@ -3,8 +3,8 @@ url: /ru/executive-obrazovanie/mba/oksford-emba/
 url_pair: /executive-education/mba/oxford-executive-mba/
 lang: ru
 page_type: money
-title: Oxford Executive MBA (EMBA): поступление и заявка — ALBION Oxford
-description: Как ALBION ведёт заявку на Executive MBA Оксфорда: для кого программа, как собрать профиль руководителя, эссе, рекомендации и интервью без отрыва от работы.
+title: "Oxford Executive MBA (EMBA): поступление и заявка — ALBION Oxford"
+description: "Как ALBION ведёт заявку на Executive MBA Оксфорда: для кого программа, как собрать профиль руководителя, эссе, рекомендации и интервью без отрыва от работы."
 publish: true
 ---
 

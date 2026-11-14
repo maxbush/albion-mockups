@@ -3,8 +3,8 @@ url: /ru/postuplenie-v-universitety/ucas/
 url_pair: /university-admissions/ucas/
 lang: ru
 page_type: money
-title: UCAS: подача заявки в британские вузы — ALBION Oxford
-description: Как подать заявку через UCAS на поступление 2027 года: дедлайны, рекомендация, личное заявление, оффер. ALBION ведёт подачу; консультация £350.
+title: "UCAS: подача заявки в британские вузы — ALBION Oxford"
+description: "Как подать заявку через UCAS на поступление 2027 года: дедлайны, рекомендация, личное заявление, оффер. ALBION ведёт подачу; консультация £350."
 publish: true
 ---
 
