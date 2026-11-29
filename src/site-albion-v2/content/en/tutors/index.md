@@ -104,4 +104,4 @@ Yes, where the aim is a university or business school test or a language exam: G
 
 [Tell us about your child](/apply/)
 
-If budget is the first question, other ALBION fees are set out on the [prices page](/prices/).
+If budget is the first question, other ALBION fees are set out on the prices page.

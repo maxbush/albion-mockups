@@ -60,7 +60,7 @@ The voice belongs to the student, and an adult's prose reads differently to a tu
 
 Material for a statement builds up long before submission: reading, olympiads, essay contests, experience in the field. With only a few months left, the work proceeds from what already exists, because interest cannot be grown in a short time, only shown better.
 
-There is no separate "statement only" fee. Work on the statement sits in stage 3, Application preparation (£2,500; £3,000 on the Oxbridge track), and draws on stages 1 and 2. Families who join later can take stage 3 alone, but the starting point is always a consultation with a written report, at £350 or £500 for Oxbridge. The full programme costs £6,000, or £9,500 for Oxbridge. The [admissions overview](/university-admissions/) sets out each stage, the [prices page](/prices/) gathers the rates, and the extra steps for Oxford and Cambridge are described in the [Oxbridge section](/university-admissions/oxbridge/).
+There is no separate "statement only" fee. Work on the statement sits in stage 3, Application preparation (£2,500; £3,000 on the Oxbridge track), and draws on stages 1 and 2. Families who join later can take stage 3 alone, but the starting point is always a consultation with a written report, at £350 or £500 for Oxbridge. The full programme costs £6,000, or £9,500 for Oxbridge. The [admissions overview](/university-admissions/) sets out each stage, the prices page gathers the rates, and the extra steps for Oxford and Cambridge are described in the [Oxbridge section](/university-admissions/oxbridge/).
 
 ## Questions and answers
 

@@ -23,7 +23,7 @@ At an open day a student can judge the academic environment, speak to admissions
 | Strategy and planning for a visit | £350 per visit |
 | Accompanied attendance at the open day | £350 per visit |
 
-Both parts come at no extra charge with the [full Oxbridge admissions programme](/university-admissions/oxbridge/). Fees for the programme itself are on the [prices page](/prices/).
+Both parts come at no extra charge with the [full Oxbridge admissions programme](/university-admissions/oxbridge/). Fees for the programme itself are on the prices page.
 
 ## The ALBION Open Day in Oxford
 

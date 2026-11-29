@@ -47,7 +47,7 @@ We do not publish rankings or name schools. The list of up to ten, and the five 
 
 The published market range for a private day school is £6,000–9,000 per term, over three terms a year. A registration fee, exam fees and travel come on top, and so does the family's cost of living in the city, which is why the yearly total matters more than the fee alone.
 
-ALBION's fee for a day-school admission follows the child's year group, the number of schools on the list and the hours of preparation. We quote it once we have the application form and have spoken with you. Tutoring hours are billed separately at [published rates](/prices/).
+ALBION's fee for a day-school admission follows the child's year group, the number of schools on the list and the hours of preparation. We quote it once we have the application form and have spoken with you. Tutoring hours are billed separately at published rates.
 
 ## How an application runs
 

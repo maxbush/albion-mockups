@@ -76,4 +76,4 @@ It depends on your child's nationality and the length of the trip. ALBION helps 
 
 [Request a summer programme match](/apply/)
 
-If you need subject lessons rather than a camp, see [ALBION tutors](/tutors/) and their rates on the [prices](/prices/) page.
+If you need subject lessons rather than a camp, see [ALBION tutors](/tutors/) and their rates on the prices page.

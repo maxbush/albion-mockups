@@ -34,7 +34,7 @@ Home education is charged at the tutor's hourly rate. The level is settled at th
 | Specialist tutor | from £85 |
 | Senior specialist tutor | from £95 |
 
-An academic tutor raises results in a subject and prepares for exams. A specialist or senior specialist is brought in when subject depth or experience of competitive preparation is needed. Entrance exam and interview preparation costs more, and those rates are on the [prices](/prices/) page. The total follows hours per week and the length of the programme.
+An academic tutor raises results in a subject and prepares for exams. A specialist or senior specialist is brought in when subject depth or experience of competitive preparation is needed. Entrance exam and interview preparation costs more, and those rates are on the prices page. The total follows hours per week and the length of the programme.
 
 ## What this service does not replace
 

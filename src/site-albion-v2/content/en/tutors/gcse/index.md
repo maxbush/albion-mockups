@@ -52,7 +52,7 @@ An IGCSE tutor follows the same sequence as for GCSE: diagnostic, specification,
 
 ## Online GCSE tutoring, in person and rates
 
-An online GCSE tutor teaches one to one, at a time set around your family's timetable, in term time or in the holidays. For GCSE tuition online the plan, the board's past papers and the mock exams are the same as in person; only the lesson moves to wherever you live. Lessons can also be held in person in Oxford, and tutors can travel to a family anywhere in the world. Tutor levels and rates are on the [tutors page](/tutors/), and the [full price list](/prices/) sits on its own page.
+An online GCSE tutor teaches one to one, at a time set around your family's timetable, in term time or in the holidays. For GCSE tuition online the plan, the board's past papers and the mock exams are the same as in person; only the lesson moves to wherever you live. Lessons can also be held in person in Oxford, and tutors can travel to a family anywhere in the world. Tutor levels and rates are on the [tutors page](/tutors/), and the full price list sits on its own page.
 
 ## From our files: a retake that changed the route
 

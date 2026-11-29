@@ -84,7 +84,7 @@ Sometimes. If your child is coping, no. If results in one subject start to fall,
 
 ### How much does a private A-Level tutor cost?
 
-The hourly rate depends on the tutor's level, and the total on how many hours the subject and starting point require. Levels and rates are on the [tutors overview](/tutors/), and the [price list](/prices/) covers every service. Academic lessons are paid separately from a university admissions programme.
+The hourly rate depends on the tutor's level, and the total on how many hours the subject and starting point require. Levels and rates are on the [tutors overview](/tutors/), and the price list covers every service. Academic lessons are paid separately from a university admissions programme.
 
 ### Can you retake A-Levels?
 

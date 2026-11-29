@@ -40,7 +40,7 @@ Before a place is confirmed we usually speak with the family about the student's
 
 ## What the Easter course costs
 
-The price of a course depends on its format, the number of hours and the level of tutor, and we give it after a first conversation, once the right programme is clear. For orientation, lessons with an academic tutor start at £65 an hour. The [prices page](/prices/) sets out the other levels.
+The price of a course depends on its format, the number of hours and the level of tutor, and we give it after a first conversation, once the right programme is clear. For orientation, lessons with an academic tutor start at £65 an hour. The prices page sets out the other levels.
 
 ## What we do not promise
 

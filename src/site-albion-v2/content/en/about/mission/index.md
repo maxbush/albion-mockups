@@ -34,7 +34,7 @@ A course is judged by what the student will do with the degree. An attractive pr
 
 ## What we do not promise
 
-We advise, and the offer of a place comes from the school or university. For that reason admission is never promised, and results are quoted as the outcomes of past years, with caveats. Fees for the university programme are published on the [prices page](/prices/), so a family sees what it is paying for before the first conversation.
+We advise, and the offer of a place comes from the school or university. For that reason admission is never promised, and results are quoted as the outcomes of past years, with caveats. Fees for the university programme are published on the prices page, so a family sees what it is paying for before the first conversation.
 
 If you would like to talk about a specific child, the application form comes first. It asks about the goal, age or year group, timing and country of residence.
 

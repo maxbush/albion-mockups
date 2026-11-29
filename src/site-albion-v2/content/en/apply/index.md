@@ -19,7 +19,7 @@ The form is short and does two jobs. It tells a consultant who the plan is for, 
 - The timing you are working to, meaning the intake or date that matters
 - Where your family lives now
 - Whether anyone has studied in the UK before
-- A rough budget. Fees depend on the route and its stages, and our [prices for university admissions](/prices/) are published openly
+- A rough budget. Fees depend on the route and its stages, and our prices for university admissions are published openly
 - How you would like us to reach you: email, phone or a messaging app
 
 ## Who we are probably not right for

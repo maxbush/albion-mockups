@@ -53,7 +53,7 @@ The anonymised stories appear on the pages whose subjects they illustrate.
 
 ### Can I trust these figures?
 
-They cannot be fully checked from outside, because they are the firm's own data. For that reason the percentages should not be read as admissions statistics. Rely more on what is visible: [fees](/prices/) are published, the team is named, and clients' ratings can be read on Google.
+They cannot be fully checked from outside, because they are the firm's own data. For that reason the percentages should not be read as admissions statistics. Rely more on what is visible: fees are published, the team is named, and clients' ratings can be read on Google.
 
 ### What does 96% mean, and what happens to the other 4%?
 
