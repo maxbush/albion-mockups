@@ -1,8 +1,6 @@
 import Image from "next/image";
-import Link from "next/link";
 import { revealDelay } from "@/lib/css";
 import { getDictionary, type Locale } from "@/lib/i18n";
-import { path } from "@/lib/site";
 
 export default function Method({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).method;
@@ -65,9 +63,6 @@ export default function Method({ lang }: { lang: Locale }) {
             <a href="#consultation" className="btn btn-brass">
               {t.cta1}
             </a>
-            <Link href={path(lang, "prices")} className="link-hair link-hair-soft text-[15px]">
-              {t.cta2}
-            </Link>
           </div>
         </div>
       </div>

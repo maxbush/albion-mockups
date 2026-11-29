@@ -82,11 +82,6 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
               </Link>
             </li>
             <li>
-              <Link href={path(lang, "prices")} className="link-hair link-hair-soft text-cream/85">
-                {lang === "ru" ? "Цены" : "Prices"}
-              </Link>
-            </li>
-            <li>
               <Link href={path(lang, "contact")} className="link-hair link-hair-soft text-cream/85">
                 {t.contact}
               </Link>
