@@ -4,23 +4,20 @@ url_pair: /ru/anketa/
 lang: en
 page_type: funnel
 title: Start Your Application: Initial Consultation | ALBION Oxford
-description: Tell us the goal, age, timing and budget in a short form. A consultant reads it and, if we are the right fit, invites you to an initial consultation.
+description: Two steps: who is applying and how to reach you. A consultant reads every form and, if we are the right fit, invites you to an initial consultation.
 publish: true
 ---
 
 # Start Your Application
 
-The form is short and does two jobs. It tells a consultant who the plan is for, what you are aiming at, by when and with what budget. The first conversation can then start in the right place. It also shows both sides early whether ALBION is the right adviser, and if we are not, we would rather say so after reading the form than after a consultation.
+The form is short and does two jobs. It tells a consultant who the plan is for, what you are aiming at and by when. The first conversation can then start in the right place. It also shows both sides early whether ALBION is the right adviser, and if we are not, we would rather say so after reading the form than after a consultation.
 
 ## What we ask
 
-- What you are aiming for: a place at a private school, a university, a master's, an MBA or executive programme, or tutoring
-- Who it is for: your child's age and school year or, for an adult, current role and education
-- The timing you are working to, meaning the intake or date that matters
-- Where your family lives now
-- Whether anyone has studied in the UK before
-- A rough budget. Fees depend on the route and its stages, and our prices for university admissions are published openly
-- How you would like us to reach you: email, phone or a messaging app
+- Who is applying: your child or yourself
+- What you are looking for: school admission, academic assessment, tutoring or university admission — and, for adults, a master's, PhD, MBA or tutoring
+- The student's age and the year you are planning to start
+- How you would like us to reach you: a call, a messenger or email
 
 ## Who we are probably not right for
 

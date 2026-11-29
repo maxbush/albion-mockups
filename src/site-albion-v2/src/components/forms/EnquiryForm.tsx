@@ -4,12 +4,11 @@ import { useId, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { Tbc } from "@/components/ui/Tbc";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { validateEnquiry, type EnquiryErrors, type EnquiryField, type EnquiryKind } from "@/lib/enquiry";
-import { getStageOptions } from "@/lib/site";
 
 type Status = "idle" | "sending" | "done";
 
-const FIELD_ORDER: EnquiryField[] = ["audience", "age", "stage", "parentName", "channel", "phone", "email", "message", "consent"];
-const STEP1_FIELDS: EnquiryField[] = ["audience", "age", "stage"];
+const FIELD_ORDER: EnquiryField[] = ["audience", "age", "stage", "year", "parentName", "studentName", "channel", "phone", "email", "message", "consent"];
+const STEP1_FIELDS: EnquiryField[] = ["audience", "age", "stage", "year"];
 
 function Field({
   htmlFor,
@@ -98,7 +97,6 @@ export default function EnquiryForm({
   submitLabel: string;
 }) {
   const t = getDictionary(lang).form;
-  const allStages = getStageOptions(lang);
   const uid = useId();
   const twoStep = kind === "consultation";
   const [status, setStatus] = useState<Status>("idle");
@@ -107,7 +105,7 @@ export default function EnquiryForm({
   const [audience, setAudience] = useState("");
   const [age, setAge] = useState("");
   const [stage, setStage] = useState("");
-  const [channel, setChannel] = useState("whatsapp");
+  const [channel, setChannel] = useState("");
   const formRef = useRef<HTMLFormElement>(null);
   const titleRef = useRef<HTMLParagraphElement>(null);
   const successRef = useRef<HTMLDivElement>(null);
@@ -117,11 +115,7 @@ export default function EnquiryForm({
   const describedBy = (name: EnquiryField) => (errors[name] ? errorId(name) : undefined);
 
   const stageOptions =
-    audience === "self"
-      ? allStages.filter((o) => o.value === "postgrad" || o.value === "unsure")
-      : audience === "child"
-        ? allStages.filter((o) => o.value !== "postgrad")
-        : allStages;
+    audience === "self" ? t.stageSelfOptions : audience === "child" ? t.stageChildOptions : [];
 
   const focusFirstError = (errs: EnquiryErrors) => {
     const first = FIELD_ORDER.find((field) => errs[field]);
@@ -140,7 +134,9 @@ export default function EnquiryForm({
       audience,
       age: audience === "child" ? age : "",
       stage,
+      year: String(fd.get("year") ?? ""),
       parentName: String(fd.get("parentName") ?? ""),
+      studentName: audience === "child" ? String(fd.get("studentName") ?? "") : "",
       channel,
       phone: String(fd.get("phone") ?? ""),
       email: String(fd.get("email") ?? ""),
@@ -151,7 +147,7 @@ export default function EnquiryForm({
   }
 
   function goToStep2() {
-    const check = validateEnquiry({ ...readPayload(), parentName: "xx", channel: "email", email: "a@b.co", consent: true }, t.errors);
+    const check = validateEnquiry({ ...readPayload(), parentName: "xx", studentName: "xx", channel: "email", phone: "+44 700", email: "a@b.co", consent: true }, t.errors);
     const stepErrors: EnquiryErrors = {};
     for (const field of STEP1_FIELDS) if (check.errors[field]) stepErrors[field] = check.errors[field];
     if (Object.keys(stepErrors).length > 0) {
@@ -196,7 +192,7 @@ export default function EnquiryForm({
       setAudience("");
       setAge("");
       setStage("");
-      setChannel("whatsapp");
+      setChannel("");
       setStep(twoStep ? 1 : 2);
       setStatus("done");
       requestAnimationFrame(() => successRef.current?.focus());
@@ -222,8 +218,7 @@ export default function EnquiryForm({
     );
   }
 
-  const emailOptional = channel !== "email";
-  const phoneOptional = channel === "email";
+
 
   return (
     <form
@@ -274,23 +269,28 @@ export default function EnquiryForm({
           )}
 
           {audience && (
-            <Field htmlFor={id("stage")} label={t.stage} error={errors.stage} errorId={errorId("stage")}>
-              <select
-                id={id("stage")}
-                name="stage"
-                value={stage}
-                onChange={(event) => setStage(event.target.value)}
+            <Choices
+              legend={t.stage}
+              name="stage"
+              options={stageOptions}
+              value={stage}
+              onChange={setStage}
+              error={errors.stage}
+              errorId={errorId("stage")}
+            />
+          )}
+
+          {audience && (
+            <Field htmlFor={id("year")} label={t.year} error={errors.year} errorId={errorId("year")}>
+              <input
+                id={id("year")}
+                name="year"
+                inputMode="numeric"
+                maxLength={20}
                 className="field-control"
-                aria-invalid={Boolean(errors.stage)}
-                aria-describedby={describedBy("stage")}
-              >
-                <option value="">{t.chooseStage}</option>
-                {stageOptions.map((option) => (
-                  <option key={option.value} value={option.value}>
-                    {option.label}
-                  </option>
-                ))}
-              </select>
+                aria-invalid={Boolean(errors.year)}
+                aria-describedby={describedBy("year")}
+              />
             </Field>
           )}
 
@@ -316,36 +316,22 @@ export default function EnquiryForm({
             />
           </Field>
 
-          <Choices
-            legend={t.channelLegend}
-            name="channel"
-            options={t.channelOptions}
-            value={channel}
-            onChange={setChannel}
-            error={errors.channel}
-            errorId={errorId("channel")}
-          />
+          {audience === "child" && (
+            <Field htmlFor={id("studentName")} label={t.studentName} error={errors.studentName} errorId={errorId("studentName")}>
+              <input
+                id={id("studentName")}
+                name="studentName"
+                className="field-control"
+                aria-invalid={Boolean(errors.studentName)}
+                aria-describedby={describedBy("studentName")}
+              />
+            </Field>
+          )}
 
           <div className="grid gap-6 sm:grid-cols-2">
             <Field
-              htmlFor={id("phone")}
-              label={phoneOptional ? `${t.phone} — ${t.optional}` : t.phone}
-              error={errors.phone}
-              errorId={errorId("phone")}
-            >
-              <input
-                id={id("phone")}
-                name="phone"
-                type="tel"
-                autoComplete="tel"
-                className="field-control"
-                aria-invalid={Boolean(errors.phone)}
-                aria-describedby={describedBy("phone")}
-              />
-            </Field>
-            <Field
               htmlFor={id("email")}
-              label={emailOptional ? `${t.email} — ${t.optional}` : t.email}
+              label={t.email}
               error={errors.email}
               errorId={errorId("email")}
             >
@@ -360,7 +346,33 @@ export default function EnquiryForm({
                 aria-describedby={describedBy("email")}
               />
             </Field>
+            <Field
+              htmlFor={id("phone")}
+              label={t.phone}
+              error={errors.phone}
+              errorId={errorId("phone")}
+            >
+              <input
+                id={id("phone")}
+                name="phone"
+                type="tel"
+                autoComplete="tel"
+                className="field-control"
+                aria-invalid={Boolean(errors.phone)}
+                aria-describedby={describedBy("phone")}
+              />
+            </Field>
           </div>
+
+          <Choices
+            legend={t.channelLegend}
+            name="channel"
+            options={t.channelOptions}
+            value={channel}
+            onChange={setChannel}
+            error={errors.channel}
+            errorId={errorId("channel")}
+          />
 
           <Field
             htmlFor={id("message")}

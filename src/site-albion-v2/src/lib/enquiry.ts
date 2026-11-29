@@ -7,7 +7,9 @@ export type EnquiryField =
   | "audience"
   | "age"
   | "stage"
+  | "year"
   | "parentName"
+  | "studentName"
   | "channel"
   | "phone"
   | "email"
@@ -25,7 +27,9 @@ export interface EnquiryInput {
   audience: string;
   age: string;
   stage: string;
+  year: string;
   parentName: string;
+  studentName: string;
   channel: string;
   phone: string;
   email: string;
@@ -38,7 +42,9 @@ export type EnquiryMessages = {
   audience: string;
   age: string;
   stage: string;
+  year: string;
   parentName: string;
+  studentName: string;
   channel: string;
   phone: string;
   email: string;
@@ -55,7 +61,10 @@ const PHONE_RE = /^[0-9+()\-\s.@a-zA-Z_]{5,60}$/;
 const en = getDictionary("en");
 const audienceValues = new Set<string>(en.form.audienceOptions.map((o) => o.value));
 const ageValues = new Set<string>(en.form.ageOptions);
-const stageValues = new Set<string>(en.site.stageOptions.map((o) => o.value));
+const stageValues = new Set<string>([
+  ...en.form.stageChildOptions.map((o) => o.value),
+  ...en.form.stageSelfOptions.map((o) => o.value),
+]);
 const channelValues = new Set<string>(en.form.channelOptions.map((o) => o.value));
 
 function str(value: unknown, max: number): string {
@@ -77,7 +86,9 @@ export function validateEnquiry(
   const audience = str(input.audience, 20);
   const age = str(input.age, 20);
   const stage = str(input.stage, 40);
+  const year = str(input.year, 20);
   const parentName = str(input.parentName, 160);
+  const studentName = str(input.studentName, 160);
   const channel = str(input.channel, 20);
   const phone = str(input.phone, 60);
   const email = str(input.email, 200);
@@ -91,6 +102,7 @@ export function validateEnquiry(
     if (!audienceValues.has(audience)) errors.audience = msgs.audience;
     else if (audience === "child" && !ageValues.has(age)) errors.age = msgs.age;
     if (!stageValues.has(stage)) errors.stage = msgs.stage;
+    if (!year) errors.year = msgs.year;
   } else {
     if (audience && !audienceValues.has(audience)) errors.audience = msgs.audience;
     if (age && !ageValues.has(age)) errors.age = msgs.age;
@@ -98,23 +110,19 @@ export function validateEnquiry(
   }
 
   if (parentName.length < 2) errors.parentName = msgs.parentName;
+  if (audience === "child" && studentName.length < 2) errors.studentName = msgs.studentName;
   if (!channelValues.has(channel)) errors.channel = msgs.channel;
 
-  if (channel === "email") {
-    if (!EMAIL_RE.test(email)) errors.email = msgs.email;
-  } else if (channelValues.has(channel)) {
-    if (!phone) errors.phone = msgs.contact;
-    else if (!PHONE_RE.test(phone)) errors.phone = msgs.phone;
-    if (email && !EMAIL_RE.test(email)) errors.email = msgs.email;
-  }
-  if (channel === "email" && phone && !PHONE_RE.test(phone)) errors.phone = msgs.phone;
+  if (!EMAIL_RE.test(email)) errors.email = msgs.email;
+  if (!phone) errors.phone = msgs.contact;
+  else if (!PHONE_RE.test(phone)) errors.phone = msgs.phone;
 
   if (!consent) errors.consent = msgs.consent;
 
   if (Object.keys(errors).length > 0 || !kind) return { errors, spam };
 
   return {
-    data: { kind, audience, age, stage, parentName, channel, phone, email, message, consent },
+    data: { kind, audience, age, stage, year, parentName, studentName, channel, phone, email, message, consent },
     errors,
     spam,
   };

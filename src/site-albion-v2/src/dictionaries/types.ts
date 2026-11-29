@@ -138,10 +138,13 @@ export interface Dictionary {
     ageLegend: string;
     ageOptions: string[];
     stage: string;
-    chooseStage: string;
+    stageChildOptions: ReadonlyArray<{ value: string; label: string }>;
+    stageSelfOptions: ReadonlyArray<{ value: string; label: string }>;
+    year: string;
     next: string;
     back: string;
     name: string;
+    studentName: string;
     channelLegend: string;
     channelOptions: ReadonlyArray<{ value: string; label: string }>;
     phone: string;
@@ -164,7 +167,9 @@ export interface Dictionary {
       audience: string;
       age: string;
       stage: string;
+      year: string;
       parentName: string;
+      studentName: string;
       channel: string;
       phone: string;
       email: string;
