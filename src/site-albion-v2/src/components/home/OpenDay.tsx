@@ -19,10 +19,10 @@ export default function OpenDay({ lang }: { lang: Locale }) {
             className="absolute inset-0 translate-x-3 translate-y-3 border border-brass/45 sm:translate-x-5 sm:translate-y-5"
           />
           <Image
-            src="/images/open-door.webp"
+            src="/images/openday-radcliffe.webp"
             alt={t.imgAlt}
             width={1200}
-            height={1600}
+            height={800}
             quality={70}
             sizes="(min-width: 1024px) 38vw, (min-width: 560px) 480px, 92vw"
             className="relative h-auto w-full"

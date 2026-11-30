@@ -21,10 +21,10 @@ export default function Consultation({ lang }: { lang: Locale }) {
           </div>
           <ContactList lang={lang} />
           <Image
-            src="/images/consultation-scene.webp"
+            src="/images/consultation-garden.webp"
             alt={t.imgAlt}
-            width={1600}
-            height={900}
+            width={1200}
+            height={800}
             quality={70}
             sizes="(min-width: 1024px) 38vw, 90vw"
             className="mt-12 hidden h-auto w-full max-w-[560px] mix-blend-multiply sm:block"
