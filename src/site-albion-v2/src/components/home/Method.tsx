@@ -16,10 +16,10 @@ export default function Method({ lang }: { lang: Locale }) {
             className="absolute inset-0 translate-x-3 translate-y-3 border border-brass/50 sm:translate-x-4 sm:translate-y-4"
           />
           <Image
-            src="/images/method-cloister.webp"
+            src="/images/method-bridge.webp"
             alt={t.imgAlt}
-            width={738}
-            height={984}
+            width={1200}
+            height={800}
             quality={70}
             sizes="(min-width: 1024px) 36vw, (min-width: 560px) 520px, 92vw"
             className="h-auto w-full mix-blend-multiply"

@@ -157,7 +157,7 @@ export const en: Dictionary = {
     ],
     cta1: "Describe your situation in the form",
     cta2: "Fees and what each phase includes",
-    imgAlt: "Watercolour: a college cloister with arches, a sunlit quad and a single tree beyond",
+    imgAlt: "Watercolour: the Bridge of Sighs in Oxford, a cobbled lane and colleges beneath the arch",
   },
 
   difference: {
@@ -286,7 +286,7 @@ export const en: Dictionary = {
     resources: "Worth reading:",
     guideParents: "Parents' guide",
     guideInterview: "Interview guide",
-    imgAlt: "Watercolour: an ajar oak door in a stone arch, a sunlit college quad beyond",
+    imgAlt: "Watercolour: the Radcliffe Camera in Oxford seen through open wrought-iron gates",
   },
 
   resources: {
@@ -294,7 +294,7 @@ export const en: Dictionary = {
     title: "Three guides",
     titleEm: "for families",
     lead: "Each guide is an article you can read on the site. They explain how the process works. Dates and requirements change, so confirm them with the school, the university or the test provider.",
-    imgAlt: "Watercolour: schoolchildren in uniform on the lawn before a red-brick British school building",
+    imgAlt: "Watercolour: a spreading tree on a lawn before an Oxford college tower",
     listAria: "Guides",
     cards: [
       {
@@ -334,7 +334,7 @@ export const en: Dictionary = {
     titleEm: "begins",
     lead: "Tell us who is applying, where to and by when. We will get in touch and suggest a time for an initial consultation, where you agree which stage to start from.",
     submit: "Book a consultation",
-    imgAlt: "Watercolour: a parent and a schoolchild in uniform walking up a path to the open gates of a college",
+    imgAlt: "Watercolour: a college garden in flower before stone buildings",
   },
 
   contact: {
