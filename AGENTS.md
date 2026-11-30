@@ -1,0 +1,28 @@
+# ALBION mockups
+
+## albion-v2 verification and deploy artifact
+
+Source: `src/site-albion-v2`.
+
+```bash
+cd src/site-albion-v2
+npm run typecheck
+npm run lint
+npm run build
+```
+
+The production build is exported to `src/site-albion-v2/out` and must be mirrored into the tracked deploy artifact `albion-v2/` at the repository root. On Windows, run robocopy through PowerShell rather than Git Bash so `/MIR` is not rewritten as a path:
+
+```powershell
+robocopy "src\site-albion-v2\out" "albion-v2" /MIR /NFL /NDL /NJH /NJS /NP
+# robocopy exit codes 0-7 are success/informational
+```
+
+For the crawler, serve the parent directory of the repository (so `/albion-mockups/albion-v2` resolves), then run:
+
+```bash
+python -m http.server 3200 --bind 127.0.0.1  # from the parent directory
+node src/site-albion-v2/scripts/crawl-check.mjs http://127.0.0.1:3200/albion-mockups/albion-v2
+```
+
+Current known crawler noise: intentional `TBC` text in the home crests block and an em dash in English apply-page copy; these are not necessarily broken assets or regressions.
