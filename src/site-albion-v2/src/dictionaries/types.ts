@@ -236,6 +236,7 @@ export interface Dictionary {
     rights: string;
     privacy: string;
     company: string;
+    certified: string;
   };
   whatsapp: { aria: string };
   tbc: { hint: string };

@@ -544,6 +544,7 @@ export const en: Dictionary = {
     rights: "© ALBION",
     privacy: "Privacy policy",
     company: "Company details",
+    certified: "Certified consultants",
   },
 
   whatsapp: { aria: "Write to ALBION on WhatsApp" },

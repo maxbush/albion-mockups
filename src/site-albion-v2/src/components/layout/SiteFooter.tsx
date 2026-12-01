@@ -91,6 +91,17 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
           </ul>
         </nav>
 
+        <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
+          <Image
+            src="/images/brand/british-council-white.png"
+            alt="British Council"
+            width={346}
+            height={100}
+            className="h-9 w-auto opacity-85"
+          />
+          <p className="text-[12px] font-medium uppercase tracking-[0.18em] text-cream/60">{t.certified}</p>
+        </div>
+
         <div className="mt-10 flex flex-col gap-3 text-[13px] text-cream/60 sm:flex-row sm:items-center sm:justify-between">
           <p>{t.rights}</p>
           <p className="flex flex-wrap items-center gap-x-5 gap-y-2">

@@ -544,6 +544,7 @@ export const ru: Dictionary = {
     rights: "© ALBION",
     privacy: "Политика конфиденциальности",
     company: "Реквизиты",
+    certified: "Сертифицированные консультанты",
   },
 
   whatsapp: { aria: "Написать ALBION в WhatsApp" },
