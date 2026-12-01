@@ -58,7 +58,7 @@ Both qualifications are accepted by UK universities. The IB is broader, with six
 
 Lessons are online and fitted around the student's school day, wherever the family lives. In-person lessons in Oxford can be arranged. Jonathan Mintram selects each tutor personally, and the level is settled after a conversation with the family.
 
-Tutor levels and hourly rates are on the [tutors overview](/tutors/), and the prices page covers the rest. The number of hours depends on subject, level and the size of the task. The first step is an [academic assessment](/assessment/), which shows where the student stands and how much work is needed. Without it, any estimate would be a guess. For May exams, an intensive block in the school holidays is often practical: see our [revision courses](/tutors/revision-courses/).
+Tutor levels and hourly rates are on the [tutors overview](/tutors/). The number of hours depends on subject, level and the size of the task. The first step is an [academic assessment](/assessment/), which shows where the student stands and how much work is needed. Without it, any estimate would be a guess. For May exams, an intensive block in the school holidays is often practical: see our [revision courses](/tutors/revision-courses/).
 
 ## From practice: IB closed overnight
 

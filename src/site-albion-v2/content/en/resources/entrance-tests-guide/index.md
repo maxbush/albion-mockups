@@ -60,7 +60,7 @@ Then work on the specific test. LNAT calls for one technique on the verbal secti
 
 For international candidates, English comes first. Language gaps distort every score, so it makes sense to deal with them before reasoning tests, not after. Our [language preparation](/language-preparation/) covers this.
 
-Many candidates prepare alone, particularly for the ISEB Pre-Test, where there is official material. A tutor earns the fee when progress has stalled, time is short, or it is hard to see where marks are going. For entrance and interview preparation, specialist tutors at ALBION start from £110 an hour and senior specialists from £150; the prices page has the full scale. The number of lessons is set after the diagnostic.
+Many candidates prepare alone, particularly for the ISEB Pre-Test, where there is official material. A tutor earns the fee when progress has stalled, time is short, or it is hard to see where marks are going. For entrance and interview preparation, specialist tutors at ALBION start from £110 an hour and senior specialists from £150; the [tutors overview](/tutors/) has the full scale. The number of lessons is set after the diagnostic.
 
 ## What a test does not tell you
 

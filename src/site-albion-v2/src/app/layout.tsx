@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter_Tight } from "next/font/google";
 import type { ReactNode } from "react";
 import RevealObserver from "@/components/layout/RevealObserver";
+import { getDictionary } from "@/lib/i18n";
 import { INDEXABLE, metadataBase, social } from "@/lib/seo";
 import "./globals.css";
 
@@ -30,10 +31,14 @@ const interTight = Inter_Tight({
 
 // Preview builds (tutor cards shown with test data) are labelled and kept out of search engines.
 const PREVIEW = process.env.NEXT_PUBLIC_TUTORS_PREVIEW === "1";
+const RU_ONLY = process.env.NEXT_PUBLIC_RU_ONLY === "1";
+const FALLBACK_LOCALE = RU_ONLY ? "ru" : "en";
+const fallbackMeta = getDictionary(FALLBACK_LOCALE).meta;
 
-const DEFAULT_TITLE = "ALBION — independent education consultancy in Oxford";
-const DEFAULT_DESCRIPTION =
-  "ALBION walks international families along the whole British route: school preparation, the British school, GCSE, A-Level or IB, university, master's and MBA.";
+const DEFAULT_TITLE = RU_ONLY ? fallbackMeta.title : "ALBION — independent education consultancy in Oxford";
+const DEFAULT_DESCRIPTION = RU_ONLY
+  ? fallbackMeta.description
+  : "ALBION walks international families along the whole British route: school preparation, the British school, GCSE, A-Level or IB, university, master's and MBA.";
 
 export const metadata: Metadata = {
   metadataBase,
@@ -42,7 +47,7 @@ export const metadata: Metadata = {
     template: "%s — ALBION",
   },
   description: DEFAULT_DESCRIPTION,
-  ...social(DEFAULT_TITLE, DEFAULT_DESCRIPTION, "/", "en"),
+  ...social(DEFAULT_TITLE, DEFAULT_DESCRIPTION, FALLBACK_LOCALE === "ru" ? "/ru/" : "/", FALLBACK_LOCALE),
   // Closed mockup: hidden from search until SITE_INDEXABLE=1 is set at launch. Preview builds always stay hidden.
   ...(PREVIEW || !INDEXABLE ? { robots: { index: false, follow: false } } : {}),
 };
@@ -55,7 +60,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html
-      lang="en"
+      lang={FALLBACK_LOCALE}
       className={`${cormorant.variable} ${cormorantItalic.variable} ${interTight.variable}`}
     >
       <body className="bg-ink text-cream antialiased">

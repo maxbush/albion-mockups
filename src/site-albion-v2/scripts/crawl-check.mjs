@@ -29,7 +29,8 @@ for (const u of urls) {
   const html = (await res.text()).replace(/<link[^>]+rel="(?:canonical|alternate)"[^>]*>/g, "");
   const text = html.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ");
   if (/undefined|\[object|NaN|TBC|TODO|PLACEHOLDER/.test(text)) issues.push(`${u}: suspicious text (${(text.match(/undefined|\[object|NaN|TBC|TODO|PLACEHOLDER/) || [])[0]})`);
-  if (!u.startsWith("/ru/") && /—/.test(text)) issues.push(`${u}: em dash in EN`);
+  const lang = html.match(/<html[^>]+lang="([^"]+)/)?.[1];
+  if (lang === "en" && /—/.test(text)) issues.push(`${u}: em dash in EN`);
   const refs = new Set();
   for (const m of html.matchAll(/(?:href|src)="(\/[^"#?]*)"/g)) refs.add(m[1]);
   for (const r of refs) {

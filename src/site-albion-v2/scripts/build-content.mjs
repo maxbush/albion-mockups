@@ -9,6 +9,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CONTENT = join(ROOT, "content");
 const OUT = join(ROOT, "src", "generated");
 const warnings = [];
+const RU_ONLY = process.env.NEXT_PUBLIC_RU_ONLY === "1";
 
 /* Pages that belong to the old IA and are not part of this site (their stories live on topical pages). */
 const EXCLUDE = new Set(["/ru/gidy/", "/guides/", "/ru/media/", "/media/", "/ru/", "/"]);
@@ -166,7 +167,7 @@ function collect(dir) {
 
 const norm = (u) => (u === "/" ? "/" : u.replace(/\/$/, "") + "/");
 const pages = [];
-for (const lang of ["ru", "en"]) {
+for (const lang of RU_ONLY ? ["ru"] : ["ru", "en"]) {
   const dir = join(CONTENT, lang);
   for (const file of collect(dir)) {
     const raw = readFileSync(file, "utf8");
@@ -177,7 +178,7 @@ for (const lang of ["ru", "en"]) {
     const blocks = parseBlocks(body);
     pages.push({
       lang, url, file: file.slice(CONTENT.length + 1).replace(/\\/g, "/"),
-      pair: fm.url_pair ? norm(fm.url_pair) : null,
+      pair: !RU_ONLY && fm.url_pair ? norm(fm.url_pair) : null,
       title: fm.title || "", description: fm.description || "", pageType: fm.page_type || "",
       blocks, todos: [],
     });

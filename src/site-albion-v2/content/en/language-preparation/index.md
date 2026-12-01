@@ -60,4 +60,4 @@ Yes. Tutors teach French, Chinese and other languages, and prepare students for 
 
 ### How much does it cost?
 
-There is no fixed price. Language school fees depend on the school, the student's age, the season and the length of stay. Tutoring is charged by the level of the tutor, and the guide rates are on the prices page. We give the total after an initial consultation.
+There is no fixed price. Language school fees depend on the school, the student's age, the season and the length of stay. Tutoring is charged by the level of the tutor; guide rates are on the [tutors overview](/tutors/). We give the total after an initial consultation.

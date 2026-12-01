@@ -40,7 +40,7 @@ Before a place is confirmed we usually speak with the family about the student's
 
 ## What the Easter course costs
 
-The price of a course depends on its format, the number of hours and the level of tutor, and we give it after a first conversation, once the right programme is clear. For orientation, lessons with an academic tutor start at £65 an hour. The prices page sets out the other levels.
+The price of a course depends on its format, the number of hours and the level of tutor, and we give it after a first conversation, once the right programme is clear. For orientation, lessons with an academic tutor start at £65 an hour. The [tutors overview](/tutors/) sets out the other levels.
 
 ## What we do not promise
 
@@ -62,7 +62,7 @@ It helps, and it is normally printed in school documents. If you are unsure, we 
 
 ### Is it one-to-one or in a group?
 
-The 2026 course ran online in small groups. One-to-one lessons with an ALBION tutor run through the year, at the rates on the prices page, and we confirm the format of the next intake with its dates.
+The 2026 course ran online in small groups. One-to-one lessons with an ALBION tutor run through the year, at the rates on the [tutors overview](/tutors/), and we confirm the format of the next intake with its dates.
 
 ### Can families outside the UK take part?
 

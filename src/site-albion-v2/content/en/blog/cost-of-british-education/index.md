@@ -45,7 +45,7 @@ For a school, multiply the termly fee by three, then add the charges, guardiansh
 
 ## What the figures leave out
 
-They leave out flights, visas, medical cover and the fees of an adviser. Advice and tutoring are paid for separately, and the published rates are on our prices page. How an application runs, by date and by UCAS fee, is covered on our page about [UCAS](/university-admissions/ucas/).
+They leave out flights, visas, medical cover and the fees of an adviser. Advice and tutoring are paid for separately. How an application runs, by date and by UCAS fee, is covered on our page about [UCAS](/university-admissions/ucas/).
 
 ## Questions and answers
 

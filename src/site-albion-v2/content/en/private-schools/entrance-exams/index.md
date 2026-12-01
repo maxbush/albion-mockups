@@ -78,7 +78,7 @@ ALBION has more than 150 tutors across time zones. For a tutor for 11+ exam prep
 | Specialist tutor | from £85 | from £110 |
 | Senior specialist tutor | from £95 | from £150 |
 
-The level is agreed with you, and the number of hours depends on what the assessment shows. Other fees are on the prices page; the [tutors section](/tutors/) covers lessons in general, including [GCSE](/tutors/gcse/) and [A-Level](/tutors/a-level/).
+The level is agreed with you, and the number of hours depends on what the assessment shows. Rates and a general overview of lessons are in the [tutors section](/tutors/), including [GCSE](/tutors/gcse/) and [A-Level](/tutors/a-level/).
 
 ## When the plan has to change
 

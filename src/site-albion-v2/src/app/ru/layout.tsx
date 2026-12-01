@@ -8,11 +8,14 @@ export const dynamicParams = false;
 
 export function generateMetadata(): Metadata {
   const dict = getDictionary("ru");
+  const ruOnly = process.env.NEXT_PUBLIC_RU_ONLY === "1";
   return {
     title: { absolute: dict.meta.title },
     description: dict.meta.description,
     ...social(dict.meta.title, dict.meta.description, "/ru/", "ru"),
-    alternates: { canonical: "/ru/", languages: { "en-GB": "/", ru: "/ru/", "x-default": "/" } },
+    alternates: ruOnly
+      ? { canonical: "/ru/" }
+      : { canonical: "/ru/", languages: { "en-GB": "/", ru: "/ru/", "x-default": "/" } },
   };
 }
 

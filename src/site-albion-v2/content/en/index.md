@@ -32,7 +32,7 @@ Each decision in the British system shapes the next: the school sets the exam su
 
 At every stage the order is the same. The academic profile, the requirements of the school or programme and the longer-term goal are examined first, and a timetable of actions follows. University applications move through four phases: research and choice of direction, shaping the profile, preparing the application, and the decision with a fallback. The fallback is built early, since a single offer is not a plan.
 
-Fees are published. A university consultation with a written report starts at £350 and a full programme at £6,000, depending on the destination and the number of phases. The prices page shows how it adds up.
+A university consultation with a written report starts at £350 and a full programme at £6,000, depending on the destination and the number of phases. The exact scope and stages are discussed at the first consultation.
 
 ## What ALBION handles, and what it cannot
 

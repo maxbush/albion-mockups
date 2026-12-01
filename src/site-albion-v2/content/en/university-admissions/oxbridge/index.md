@@ -78,7 +78,7 @@ The work begins with a consultation and written report at £500, which includes 
 
 The full programme is £9,500; paid stage by stage, it comes to £10,500. Stage 4 is free on the full programme.
 
-Academic preparation is billed separately by the hour. For tests and interviews a specialist tutor starts at £110 an hour and suits competitive applications, while a senior specialist starts at £150 and is chosen for the most competitive cases and for in-depth preparation. Other rates are on the prices page.
+Academic preparation is billed separately by the hour. For tests and interviews a specialist tutor starts at £110 an hour and suits competitive applications, while a senior specialist starts at £150 and is chosen for the most competitive cases and for in-depth preparation. Other rates are on the [tutors overview](/tutors/).
 
 ## What we cannot promise
 

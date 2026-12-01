@@ -6,7 +6,18 @@ import { social } from "@/lib/seo";
 
 export const dynamicParams = false;
 
+const RU_ONLY = process.env.NEXT_PUBLIC_RU_ONLY === "1";
+
 export function generateMetadata(): Metadata {
+  if (RU_ONLY) {
+    const dict = getDictionary("ru");
+    return {
+      title: { absolute: dict.meta.title },
+      description: dict.meta.description,
+      ...social(dict.meta.title, dict.meta.description, "/ru/", "ru"),
+      alternates: { canonical: "/ru/" },
+    };
+  }
   const dict = getDictionary("en");
   return {
     title: { absolute: dict.meta.title },
@@ -17,5 +28,5 @@ export function generateMetadata(): Metadata {
 }
 
 export default function EnLayout({ children }: { children: ReactNode }) {
-  return <LangChrome lang="en">{children}</LangChrome>;
+  return <LangChrome lang={RU_ONLY ? "ru" : "en"}>{children}</LangChrome>;
 }

@@ -60,7 +60,7 @@ We do not publish a ranking or name schools. The shortlist of up to ten starts f
 
 Published market figures for fees at private boarding schools, per term, are £9,500–15,000 for pupils aged 8–13 and £13,000–18,000 for pupils aged 11–18, over three terms a year. A registration fee, exam fees and the cost of travel and holidays come on top.
 
-What we charge is settled after the form and the first consultation, and it rises with the length of the shortlist and the hours of preparation. Tutoring hours are billed separately, at the rates on the prices page. For the wider picture, see our overview of [private schools in the UK](/private-schools/).
+What we charge is settled after the form and the first consultation, and it rises with the length of the shortlist and the hours of preparation. Tutoring hours are billed separately, at the rates on the [tutors page](/tutors/). For the wider picture, see our overview of [private schools in the UK](/private-schools/).
 
 ## Competition, timing and what can go wrong
 

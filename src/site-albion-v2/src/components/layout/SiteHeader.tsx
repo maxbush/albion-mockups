@@ -22,6 +22,7 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
 
   const nav = getNav(lang);
   const t = getDictionary(lang).header;
+  const ruOnly = process.env.NEXT_PUBLIC_RU_ONLY === "1";
   const homePath = path(lang, "home");
   const normalized = (pathname ?? homePath).replace(/\/+$/, "") || homePath.replace(/\/$/, "");
   const ctaHref = normalized === homePath.replace(/\/$/, "") ? "#consultation" : path(lang, "apply");
@@ -231,20 +232,22 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
           <span className={styles.ctaShort}>{t.ctaShort}</span>
         </Link>
 
-        <nav className={styles.lang} aria-label={t.langSwitch}>
-          {locales.map((l) => (
-            <Link
-              key={l}
-              href={pairUrl(l)}
-              className={styles.langLink}
-              data-active={l === lang ? "true" : "false"}
-              aria-current={l === lang ? "true" : undefined}
-              onClick={closeAll}
-            >
-              {l.toUpperCase()}
-            </Link>
-          ))}
-        </nav>
+        {!ruOnly && (
+          <nav className={styles.lang} aria-label={t.langSwitch}>
+            {locales.map((l) => (
+              <Link
+                key={l}
+                href={pairUrl(l)}
+                className={styles.langLink}
+                data-active={l === lang ? "true" : "false"}
+                aria-current={l === lang ? "true" : undefined}
+                onClick={closeAll}
+              >
+                {l.toUpperCase()}
+              </Link>
+            ))}
+          </nav>
+        )}
 
         <button
           ref={burgerRef}
@@ -319,20 +322,22 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
             <Link href={ctaHref} className="btn btn-brass w-full" onClick={closeAll}>
               {t.cta}
             </Link>
-            <nav className={styles.langMobile} aria-label={t.langSwitch}>
-              {locales.map((l) => (
-                <Link
-                  key={l}
-                  href={pairUrl(l)}
-                  className={styles.langLink}
-                  data-active={l === lang ? "true" : "false"}
-                  aria-current={l === lang ? "true" : undefined}
-                  onClick={closeAll}
-                >
-                  {l.toUpperCase()}
-                </Link>
-              ))}
-            </nav>
+            {!ruOnly && (
+              <nav className={styles.langMobile} aria-label={t.langSwitch}>
+                {locales.map((l) => (
+                  <Link
+                    key={l}
+                    href={pairUrl(l)}
+                    className={styles.langLink}
+                    data-active={l === lang ? "true" : "false"}
+                    aria-current={l === lang ? "true" : undefined}
+                    onClick={closeAll}
+                  >
+                    {l.toUpperCase()}
+                  </Link>
+                ))}
+              </nav>
+            )}
           </div>
         </nav>
       </div>

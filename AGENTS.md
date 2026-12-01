@@ -4,11 +4,13 @@
 
 Source: `src/site-albion-v2`.
 
+The current preview/first-launch mode is RU-only. Build it with `NEXT_PUBLIC_RU_ONLY=1`; this keeps EN markdown in `content/en` but excludes EN pages from the generated static artifact. Omit the variable later for the bilingual EN/RU build. In Windows PowerShell use `$env:NEXT_PUBLIC_RU_ONLY="1"; npm run build; Remove-Item Env:NEXT_PUBLIC_RU_ONLY`.
+
 ```bash
 cd src/site-albion-v2
 npm run typecheck
 npm run lint
-npm run build
+NEXT_PUBLIC_RU_ONLY=1 npm run build
 ```
 
 The production build is exported to `src/site-albion-v2/out` and must be mirrored into the tracked deploy artifact `albion-v2/` at the repository root. On Windows, run robocopy through PowerShell rather than Git Bash so `/MIR` is not rewritten as a path:
@@ -25,7 +27,7 @@ python -m http.server 3200 --bind 127.0.0.1  # from the parent directory
 node src/site-albion-v2/scripts/crawl-check.mjs http://127.0.0.1:3200/albion-mockups/albion-v2
 ```
 
-Current known crawler noise: intentional `TBC` text in the home crests block and an em dash in English apply-page copy; these are not necessarily broken assets or regressions.
+Current known crawler noise: intentional `TBC` text in the home crests block. In bilingual builds, an em dash in English apply-page copy may also appear; these are not necessarily broken assets or regressions.
 
 ## Enquiry form endpoint
 

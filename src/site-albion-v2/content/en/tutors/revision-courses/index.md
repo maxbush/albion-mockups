@@ -57,7 +57,7 @@ When a student is also going through university admissions, a consultant can see
 
 What a course costs depends on its format, the number of hours and the level of tutor, and we give a figure after a first conversation with the family. One-to-one lesson rates are on the [tutors overview](/tutors/), but they are lesson rates, not the price of a course.
 
-The prices page describes each level. An [academic assessment](/assessment/) is the quickest way to learn how much work a student needs.
+The [tutors overview](/tutors/) describes each level. An [academic assessment](/assessment/) is the quickest way to learn how much work a student needs.
 
 ## Questions and answers
 
@@ -71,7 +71,7 @@ Not always. If the basics are missing, a whole syllabus cannot be rebuilt in a s
 
 ### Are courses one-to-one or in groups?
 
-ALBION revision courses run in small groups. The published rates are for one-to-one lessons, and that format is discussed separately.
+ALBION revision courses run in small groups. The rates on the [tutors overview](/tutors/) are for one-to-one lessons, and that format is discussed separately.
 
 ### Can a course take place in person in Oxford?
 

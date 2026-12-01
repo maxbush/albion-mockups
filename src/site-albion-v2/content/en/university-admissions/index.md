@@ -54,7 +54,7 @@ Every engagement opens with a consultation with the student and parents and a wr
 
 The full programme is £6,000; bought stage by stage the total is £6,850. Clients on the full programme receive stage 4 at no extra charge. Oxbridge is priced separately, at £9,500 and £10,500, and its stages differ.
 
-Academic preparation sits outside the programme. Subject lessons, preparation for admissions tests and interviews, and mentoring are billed separately, so the family decides how much to take and at what level, and ALBION fits the lessons into the plan. An academic tutor starts at £65 an hour. A specialist tutor starts at £85 for academic lessons and £110 for admissions tests and interviews; a senior specialist at £95 and £150. The level is agreed with the family according to how demanding the application is. The [tutors section](/tutors/) describes the teachers, and every rate is listed on the prices page.
+Academic preparation sits outside the programme. Subject lessons, preparation for admissions tests and interviews, and mentoring are billed separately, so the family decides how much to take and at what level, and ALBION fits the lessons into the plan. An academic tutor starts at £65 an hour. A specialist tutor starts at £85 for academic lessons and £110 for admissions tests and interviews; a senior specialist at £95 and £150. The level is agreed with the family according to how demanding the application is. The [tutors section](/tutors/) describes the teachers and lists every hourly rate.
 
 ## Where to go next
 

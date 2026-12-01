@@ -100,4 +100,4 @@ Early enough to compare options. Places on each date are limited, and some Inves
 
 [Describe your child and the summer you have in mind](/apply/)
 
-Fees for ALBION's other services are on the prices page.
+Fees for ALBION's other services are quoted after an initial consultation.
