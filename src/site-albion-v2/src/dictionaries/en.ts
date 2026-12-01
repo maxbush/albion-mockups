@@ -286,7 +286,7 @@ export const en: Dictionary = {
     resources: "Worth reading:",
     guideParents: "Parents' guide",
     guideInterview: "Interview guide",
-    imgAlt: "Watercolour: the Radcliffe Camera in Oxford seen through open wrought-iron gates",
+    imgAlt: "Watercolour: a flowering tree and lawn seen through a stone college arch",
   },
 
   resources: {
