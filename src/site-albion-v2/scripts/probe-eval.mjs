@@ -29,7 +29,7 @@ if (+scrollY) {
   await send("Runtime.evaluate", { expression: `window.scrollTo(0,${+scrollY})` });
   await sleep(700);
 }
-const res = await send("Runtime.evaluate", { expression: expr, returnByValue: true });
+const res = await send("Runtime.evaluate", { expression: expr, returnByValue: true, awaitPromise: true });
 console.log(JSON.stringify(res.result.result.value ?? res.result.result, null, 0));
 if (shot) {
   const s = await send("Page.captureScreenshot", { format: "png" });
