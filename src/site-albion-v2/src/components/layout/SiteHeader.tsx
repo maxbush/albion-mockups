@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, type FocusEvent } from "react";
@@ -126,7 +127,14 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
     <header className={styles.header} data-solid={isSolid ? "true" : "false"}>
       <div className={styles.bar}>
         <Link href={homePath} className={styles.brand} aria-label={t.brandAria} onClick={closeAll}>
-          <span className={styles.brandWord}>ALBION</span>
+          <Image
+            src="/images/brand/Albion_Horizontal_Cream-FFFCF0.svg"
+            alt=""
+            width={1233}
+            height={349}
+            priority
+            className={styles.brandLogo}
+          />
         </Link>
 
         <nav

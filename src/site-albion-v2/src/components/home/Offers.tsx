@@ -1,45 +1,63 @@
 import { getDictionary, type Locale } from "@/lib/i18n";
-import { Tbc } from "@/components/ui/Tbc";
 
 type Entry = {
   name: string;
   city: string;
-  /** File in /public/images/crests. Free-licence arms from Wikimedia Commons, see CREDITS.md next to the files. */
+  /** Local brand mark prepared from the institution's official site favicon, touch icon or logo asset. */
   crest: string;
 };
 
-/**
- * Placeholders until the client sends the real list of schools and universities
- * and confirms that their arms may be shown. The block says so ("TBC").
- */
 const UNIVERSITIES: Entry[] = [
-  { name: "Oxford", city: "Oxford", crest: "oxford.png" },
-  { name: "Cambridge", city: "Cambridge", crest: "cambridge.png" },
-  { name: "UCL", city: "London", crest: "ucl.png" },
-  { name: "Imperial", city: "London", crest: "imperial.png" },
-  { name: "LSE", city: "London", crest: "lse.png" },
-  { name: "King's College", city: "London", crest: "kings.png" },
-  { name: "Durham", city: "Durham", crest: "durham.png" },
-  { name: "Bristol", city: "Bristol", crest: "bristol.png" },
+  { name: "Oxford", city: "Oxford", crest: "oxford.webp" },
+  { name: "Imperial", city: "London", crest: "imperial.webp" },
+  { name: "Warwick", city: "Coventry", crest: "warwick.webp" },
+  { name: "UCL", city: "London", crest: "ucl.webp" },
+  { name: "King's College", city: "London", crest: "kcl.webp" },
+  { name: "Edinburgh", city: "Edinburgh", crest: "edinburgh.webp" },
+  { name: "Bocconi", city: "Milan", crest: "bocconi.webp" },
+  { name: "Bath", city: "Bath", crest: "bath.webp" },
+  { name: "Oxford Brookes", city: "Oxford", crest: "oxford-brookes.webp" },
+  { name: "Reading", city: "Reading", crest: "reading.webp" },
+  { name: "Loughborough", city: "Loughborough", crest: "loughborough.webp" },
+  { name: "CUNY", city: "New York", crest: "cuny.webp" },
+  { name: "UC Riverside", city: "Riverside", crest: "uc-riverside.webp" },
+  { name: "Nevada Reno", city: "Reno", crest: "nevada-reno.webp" },
+  { name: "Temple", city: "Philadelphia", crest: "temple.webp" },
+  { name: "Dartmouth", city: "Hanover", crest: "dartmouth.webp" },
 ];
 
 const SCHOOLS: Entry[] = [
-  { name: "Eton", city: "Windsor", crest: "eton.jpg" },
-  { name: "Winchester", city: "Winchester", crest: "winchester.png" },
-  { name: "Westminster", city: "London", crest: "westminster.png" },
-  { name: "St Paul's", city: "London", crest: "stpauls.png" },
-  { name: "Charterhouse", city: "Godalming", crest: "charterhouse.png" },
-  { name: "Rugby", city: "Rugby", crest: "rugby.png" },
-  { name: "Marlborough", city: "Marlborough", crest: "marlborough.png" },
-  { name: "Roedean", city: "Brighton", crest: "roedean.png" },
+  { name: "NLCS Dubai", city: "Dubai", crest: "nlcs-dubai.webp" },
+  { name: "NatMatSci", city: "Coventry", crest: "natmatsci.webp" },
+  { name: "Fulham Prep", city: "London", crest: "fulham-prep.webp" },
+  { name: "Canford", city: "Wimborne", crest: "canford.webp" },
+  { name: "Windlesham House", city: "West Sussex", crest: "windlesham.webp" },
+  { name: "Chandlings", city: "Oxford", crest: "chandlings.webp" },
+  { name: "Oxford International", city: "Oxford", crest: "oxford-international.webp" },
+  { name: "King's College School", city: "Wimbledon", crest: "kcs-wimbledon.webp" },
+  { name: "Highgate", city: "London", crest: "highgate.webp" },
+  { name: "Magdalen College School", city: "Oxford", crest: "magdalen-college-school.webp" },
+  { name: "Brighton College", city: "Brighton", crest: "brighton-college.webp" },
+  { name: "Harrow", city: "London", crest: "harrow.webp" },
+  { name: "Radley College", city: "Abingdon", crest: "radley.webp" },
+  { name: "Oxford High", city: "Oxford", crest: "oxford-high.webp" },
+  { name: "d'Overbroeck's", city: "Oxford", crest: "doverbroecks.webp" },
+  { name: "King's Canterbury", city: "Canterbury", crest: "kings-canterbury.webp" },
+  { name: "Charterhouse", city: "Godalming", crest: "charterhouse.webp" },
+  { name: "Marlborough College", city: "Marlborough", crest: "marlborough.webp" },
+  { name: "St Edward's Oxford", city: "Oxford", crest: "st-edwards-oxford.webp" },
+  { name: "Dragon School", city: "Oxford", crest: "dragon-school.webp" },
+  { name: "Christ Church Cathedral", city: "Oxford", crest: "christ-church-cathedral.webp" },
+  { name: "Abingdon School", city: "Abingdon", crest: "abingdon.webp" },
+  { name: "Headington Rye", city: "Oxford", crest: "headington-rye.webp" },
 ];
 
 /**
- * Six copies of the list per strip: each half of the track (three copies) is wider than any screen,
+ * Four copies of the list per strip: each half of the track (two copies) is wider than any screen,
  * so the loop has no empty gap on large monitors. Spacing is a margin on every card (not a flex gap),
  * so the track is exactly twice one half and the -50% shift lands on the identical picture.
  */
-const COPIES = 6;
+const COPIES = 4;
 
 function CrestStrip({ items, reverse = false, label }: { items: Entry[]; reverse?: boolean; label: string }) {
   const track = Array.from({ length: COPIES }, (_, copy) => items.map((s) => ({ ...s, copy }))).flat();
@@ -56,7 +74,7 @@ function CrestStrip({ items, reverse = false, label }: { items: Entry[]; reverse
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={`/images/crests/${s.crest}`}
+                src={`/images/institutions/${s.crest}`}
                 alt=""
                 width={48}
                 height={56}
@@ -74,7 +92,7 @@ function CrestStrip({ items, reverse = false, label }: { items: Entry[]; reverse
   );
 }
 
-/** Where ALBION families study today: two running strips of crests. The names are placeholders (TBC). */
+/** Where ALBION pupils and students study or have studied: two running strips of institution marks. */
 export default function Offers({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).offers;
   return (
@@ -91,7 +109,7 @@ export default function Offers({ lang }: { lang: Locale }) {
             </h2>
           </div>
           <p className="flex max-w-[44ch] flex-wrap items-center gap-2 text-[16px] leading-[1.7] text-ink-2/70 lg:col-span-4 lg:col-start-9">
-            {t.lead} <Tbc lang={lang} />
+            {t.lead}
           </p>
         </div>
       </div>

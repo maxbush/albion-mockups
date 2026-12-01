@@ -162,6 +162,9 @@ export interface Dictionary {
     successBody: string;
     successTitleOpenDay: string;
     successBodyOpenDay: string;
+    handoffTitle: string;
+    handoffBody: string;
+    handoffCta: string;
     another: string;
     errors: {
       form: string;

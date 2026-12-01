@@ -366,15 +366,14 @@ const NAV: Record<Locale, NavSection[]> = {
           items: [
             { label: "Магистратура", href: P.ru.masters, description: "Taught и research-программы." },
             { label: "Докторантура", href: P.ru.phd, description: "PhD и научное руководство." },
-            { label: "Управленческие программы", href: P.ru.management, description: "Дипломы и executive-курсы." },
+            { label: "Управленческие программы и дипломы", href: P.ru.management, description: "Дипломы и executive-курсы." },
           ],
         },
         {
           title: "MBA",
           items: [
-            { label: "Поступление на MBA", href: P.ru.mba, description: "Стратегия, эссе и интервью." },
-            { label: "Oxford Saïd MBA", href: P.ru.said, description: "Как читают заявку, эссе, интервью." },
-            { label: "Oxford Executive MBA", href: P.ru.emba, description: "Executive-формат Saïd." },
+            { label: "Поступление на MBA и EMBA", href: P.ru.mba, description: "Стратегия, эссе и интервью." },
+            { label: "Программы Oxford Saïd", href: P.ru.said, description: "Как оценивают заявку, эссе и интервью." },
           ],
         },
       ],

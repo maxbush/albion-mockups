@@ -1,11 +1,13 @@
 "use client";
 
 import { useId, useRef, useState, type FormEvent, type ReactNode } from "react";
-import { Tbc } from "@/components/ui/Tbc";
 import { getDictionary, type Locale } from "@/lib/i18n";
-import { validateEnquiry, type EnquiryErrors, type EnquiryField, type EnquiryKind } from "@/lib/enquiry";
+import { validateEnquiry, type EnquiryErrors, type EnquiryField, type EnquiryInput, type EnquiryKind } from "@/lib/enquiry";
+import { CONTACT } from "@/lib/site";
 
-type Status = "idle" | "sending" | "done";
+type Status = "idle" | "sending" | "done" | "handoff";
+
+const ENQUIRY_ENDPOINT = process.env.NEXT_PUBLIC_ENQUIRY_ENDPOINT;
 
 const FIELD_ORDER: EnquiryField[] = ["audience", "age", "stage", "year", "parentName", "studentName", "channel", "phone", "email", "message", "consent"];
 const STEP1_FIELDS: EnquiryField[] = ["audience", "age", "stage", "year"];
@@ -106,6 +108,7 @@ export default function EnquiryForm({
   const [age, setAge] = useState("");
   const [stage, setStage] = useState("");
   const [channel, setChannel] = useState("");
+  const [mailtoHref, setMailtoHref] = useState("");
   const formRef = useRef<HTMLFormElement>(null);
   const titleRef = useRef<HTMLParagraphElement>(null);
   const successRef = useRef<HTMLDivElement>(null);
@@ -146,6 +149,75 @@ export default function EnquiryForm({
     };
   }
 
+  function labelFor(options: ReadonlyArray<{ value: string; label: string }>, value: string) {
+    return options.find((option) => option.value === value)?.label ?? value;
+  }
+
+  function enquiryText(data: EnquiryInput) {
+    const labels =
+      lang === "ru"
+        ? {
+            type: "Тип заявки",
+            consultation: "Консультация",
+            openDay: "День открытых дверей",
+            audience: "Кто поступает",
+            age: "Возраст ученика",
+            stage: "Интересует",
+            year: "Год поступления",
+            name: "Имя родителя/клиента",
+            student: "Имя и фамилия студента",
+            channel: "Предпочтительная связь",
+            phone: "WhatsApp или Telegram",
+            email: "Email",
+            message: "Подробнее о запросе",
+          }
+        : {
+            type: "Enquiry type",
+            consultation: "Consultation",
+            openDay: "Open day",
+            audience: "Who is applying",
+            age: "Student age",
+            stage: "Interested in",
+            year: "Planned start year",
+            name: "Parent/client name",
+            student: "Student name",
+            channel: "Preferred contact",
+            phone: "WhatsApp or Telegram",
+            email: "Email",
+            message: "More about the enquiry",
+          };
+    const rows = [
+      [labels.type, data.kind === "open_day" ? labels.openDay : labels.consultation],
+      [labels.audience, labelFor(t.audienceOptions, data.audience)],
+      [labels.age, data.age],
+      [labels.stage, labelFor([...t.stageChildOptions, ...t.stageSelfOptions], data.stage)],
+      [labels.year, data.year],
+      [labels.name, data.parentName],
+      [labels.student, data.studentName],
+      [labels.channel, labelFor(t.channelOptions, data.channel)],
+      [labels.phone, data.phone],
+      [labels.email, data.email],
+      [labels.message, data.message],
+    ];
+    return rows.filter(([, value]) => value).map(([label, value]) => `${label}: ${value}`).join("\n");
+  }
+
+  function mailtoFor(data: EnquiryInput) {
+    const subject = lang === "ru" ? "Заявка с сайта ALBION" : "ALBION website enquiry";
+    return `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(enquiryText(data))}`;
+  }
+
+  function finish(status: Status) {
+    formRef.current?.reset();
+    setAudience("");
+    setAge("");
+    setStage("");
+    setChannel("");
+    setStep(twoStep ? 1 : 2);
+    setStatus(status);
+    requestAnimationFrame(() => successRef.current?.focus());
+  }
+
   function goToStep2() {
     const check = validateEnquiry({ ...readPayload(), parentName: "xx", studentName: "xx", channel: "email", phone: "+44 700", email: "a@b.co", consent: true }, t.errors);
     const stepErrors: EnquiryErrors = {};
@@ -166,7 +238,6 @@ export default function EnquiryForm({
       goToStep2();
       return;
     }
-    const form = event.currentTarget;
     const payload = readPayload();
 
     const check = validateEnquiry(payload, t.errors);
@@ -183,37 +254,64 @@ export default function EnquiryForm({
       return;
     }
 
+    if (!check.data) return;
+
     setErrors({});
     setStatus("sending");
     try {
-      // Static demo build: no backend — simulate a successful submission.
-      await new Promise((resolve) => setTimeout(resolve, 600));
-      form.reset();
-      setAudience("");
-      setAge("");
-      setStage("");
-      setChannel("");
-      setStep(twoStep ? 1 : 2);
-      setStatus("done");
-      requestAnimationFrame(() => successRef.current?.focus());
+      if (check.spam) {
+        // Honeypot submissions are acknowledged but never leave the browser.
+        finish("done");
+        return;
+      }
+
+      if (ENQUIRY_ENDPOINT) {
+        const response = await fetch(ENQUIRY_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ...check.data, lang, page: window.location.pathname }),
+        });
+        if (!response.ok) throw new Error(`Enquiry endpoint returned ${response.status}`);
+        finish("done");
+        return;
+      }
+
+      // Static-hosting fallback: hand the completed enquiry to the visitor's email client
+      // instead of pretending that a non-existent backend received it.
+      const href = mailtoFor(check.data);
+      setMailtoHref(href);
+      finish("handoff");
+      window.setTimeout(() => {
+        window.location.href = href;
+      }, 50);
     } catch {
-      setStatus("idle");
+      const href = mailtoFor(check.data);
+      setMailtoHref(href);
+      finish("handoff");
     }
   }
 
-  if (status === "done") {
+  if (status === "done" || status === "handoff") {
+    const handoff = status === "handoff";
     return (
       <div ref={successRef} tabIndex={-1} role="status" className="py-4">
         <span aria-hidden="true" className="block h-px w-14 bg-brass" />
         <p className="mt-6 font-display text-[clamp(1.8rem,1.3rem+1.4vw,2.6rem)] leading-[1.1] font-light">
-          {kind === "open_day" ? t.successTitleOpenDay : t.successTitle}
+          {handoff ? t.handoffTitle : kind === "open_day" ? t.successTitleOpenDay : t.successTitle}
         </p>
         <p className="mt-4 max-w-[44ch] text-[16px] leading-[1.7] text-ink-2/80">
-          {kind === "open_day" ? t.successBodyOpenDay : t.successBody}
+          {handoff ? t.handoffBody : kind === "open_day" ? t.successBodyOpenDay : t.successBody}
         </p>
-        <button type="button" className="btn btn-ghost mt-8" onClick={() => setStatus("idle")}>
-          {t.another}
-        </button>
+        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+          {handoff && mailtoHref && (
+            <a href={mailtoHref} className="btn btn-brass">
+              {t.handoffCta}
+            </a>
+          )}
+          <button type="button" className="btn btn-ghost" onClick={() => setStatus("idle")}>
+            {t.another}
+          </button>
+        </div>
       </div>
     );
   }
@@ -408,7 +506,7 @@ export default function EnquiryForm({
                 aria-describedby={describedBy("consent")}
               />
               <span>
-                {t.consentPre} <Tbc lang={lang} />
+                {t.consentPre}
               </span>
             </label>
             {errors.consent && (

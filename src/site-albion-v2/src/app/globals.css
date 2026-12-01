@@ -397,14 +397,14 @@
   display: flex;
   width: max-content;
   will-change: transform;
-  animation: strip-scroll 138s linear infinite;
+  animation: strip-scroll 230s linear infinite;
 }
 .strip-item {
   margin-right: 14px;
 }
 .strip-track-rev {
   animation-name: strip-scroll-rev;
-  animation-duration: 156s;
+  animation-duration: 260s;
 }
 .strip-track:hover,
 .strip-track:focus-within {

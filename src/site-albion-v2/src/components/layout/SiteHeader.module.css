@@ -41,12 +41,10 @@
   text-decoration: none;
 }
 
-.brandWord {
-  font-family: var(--font-display);
-  font-weight: 500;
-  font-size: 24px;
-  letter-spacing: 0.32em;
-  margin-right: -0.32em;
+.brandLogo {
+  display: block;
+  width: 150px;
+  height: auto;
 }
 
 /* ── Desktop navigation ── */
@@ -445,8 +443,8 @@
     padding: 0 14px;
     letter-spacing: 0.06em;
   }
-  .brandWord {
-    font-size: 22px;
+  .brandLogo {
+    width: 138px;
   }
 }
 

@@ -10,6 +10,7 @@ const leadership = [
   { name: "William Knox", nameRu: "Уильям Нокс" },
   { name: "Vladimir Ivanov-Krymskiy", nameRu: "Владимир Иванов-Крымский" },
   { name: "Jonathan Mintram", nameRu: "Джонатан Минтрэм" },
+  { name: "Anastasia Kraevskaya", nameRu: "Анастасия Краевская" },
 ];
 
 export default function Team({ lang }: { lang: Locale }) {
@@ -68,7 +69,7 @@ export default function Team({ lang }: { lang: Locale }) {
           </p>
           <figure className="mt-6" data-reveal>
             <div
-              className="relative overflow-hidden border border-cream/12 bg-[#f3efe3] shadow-[0_22px_50px_-28px_rgba(0,0,0,0.75)]"
+              className="relative overflow-hidden bg-[#f3efe3] shadow-[0_22px_50px_-28px_rgba(0,0,0,0.75)]"
               style={{ aspectRatio: "907 / 756" }}
             >
               <Image
@@ -76,7 +77,11 @@ export default function Team({ lang }: { lang: Locale }) {
                 alt={groupAlt}
                 fill
                 sizes="(min-width: 1024px) 42vw, 100vw"
-                className="object-cover object-[center_35%]"
+                className="object-cover object-[center_35%] brightness-[0.91] contrast-[0.96] sepia-[0.16]"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 shadow-[inset_0_0_90px_rgba(15,21,34,0.24)]"
               />
             </div>
           </figure>

@@ -26,3 +26,7 @@ node src/site-albion-v2/scripts/crawl-check.mjs http://127.0.0.1:3200/albion-moc
 ```
 
 Current known crawler noise: intentional `TBC` text in the home crests block and an em dash in English apply-page copy; these are not necessarily broken assets or regressions.
+
+## Enquiry form endpoint
+
+`EnquiryForm` posts JSON to `NEXT_PUBLIC_ENQUIRY_ENDPOINT` when that public env var is set at build time. Because the deploy artifact is static, there is no server-side fallback: without the endpoint the form opens a pre-filled email to `info@albionconsult.co.uk` and honestly labels it as an email handoff rather than a submitted enquiry.

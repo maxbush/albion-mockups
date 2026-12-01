@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { CONTACT, SOCIALS, getNav, path } from "@/lib/site";
@@ -10,12 +11,13 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
       <div className="container-x pt-[clamp(64px,9vw,120px)] pb-10">
         <div className="grid gap-12 lg:grid-cols-12 lg:items-end lg:gap-8">
           <div className="lg:col-span-7">
-            <p
-              aria-hidden="true"
-              className="font-display text-[clamp(3.4rem,1.6rem+9vw,10.5rem)] leading-[0.82] font-light tracking-[0.16em] text-cream/90"
-            >
-              ALBION
-            </p>
+            <Image
+              src="/images/brand/Albion_Horizontal_Cream-FFFCF0.svg"
+              alt="ALBION Oxford"
+              width={1233}
+              height={349}
+              className="h-auto w-[min(100%,44rem)] opacity-90"
+            />
             <p className="mt-7 max-w-[46ch] text-[16px] leading-[1.65] text-cream/75">{t.tag}</p>
           </div>
 
