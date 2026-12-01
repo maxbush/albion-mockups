@@ -42,8 +42,8 @@ export default function Team({ lang }: { lang: Locale }) {
               <dl className="mt-5 border-t border-cream/15">
                 {t.results.map((r) => (
                   <div key={r.cap} className="flex flex-wrap items-center justify-between gap-4 border-b border-cream/15 py-4">
-                    <dt className="text-[15px] text-cream/85">{r.cap}</dt>
                     <dd className="font-display text-[24px] font-light text-brass">{r.n}</dd>
+                    <dt className="text-[15px] text-cream/85">{r.cap}</dt>
                   </div>
                 ))}
               </dl>
