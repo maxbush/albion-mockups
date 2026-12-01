@@ -70,6 +70,7 @@ export const en: Dictionary = {
     openMenu: "Open menu",
     closeMenu: "Close menu",
     openSection: "Open",
+    sectionMenu: "Section menu",
     langSwitch: "Language",
     brandAria: "ALBION, home",
     skip: "Skip to content",

@@ -91,6 +91,25 @@
   transform: scaleX(1);
 }
 
+.navItemControl {
+  display: inline-flex;
+  align-items: center;
+}
+
+.navParentLink {
+  padding-right: 4px;
+}
+
+.navToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 44px;
+  color: inherit;
+  cursor: pointer;
+}
+
 .chev {
   width: 6px;
   height: 6px;
@@ -101,7 +120,7 @@
   transition: transform 0.3s var(--ease-out);
 }
 
-.navButton[aria-expanded="true"] .chev {
+.navToggle[aria-expanded="true"] .chev {
   transform: translate3d(0, 1px, 0) rotate(-135deg);
 }
 
@@ -415,6 +434,12 @@
   .navButton::after {
     left: 8px;
     right: 8px;
+  }
+  .navParentLink {
+    padding-right: 2px;
+  }
+  .navToggle {
+    width: 19px;
   }
   .cta {
     padding: 0 14px;

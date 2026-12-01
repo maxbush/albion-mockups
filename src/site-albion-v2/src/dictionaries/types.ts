@@ -15,6 +15,7 @@ export interface Dictionary {
     openMenu: string;
     closeMenu: string;
     openSection: string;
+    sectionMenu: string;
     langSwitch: string;
     brandAria: string;
     skip: string;

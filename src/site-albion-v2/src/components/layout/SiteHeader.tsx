@@ -158,20 +158,25 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
               }
               return (
                 <li key={section.id} onMouseEnter={() => openOnHover(section.id)}>
-                  <button
-                    id={`nav-btn-${section.id}`}
-                    type="button"
-                    className={styles.navButton}
-                    aria-expanded={open}
-                    aria-controls={`nav-panel-${section.id}`}
-                    onClick={() => {
-                      window.clearTimeout(hoverTimer.current);
-                      setOpenId(open ? null : section.id);
-                    }}
-                  >
-                    {section.short ?? section.label}
-                    <span className={styles.chev} aria-hidden="true" />
-                  </button>
+                  <div className={styles.navItemControl}>
+                    <Link href={section.href} className={`${styles.navButton} ${styles.navParentLink}`} onClick={closeAll}>
+                      {section.short ?? section.label}
+                    </Link>
+                    <button
+                      id={`nav-btn-${section.id}`}
+                      type="button"
+                      className={styles.navToggle}
+                      aria-expanded={open}
+                      aria-controls={`nav-panel-${section.id}`}
+                      aria-label={`${t.sectionMenu}: ${section.label}`}
+                      onClick={() => {
+                        window.clearTimeout(hoverTimer.current);
+                        setOpenId(open ? null : section.id);
+                      }}
+                    >
+                      <span className={styles.chev} aria-hidden="true" />
+                    </button>
+                  </div>
 
                   <div id={`nav-panel-${section.id}`} className={styles.panel} data-open={open ? "true" : "false"}>
                     <div className={styles.panelInner}>

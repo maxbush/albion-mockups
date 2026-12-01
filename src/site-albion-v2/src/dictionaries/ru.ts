@@ -70,6 +70,7 @@ export const ru: Dictionary = {
     openMenu: "Открыть меню",
     closeMenu: "Закрыть меню",
     openSection: "Открыть раздел",
+    sectionMenu: "Подменю раздела",
     langSwitch: "Язык",
     brandAria: "ALBION: на главную",
     skip: "К содержимому",
