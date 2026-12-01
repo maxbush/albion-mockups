@@ -107,6 +107,7 @@ export default function EnquiryForm({
   const [audience, setAudience] = useState("");
   const [age, setAge] = useState("");
   const [stage, setStage] = useState("");
+  const [year, setYear] = useState("");
   const [channel, setChannel] = useState("");
   const [mailtoHref, setMailtoHref] = useState("");
   const formRef = useRef<HTMLFormElement>(null);
@@ -137,7 +138,7 @@ export default function EnquiryForm({
       audience,
       age: audience === "child" ? age : "",
       stage,
-      year: String(fd.get("year") ?? ""),
+      year,
       parentName: String(fd.get("parentName") ?? ""),
       studentName: audience === "child" ? String(fd.get("studentName") ?? "") : "",
       channel,
@@ -212,6 +213,7 @@ export default function EnquiryForm({
     setAudience("");
     setAge("");
     setStage("");
+    setYear("");
     setChannel("");
     setStep(twoStep ? 1 : 2);
     setStatus(status);
@@ -386,6 +388,8 @@ export default function EnquiryForm({
                 inputMode="numeric"
                 maxLength={20}
                 className="field-control"
+                value={year}
+                onChange={(event) => setYear(event.target.value)}
                 aria-invalid={Boolean(errors.year)}
                 aria-describedby={describedBy("year")}
               />
