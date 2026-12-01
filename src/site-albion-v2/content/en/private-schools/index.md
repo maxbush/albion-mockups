@@ -43,7 +43,7 @@ Schools charge by the term, three terms a year. The ranges below are published m
 
 Each school sets its own fee.
 
-ALBION's fees are separate and are quoted after the application form and a first conversation. They depend on the child's age, the length of the shortlist and the amount of preparation. Tutoring is billed at published hourly rates, from £65 an hour for academic subjects.
+ALBION's fees are separate and are quoted after the application form and a first conversation. They depend on the child's age, the length of the shortlist and the amount of preparation. Tutoring rates start at £65 an hour for academic subjects.
 
 ## State schools and international families
 
