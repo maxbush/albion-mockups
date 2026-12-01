@@ -15,7 +15,7 @@ publish: true
 ## Адрес и реквизиты
 
 - Albion Consult Limited, регистрационный номер компании 11787216
-- Адрес: 234 Botley Road, New Barclay House, Oxford OX2 0HP, United Kingdom
+- Адрес: 234 Botley Road, New Barclay House, Oxford OX2 0HP, United Kingdom
 - Телефон: +44 (0) 1865 236391
 - Email: info@albionconsult.co.uk
 - Сайт: albion-consult.com

@@ -44,4 +44,4 @@
 :HL["/albion-mockups/albion-v2/images/institutions/christ-church-cathedral.webp","image"]
 :HL["/albion-mockups/albion-v2/images/institutions/abingdon.webp","image"]
 :HL["/albion-mockups/albion-v2/images/institutions/headington-rye.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"T2uws5qaS-E8mM_RFb93C"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"utZpUXaW1QY6hk4w-Hi9-"}
