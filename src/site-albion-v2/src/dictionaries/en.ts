@@ -295,7 +295,7 @@ export const en: Dictionary = {
     title: "Three guides",
     titleEm: "for families",
     lead: "Each guide is an article you can read on the site. They explain how the process works. Dates and requirements change, so confirm them with the school, the university or the test provider.",
-    imgAlt: "Watercolour: a spreading tree on a lawn before an Oxford college tower",
+    imgAlt: "Watercolour: the Radcliffe Camera, Oxford University's library, through open gates",
     listAria: "Guides",
     cards: [
       {

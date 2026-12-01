@@ -12,7 +12,7 @@ export default function Resources({ lang }: { lang: Locale }) {
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-8">
         <figure className="mx-auto w-full max-w-[420px] self-start lg:sticky lg:top-[calc(var(--header-h)+40px)] lg:col-span-5 lg:max-w-none" data-reveal>
           <Image
-            src="/images/resources-magdalen.webp"
+            src="/images/resources-radcliffe.webp"
             alt={t.imgAlt}
             width={1200}
             height={800}
