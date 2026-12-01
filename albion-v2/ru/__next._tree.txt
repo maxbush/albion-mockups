@@ -1,4 +1,4 @@
-:HL["/albion-mockups/albion-v2/_next/static/chunks/06y.-e4jno99c.css","style"]
+:HL["/albion-mockups/albion-v2/_next/static/chunks/12ue502cnua4o.css","style"]
 :HL["/albion-mockups/albion-v2/_next/static/chunks/07~q1h3vo213~.css","style"]
 :HL["/albion-mockups/albion-v2/_next/static/media/01e4147cff8141ee-s.p.10ked.7w885.g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/albion-mockups/albion-v2/_next/static/media/0ee4b8f05dcd9fee-s.p.0jr2jo04zlceh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -44,4 +44,4 @@
 :HL["/albion-mockups/albion-v2/images/institutions/christ-church-cathedral.webp","image"]
 :HL["/albion-mockups/albion-v2/images/institutions/abingdon.webp","image"]
 :HL["/albion-mockups/albion-v2/images/institutions/headington-rye.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"l26YoAXFgK2HCIebkVN-g"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"clMmcTyKIwcYo39x4IA_K"}

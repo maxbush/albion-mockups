@@ -3,7 +3,7 @@ import { getDictionary, type Locale } from "@/lib/i18n";
 type Entry = {
   name: string;
   city: string;
-  /** Local brand mark prepared from the institution's official site favicon, touch icon or logo asset. */
+  /** Local brand mark prepared from the institution's official logo, wordmark or heraldic crest. */
   crest: string;
 };
 
@@ -59,7 +59,7 @@ const SCHOOLS: Entry[] = [
  */
 const COPIES = 4;
 
-function CrestStrip({ items, reverse = false, label }: { items: Entry[]; reverse?: boolean; label: string }) {
+function LogoStrip({ items, reverse = false, label }: { items: Entry[]; reverse?: boolean; label: string }) {
   const track = Array.from({ length: COPIES }, (_, copy) => items.map((s) => ({ ...s, copy }))).flat();
   return (
     <div>
@@ -70,19 +70,21 @@ function CrestStrip({ items, reverse = false, label }: { items: Entry[]; reverse
             <li
               key={`${s.name}-${s.copy}`}
               aria-hidden={s.copy > 0 ? true : undefined}
-              className="strip-item flex shrink-0 items-center gap-4 border border-ink-2/15 bg-[#f1ede1] px-6 py-4"
+              className="strip-item flex h-[132px] w-[218px] shrink-0 flex-col border border-ink-2/15 bg-[#f1ede1] px-5 py-4"
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={`/images/institutions/${s.crest}`}
-                alt=""
-                width={48}
-                height={56}
-                className="h-14 w-auto max-w-[56px] object-contain mix-blend-multiply"
-              />
-              <span className="whitespace-nowrap">
-                <span className="block font-display text-[21px] leading-tight text-ink-2 italic">{s.name}</span>
-                <span className="block text-[12px] tracking-[0.16em] text-ink-2/60 uppercase">{s.city}</span>
+              <span className="flex h-[62px] items-center justify-center">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={`/images/institutions/${s.crest}`}
+                  alt=""
+                  width={164}
+                  height={62}
+                  className="max-h-[62px] w-auto max-w-[164px] object-contain mix-blend-multiply"
+                />
+              </span>
+              <span className="mt-3 text-center">
+                <span className="block text-[13px] leading-tight font-medium text-ink-2">{s.name}</span>
+                <span className="mt-1 block text-[10px] tracking-[0.16em] text-ink-2/55 uppercase">{s.city}</span>
               </span>
             </li>
           ))}
@@ -114,8 +116,8 @@ export default function Offers({ lang }: { lang: Locale }) {
         </div>
       </div>
       <div className="mt-[clamp(40px,5vw,64px)] space-y-8" data-reveal>
-        <CrestStrip items={UNIVERSITIES} label={t.universities} />
-        <CrestStrip items={SCHOOLS} label={t.schools} reverse />
+        <LogoStrip items={UNIVERSITIES} label={t.universities} />
+        <LogoStrip items={SCHOOLS} label={t.schools} reverse />
       </div>
     </section>
   );
