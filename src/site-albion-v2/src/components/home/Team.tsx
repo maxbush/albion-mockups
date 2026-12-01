@@ -5,46 +5,17 @@ import { getDictionary, type Locale } from "@/lib/i18n";
 import { path } from "@/lib/site";
 
 const leadership = [
-  { name: "Anfisa Bashkirova", nameRu: "Анфиса Башкирова", src: "/images/team/team-anfisa-bashkirova.webp" },
-  { name: "Altynay Yeshmatova", nameRu: "Алтынай Ешматова", src: "/images/team/team-altynay-yeshmatova.webp" },
-  { name: "William Knox", nameRu: "Уильям Нокс", src: "/images/team/team-william-knox.webp" },
-  { name: "Vladimir Ivanov-Krymskiy", nameRu: "Владимир Иванов-Крымский", src: "/images/team/team-vladimir-ivanov-krymskiy.webp" },
-  { name: "Jonathan Mintram", nameRu: "Джонатан Минтрэм", src: "/images/team/team-jonathan-mintram.webp" },
+  { name: "Anfisa Bashkirova", nameRu: "Анфиса Башкирова" },
+  { name: "Altynay Yeshmatova", nameRu: "Алтынай Ешматова" },
+  { name: "William Knox", nameRu: "Уильям Нокс" },
+  { name: "Vladimir Ivanov-Krymskiy", nameRu: "Владимир Иванов-Крымский" },
+  { name: "Jonathan Mintram", nameRu: "Джонатан Минтрэм" },
 ];
-
-function PersonCard({
-  person,
-  i,
-  nameLabel,
-  roleLabel,
-}: {
-  person: { name: string; role: string; src: string };
-  i: number;
-  nameLabel: string;
-  roleLabel: string;
-}) {
-  return (
-    <li className="group" data-reveal style={revealDelay(i * 70)}>
-      <div className="relative aspect-[3/4] overflow-hidden border border-cream/12 bg-[#f3efe3] shadow-[0_22px_50px_-28px_rgba(0,0,0,0.75)]">
-        <Image
-          src={person.src}
-          alt={`${person.name}, ${person.role}`}
-          fill
-          sizes="(min-width: 1024px) 15vw, (min-width: 640px) 22vw, 45vw"
-          className="object-cover object-top"
-        />
-      </div>
-      <div className="mt-3 flex items-baseline justify-between gap-3">
-        <p className="text-[14px] leading-snug font-medium text-cream/90">{person.name}</p>
-        <p className="min-w-0 max-w-[60%] text-right text-[12px] text-cream/70">{person.role}</p>
-      </div>
-    </li>
-  );
-}
 
 export default function Team({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).team;
-  const leaders = leadership.map((p, i) => ({ name: lang === "ru" ? p.nameRu : p.name, src: p.src, role: t.roles[i] }));
+  const leaders = leadership.map((p, i) => ({ name: lang === "ru" ? p.nameRu : p.name, role: t.roles[i] }));
+  const groupAlt = lang === "ru" ? "Команда ALBION в офисе в Оксфорде" : "The ALBION team at the Oxford office";
   return (
     <section aria-labelledby="team-title" className="bg-ink-2 py-[clamp(88px,12vw,168px)]">
       <div className="container-x grid gap-16 lg:grid-cols-12 lg:gap-8">
@@ -95,9 +66,27 @@ export default function Team({ lang }: { lang: Locale }) {
           <p className="label" data-reveal>
             {t.leadershipAria}
           </p>
-          <ul className="mt-6 grid gap-x-4 gap-y-10 sm:grid-cols-2" aria-label={t.leadershipAria}>
+          <figure className="mt-6" data-reveal>
+            <div
+              className="relative overflow-hidden border border-cream/12 bg-[#f3efe3] shadow-[0_22px_50px_-28px_rgba(0,0,0,0.75)]"
+              style={{ aspectRatio: "907 / 756" }}
+            >
+              <Image
+                src="/images/team/team-group-office.webp"
+                alt={groupAlt}
+                fill
+                sizes="(min-width: 1024px) 42vw, 100vw"
+                className="object-cover object-[center_35%]"
+              />
+            </div>
+          </figure>
+
+          <ul className="mt-8 grid gap-x-4 gap-y-6 sm:grid-cols-2" aria-label={t.leadershipAria}>
             {leaders.map((person, i) => (
-              <PersonCard key={person.name} person={person} i={i} nameLabel={t.nameLabel} roleLabel={t.roleLabel} />
+              <li key={person.name} className="border-t border-cream/12 pt-3" data-reveal style={revealDelay(i * 70)}>
+                <p className="text-[14px] leading-snug font-medium text-cream/90">{person.name}</p>
+                <p className="mt-1 text-[12px] leading-snug text-cream/70">{person.role}</p>
+              </li>
             ))}
           </ul>
 
