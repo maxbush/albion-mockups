@@ -451,7 +451,29 @@
   transform: translateY(-3px);
   border-color: var(--brass);
 }
+/* the float sits above the open mobile menu otherwise (both are z-index 60) */
+html[data-mobile-menu="open"] .wa-float {
+  display: none;
+}
 
+
+/* ================= SCROLLABLE TABLES ================= */
+/* Edge shadows reveal only when there is more content in that direction
+   (covers scroll with the content, shadows stay pinned to the box). */
+.table-scroll {
+  background:
+    linear-gradient(90deg, var(--parchment) 30%, rgba(245, 242, 233, 0)),
+    linear-gradient(90deg, rgba(245, 242, 233, 0), var(--parchment) 70%) 100% 0,
+    radial-gradient(farthest-side at 0 50%, rgba(15, 21, 34, 0.22), rgba(15, 21, 34, 0)),
+    radial-gradient(farthest-side at 100% 50%, rgba(15, 21, 34, 0.22), rgba(15, 21, 34, 0)) 100% 0;
+  background-repeat: no-repeat;
+  background-size: 36px 100%, 36px 100%, 12px 100%, 12px 100%;
+  background-attachment: local, local, scroll, scroll;
+}
+.table-scroll:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
 
 /* ================= FORM CHOICE CHIPS (radio groups) ================= */
 

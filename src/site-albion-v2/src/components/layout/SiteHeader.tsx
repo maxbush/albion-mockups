@@ -97,8 +97,10 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
     } else {
       html.style.overflow = "";
     }
+    html.dataset.mobileMenu = mobileOpen ? "open" : "";
     return () => {
       html.style.overflow = "";
+      delete html.dataset.mobileMenu;
     };
   }, [mobileOpen]);
 

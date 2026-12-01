@@ -175,13 +175,32 @@ export default function ContentPage({ page }: { page: ContentPageData }) {
 
       <section className="tone-light pt-[clamp(48px,7vw,88px)] pb-[clamp(64px,9vw,120px)]">
         <div className="container-x grid gap-14 lg:grid-cols-12">
+          {toc.length >= 3 && (
+            <details className="group border border-ink-2/15 bg-white/40 lg:hidden [&_summary::-webkit-details-marker]:hidden">
+              <summary className="flex cursor-pointer list-none items-baseline justify-between gap-6 px-5 py-4">
+                <span className="label">{lang === "ru" ? "На этой странице" : "On this page"}</span>
+                <span aria-hidden="true" className="shrink-0 font-display text-[20px] leading-none text-brass transition-transform duration-300 group-open:rotate-45">
+                  +
+                </span>
+              </summary>
+              <ul className="space-y-1 border-t border-ink-2/12 px-5 py-4">
+                {toc.map((t) => (
+                  <li key={t.id}>
+                    <a href={`#${t.id}`} className="block py-1.5 text-[14.5px] leading-snug text-ink-2/80 transition-colors hover:text-ink-2">
+                      {t.text}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
           <article className="lg:col-span-7 xl:col-span-7">
             {secs.map((blocks, i) => (
               <div
                 key={i}
                 className={`${i ? "mt-[clamp(40px,5vw,64px)]" : ""} ${i % 2 === 1 ? "border border-ink-2/12 bg-white/50 p-[clamp(20px,3vw,36px)]" : ""}`}
               >
-                <BlockGroup blocks={blocks} idPrefix={`s${i}`} />
+                <BlockGroup blocks={blocks} idPrefix={`s${i}`} lang={lang} />
               </div>
             ))}
             {showContact && (

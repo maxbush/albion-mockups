@@ -52,7 +52,7 @@ function CardList({ items }: { items: string[] }) {
 }
 
 /** One content section (between `---` separators) on the light parchment body. */
-export function BlockGroup({ blocks, idPrefix = "s" }: { blocks: Block[]; idPrefix?: string }) {
+export function BlockGroup({ blocks, idPrefix = "s", lang = "en" }: { blocks: Block[]; idPrefix?: string; lang?: string }) {
   return (
     <>
       {blocks.map((b, i) => {
@@ -103,10 +103,20 @@ export function BlockGroup({ blocks, idPrefix = "s" }: { blocks: Block[]; idPref
                 ))}
               </ul>
             );
-          case "table":
+          case "table": {
+            // Wide tables scroll sideways on mobile; the minimum width scales with
+            // the column count so 2-column tables simply wrap instead of scrolling.
+            const cols = b.header.length;
+            const minW = cols <= 2 ? 0 : cols === 3 ? 540 : 640;
             return (
-              <div key={i} className="mt-7 overflow-x-auto">
-                <table className="w-full min-w-[560px] border-collapse text-[15px]">
+              <div
+                key={i}
+                className="table-scroll mt-7 overflow-x-auto"
+                role="region"
+                aria-label={lang === "ru" ? "Таблица, листается по горизонтали" : "Scrollable table"}
+                tabIndex={0}
+              >
+                <table className="w-full border-collapse text-[15px]" style={minW ? { minWidth: `${minW}px` } : undefined}>
                   <thead>
                     <tr>
                       {b.header.map((c, j) => (
@@ -126,6 +136,7 @@ export function BlockGroup({ blocks, idPrefix = "s" }: { blocks: Block[]; idPref
                 </table>
               </div>
             );
+          }
           case "quote":
             return (
               <blockquote

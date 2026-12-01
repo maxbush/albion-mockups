@@ -1,10 +1,10 @@
-:HL["/albion-mockups/albion-v2/_next/static/chunks/0ekfe6~pz1gm7.css","style"]
-:HL["/albion-mockups/albion-v2/_next/static/chunks/07~q1h3vo213~.css","style"]
+:HL["/albion-mockups/albion-v2/_next/static/chunks/13fkhnke569zy.css","style"]
+:HL["/albion-mockups/albion-v2/_next/static/chunks/183511~71ukh9.css","style"]
 :HL["/albion-mockups/albion-v2/_next/static/media/01e4147cff8141ee-s.p.10ked.7w885.g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/albion-mockups/albion-v2/_next/static/media/0ee4b8f05dcd9fee-s.p.0jr2jo04zlceh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/albion-mockups/albion-v2/_next/static/media/ab57efd000576a30-s.p.0.xyi-bdzzdcz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/albion-mockups/albion-v2/_next/static/media/b0947914c9718a1e-s.p.0l.9lak812di~.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/albion-mockups/albion-v2/_next/static/chunks/0n5s6e4psmp_t.css","style"]
+:HL["/albion-mockups/albion-v2/_next/static/chunks/0~~7lsfc24lvv.css","style"]
 :HL["/albion-mockups/albion-v2/images/institutions/oxford.webp","image"]
 :HL["/albion-mockups/albion-v2/images/institutions/imperial.webp","image"]
 :HL["/albion-mockups/albion-v2/images/institutions/warwick.webp","image"]
@@ -44,4 +44,4 @@
 :HL["/albion-mockups/albion-v2/images/institutions/christ-church-cathedral.webp","image"]
 :HL["/albion-mockups/albion-v2/images/institutions/abingdon.webp","image"]
 :HL["/albion-mockups/albion-v2/images/institutions/headington-rye.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"(en)","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"utZpUXaW1QY6hk4w-Hi9-"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"(en)","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"v5o5KdCqPUwilt1oYsgkE"}
