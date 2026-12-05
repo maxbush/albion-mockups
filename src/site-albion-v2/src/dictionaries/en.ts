@@ -541,7 +541,17 @@ export const en: Dictionary = {
     rights: "© ALBION",
     privacy: "Privacy policy",
     company: "Company details",
+    cookies: "Cookie settings",
     certified: "Certified consultants",
+  },
+
+  consent: {
+    title: "Cookies on this site",
+    text: "We use strictly necessary cookies to make the site work, and we would like to set analytics cookies (Google Analytics and Yandex Metrica) to understand how the site is used. Analytics cookies are set only with your consent.",
+    accept: "Accept analytics",
+    reject: "Necessary only",
+    policyLink: "Privacy policy",
+    saved: "Your choice is saved. You can change it at any time via the cookie settings link in the footer.",
   },
 
   whatsapp: { aria: "Write to ALBION on WhatsApp" },

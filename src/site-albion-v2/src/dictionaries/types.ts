@@ -236,7 +236,16 @@ export interface Dictionary {
     rights: string;
     privacy: string;
     company: string;
+    cookies: string;
     certified: string;
+  };
+  consent: {
+    title: string;
+    text: string;
+    accept: string;
+    reject: string;
+    policyLink: string;
+    saved: string;
   };
   whatsapp: { aria: string };
   tbc: { hint: string };

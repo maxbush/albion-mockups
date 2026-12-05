@@ -107,7 +107,12 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
         <div className="mt-10 flex flex-col gap-3 text-[13px] text-cream/60 sm:flex-row sm:items-center sm:justify-between">
           <p>{t.rights}</p>
           <p className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <span>{t.privacy}</span>
+            <Link href={lang === "ru" ? "/ru/privacy/" : "/privacy/"} className="link-hair link-hair-soft">
+              {t.privacy}
+            </Link>
+            <button type="button" data-consent-open className="link-hair link-hair-soft cursor-pointer">
+              {t.cookies}
+            </button>
             <span>{t.company}</span>
           </p>
         </div>

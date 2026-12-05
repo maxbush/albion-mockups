@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import HtmlLang from "@/components/HtmlLang";
+import CookieConsent from "@/components/layout/CookieConsent";
 import SiteFooter from "@/components/layout/SiteFooter";
 import SiteHeader from "@/components/layout/SiteHeader";
 import WhatsAppFloat from "@/components/layout/WhatsAppFloat";
@@ -17,6 +18,7 @@ export default function LangChrome({ lang, children }: { lang: Locale; children:
       <main id="main">{children}</main>
       <SiteFooter lang={lang} />
       <WhatsAppFloat ariaLabel={dict.whatsapp.aria} />
+      <CookieConsent lang={lang} />
     </>
   );
 }
