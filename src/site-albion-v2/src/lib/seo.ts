@@ -40,7 +40,7 @@ export function organizationJsonLd() {
     name: "ALBION",
     alternateName: "ALBION Oxford",
     url: `${SITE_URL}/`,
-    foundingDate: "2010",
+    foundingDate: "2019",
     email: "info@albionconsult.co.uk",
     telephone: "+44 1865 236391",
     address: {

@@ -167,7 +167,7 @@ const NAV: Record<Locale, NavSection[]> = {
       label: "About us",
       short: "About",
       href: P.en.about,
-      intro: "An Oxford-based consultancy since 2010: one team for the whole route.",
+      intro: "An Oxford-based consultancy with 15 years of experience: one team for the whole route.",
       groups: [
         {
           items: [
@@ -308,7 +308,7 @@ const NAV: Record<Locale, NavSection[]> = {
       id: "about",
       label: "О нас",
       href: P.ru.about,
-      intro: "Образовательный консалтинг из Оксфорда: одна команда на весь путь, с 2010 года в британском образовании.",
+      intro: "Образовательный консалтинг из Оксфорда: одна команда на весь путь, 15 лет опыта в британском образовании.",
       groups: [
         {
           items: [
