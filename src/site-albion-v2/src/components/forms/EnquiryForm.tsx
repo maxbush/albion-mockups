@@ -271,7 +271,20 @@ export default function EnquiryForm({
         const response = await fetch(ENQUIRY_ENDPOINT, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ ...check.data, lang, page: window.location.pathname }),
+          body: JSON.stringify({
+            // Маппинг на модель form-сервиса (VPS): name/email/phone/student_name/student_age/message/consent/lang/page + honeypot website.
+            // Структурированные поля (этап, год, канал) вкладываем в message готовым текстом — в письме читается всё.
+            name: check.data.parentName,
+            email: check.data.email,
+            phone: check.data.phone,
+            student_name: check.data.studentName,
+            student_age: check.data.age,
+            message: enquiryText(check.data),
+            consent: check.data.consent,
+            website: "",  // honeypot отсекается на клиенте до отправки
+            lang,
+            page: window.location.pathname,
+          }),
         });
         if (!response.ok) throw new Error(`Enquiry endpoint returned ${response.status}`);
         finish("done");

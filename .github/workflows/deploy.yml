@@ -1,0 +1,55 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [dev]
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Deploy target"
+        required: true
+        default: dev
+        type: choice
+        options: [dev, prod]
+
+env:
+  SITE_BASE_PATH: ""
+  NEXT_PUBLIC_ENQUIRY_ENDPOINT: "https://api.albion-consult.com/enquiry"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: src/site-albion-v2/package-lock.json
+
+      - name: Build
+        working-directory: src/site-albion-v2
+        run: |
+          npm ci
+          npm run build
+
+      - name: Deploy to dev stand
+        if: github.ref == 'refs/heads/dev' || inputs.target == 'dev'
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY_DEV }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          rsync -avz --delete -e "ssh -p 22622 -i ~/.ssh/deploy_key -o StrictHostKeyChecking=accept-new" src/site-albion-v2/out/ deploy@185.228.139.207:.
+
+      - name: Deploy to production
+        if: inputs.target == 'prod'
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY_PROD }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          rsync -avz --delete -e "ssh -p 22622 -i ~/.ssh/deploy_key -o StrictHostKeyChecking=accept-new" src/site-albion-v2/out/ deploy@185.228.139.207:.
