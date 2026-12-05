@@ -16,8 +16,8 @@ Parents tend to ask which exam their child has to sit, the 11+ exam or the 13+. 
 
 Schools change their requirements from year to year, so the table is a general map. We confirm the exact combination school by school.
 
-| Entry point | Year group | What candidates typically sit | Worth knowing |
-|---|---|---|---|
+| **Entry point** | **Year group** | **What candidates typically sit** | **Worth knowing** |
+|----|----|----|----|
 | 7+ and 8+ | Years 3 and 4, prep school | Prep school entrance exams, set by each school; there is no common package | Only the school can say what a seven- or eight-year-old will be asked to do at its 7+ or 8+ exam |
 | 11+ | Year 7 | ISEB Pre-Test; in some schools CAT4 or CEM Select; the school's own papers; Common Entrance at 11+; interview | The Pre-Test is taken in Year 6 or 7, and the school uses it to decide whom to invite further |
 | 13+ | Year 9 | In some schools the Pre-Test as a first filter; then Common Entrance at 13+; CASE for scholarships; interview | The Pre-Test falls in Year 6 or 7, well before Common Entrance |
@@ -62,23 +62,35 @@ The person choosing the schools and the person teaching your child sit in the sa
 
 The sequence below is the one described for 16+ sixth form entry. At 11+ and 13+ the mix of tests and lessons depends on the schools on the list.
 
-1. [Academic assessment](/assessment/): online, with ALBION teachers, on past papers, set against British peers.
-2. A shortlist. For sixth form it starts at up to ten schools, with five recommended for applications.
-3. Lessons shaped by the formats of the chosen schools: closing gaps, exam practice, online tests. Intensity follows the assessment; subjects and tutors can change.
-4. Mock exams in the school's format, then mock interviews.
-5. Feedback on lessons and readiness every quarter.
+> 1\. [Academic assessment](/assessment/): the APT test, online lessons in four subjects with ALBION teachers using past papers, and a two-hour ACLP session with a consultant, all set against British peers.
+
+>
+
+> 2\. A shortlist. For sixth form it starts at up to ten schools, with five recommended for applications.
+
+>
+
+> 3\. Lessons shaped by the formats of the chosen schools: closing gaps, exam practice, online tests. Intensity follows the assessment; subjects and tutors can change.
+
+>
+
+> 4\. Mock exams in the school's format, then mock interviews.
+
+>
+
+> 5\. Feedback on lessons and readiness every quarter.
 
 ### Tutor rates
 
 ALBION has more than 150 tutors across time zones. For a tutor for 11+ exam preparation, as for sixth form papers, the hourly rate depends on the tutor's level.
 
-| Tutor level | Academic lessons | Entrance exam and interview preparation |
-|---|---|---|
+| **Tutor level** | **Academic lessons** | **Entrance exam and interview preparation** |
+|----|----|----|
 | Academic tutor | from £65 | not listed |
 | Specialist tutor | from £85 | from £110 |
 | Senior specialist tutor | from £95 | from £150 |
 
-The level is agreed with you, and the number of hours depends on what the assessment shows. Rates and a general overview of lessons are in the [tutors section](/tutors/), including [GCSE](/tutors/gcse/) and [A-Level](/tutors/a-level/).
+The level is agreed with you, and the number of hours depends on what the assessment shows. The [tutors section](/tutors/) covers lessons in general, including [GCSE](/tutors/gcse/) and [A-Level](/tutors/a-level/).
 
 ## When the plan has to change
 

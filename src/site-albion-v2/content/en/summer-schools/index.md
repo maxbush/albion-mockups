@@ -14,15 +14,15 @@ A British summer can be a week of day camp near home, a fortnight on a Cambridge
 
 ## Programmes by age
 
-| Age | Programme | Format | Price per provider materials |
-|---|---|---|---|
+| **Age** | **Programme** | **Format** | **Price per provider materials** |
+|----|----|----|----|
 | 6–12 | Day camps with English lessons | Monday to Friday, 1–7 weeks, Oxford, London, Reading, Berkshire | £595 a week (2024 materials) |
 | 12–14 | Dulwich College, Career Discovery | 2 weeks, London campus | £3,495 non-residential, £5,495 residential (2026) |
 | 13–17 | Earlscliffe, Folkestone | 2 weeks | £3,495–3,795 (2026) |
 | 14–17 | Dukes Cambridge | 2 or 4 weeks | £4,395–4,895 for 2 weeks (2026) |
 | 15–18 | InvestIN | 1–2 weeks, UCL and LSE campuses | £2,150 to £7,250 (2025 materials) |
 
-Prices and dates are indicative: they come from provider materials for the season shown and are reconfirmed before the coming summer, so treat the table as a guide to budget rather than a quotation. Flights are not listed among the inclusions.
+Prices and dates are indicative: they come from provider materials for the season shown and are reconfirmed before the coming summer, so treat the table as a guide to budget rather than a quotation. Flights are not included, and whether a visa is needed depends on nationality. Residential programmes in Oxford itself, Oxford Royale for ages 13 to 18 and Oxford College for ages 15 to 17, are described on the page about [Oxford summer schools](/summer-schools/oxford/).
 
 ## Day camps, ages 6 to 12
 
@@ -72,7 +72,7 @@ For a student who may apply to university, the programmes worth choosing leave s
 
 ### How young can a child be for a UK summer camp?
 
-Six, for the day camps in our materials. Residential programmes start higher, at 12 for Dulwich College and 15 for InvestIN. Earlscliffe's spring course takes children from 8.
+Six, for the day camps in our materials. Residential programmes start higher: 12 at Dulwich College, 13 at Earlscliffe and Oxford Royale, 14 at Dukes Cambridge, and 15 at InvestIN and Oxford College. Earlscliffe's spring course takes children from 8.
 
 ### What level of English does my child need?
 
@@ -100,4 +100,4 @@ Early enough to compare options. Places on each date are limited, and some Inves
 
 [Describe your child and the summer you have in mind](/apply/)
 
-Fees for ALBION's other services are quoted after an initial consultation.
+For ALBION's other services, a consultant quotes fees after the application form.

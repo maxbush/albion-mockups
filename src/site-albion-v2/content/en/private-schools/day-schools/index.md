@@ -4,7 +4,7 @@ url_pair: /ru/chastnye-shkoly/dnevnye-shkoly/
 lang: en
 page_type: money
 title: Private Day Schools in London & the UK | ALBION Oxford
-description: Private day schools in London and the UK: prep school, 11+, catchment and grammar schools explained. One ALBION team runs admissions, no school commission.
+description: Private day schools in London and the UK: prep school, 11+, catchment and grammar schools explained. One ALBION team manages the whole admission, with no commission from schools.
 publish: true
 ---
 
@@ -14,10 +14,10 @@ Some families look at day schools because they already live in the UK, others be
 
 ## Prep school: what it is and how to enter
 
-A prep school is a preparatory school for children from about seven or eight up to 13, and it may include a pre-prep section for ages four to seven. Pre prep schools can also stand alone, with children moving on to a prep school at 7+ or 8+. Entry at 7+ or 8+ is decided by the school's own assessment in English, maths and reasoning, and a short interview. The prep years give a child time to settle into the British system and to build the academic base for 13+ entry to a senior school.
+A prep school is a preparatory school for children from about seven or eight up to 13, and it may include a pre-prep section for ages four to seven. Pre-prep schools can also stand alone, with children moving on to a prep school at 7+ or 8+. Entry at 7+ or 8+ is decided by the school's own assessment in English, maths and reasoning, and a short interview. The prep years give a child time to settle into the British system and to build the academic base for 13+ entry to a senior school.
 
-| | Prep school | Senior day school |
-|---|---|---|
+|  | **Prep school** | **Senior day school** |
+|----|----|----|
 | Ages | 7 or 8 to 13 (pre-prep 4–7) | 11 or 13 to 18 |
 | Entry points | 7+, 8+ | 11+, 13+, 16+ |
 | How applicants are assessed | School assessment, interview | ISEB Pre-Test, CAT4, Common Entrance, school papers, interview |
@@ -47,7 +47,7 @@ We do not publish rankings or name schools. The list of up to ten, and the five 
 
 The published market range for a private day school is £6,000–9,000 per term, over three terms a year. A registration fee, exam fees and travel come on top, and so does the family's cost of living in the city, which is why the yearly total matters more than the fee alone.
 
-ALBION's fee for a day-school admission follows the child's year group, the number of schools on the list and the hours of preparation. We quote it once we have the application form and have spoken with you. Tutoring hours are billed separately; rates are on the [tutors page](/tutors/).
+ALBION's fee for a day-school admission follows the child's year group, the number of schools on the list and the hours of preparation. We quote it once we have the application form and have spoken with you. Tuition hours are billed separately.
 
 ## How an application runs
 

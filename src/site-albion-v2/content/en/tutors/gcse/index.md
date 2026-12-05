@@ -98,7 +98,7 @@ Yes. GCSEs can be retaken, at a school or college or as a private candidate, and
 
 ### Who are the best GCSE tutors?
 
-ALBION does not publish a ranking. For GCSE the word "best" comes down to fit: someone who knows the specification the school uses, finds the gap in your child's work and teaches in a way the child keeps up with. Every ALBION tutor is selected personally by Jonathan Mintram, and subject, age and exam board drive the match, not whichever slot is free.
+ALBION does not publish a ranking. For GCSE the word "best" comes down to fit: someone who knows the specification the school uses, finds the gap in your child's work and teaches in a way the child keeps up with. Tutor recruitment at ALBION is led by Jonathan Mintram, and subject, age and exam board drive the match, not whichever slot is free.
 
 ### Can you tell us what grade our child will get?
 

@@ -4,7 +4,7 @@ url_pair: /ru/executive-obrazovanie/
 lang: en
 page_type: pillar
 title: Executive Education Admissions in Oxford | ALBION Oxford
-description: Application support for Executive MBA, MBA, management master's and short leadership programmes: profile review, essays, references, interview. Start with the form.
+description: Turnkey application support for Executive MBA, MBA, management master's and short leadership programmes: profile review, essays, references, interview. Start with the form.
 publish: true
 ---
 
@@ -22,8 +22,8 @@ Some applicants return after a long career break and would rather build their ed
 
 ## Formats we prepare applications for
 
-| Format | Usually suits | What we weigh |
-|---|---|---|
+| **Format** | **Usually suits** | **What we weigh** |
+|----|----|----|
 | Executive MBA | A manager who keeps working throughout | Seniority of the cohort, module pattern, scale of your responsibility |
 | Full-time MBA | A change of function, industry or country, with a career break | Academic model, alumni network, logic of the move |
 | Accelerated MBA | A candidate with substantial experience who cannot afford a long pause | Fit between your record and the cohort, intensity of the course |
@@ -37,15 +37,15 @@ A short course does not mean short preparation. The cohort and the style of disc
 
 Work begins with your profile: management level, scale of responsibility, the direction your career has taken and where you want it to go. That analysis produces the list of programmes and one line of argument for each, consistent across all of them. The committee then reads a single coherent set of documents, not a pile of unrelated texts.
 
-We draft the CV, motivation statements, essays and references, and you approve every document and every decision before anything is sent. Deadlines, submission and interview rehearsal stay with us. Analysis, strategy and drafting run as one process, from the first review to the final choice.
+All ALBION support for executive education is provided on a turnkey basis. We take on the preparation, drafting and submission of your materials: the CV, motivation statements and essays, work with referees, deadline control and interview preparation. We work in constant dialogue with you: the materials are built on your experience and your voice, and you approve every document and every decision before anything is sent. Analysis, strategy and drafting run as one process, from the first review to the final choice.
 
-The method behind the profile review comes from Anfisa Bashkirova, a co-founder of ALBION. She is a Saïd graduate and works with the school as an alumni representative in candidate recruitment. The method sorts your managerial experience into strengths and gaps and sets it against the academic model of a particular programme. How that looks for degree courses is described under [MBA admissions](/executive-education/mba/).
+The method behind the profile review comes from Anfisa Bashkirova, a co-founder of ALBION. She completed the MSc in Major Programme Management at Saïd Business School and serves as the school's Alumni Recruitment Ambassador. The method sorts your managerial experience into strengths and gaps and sets it against the academic model of a particular programme. How that looks for degree courses is described under [MBA admissions](/executive-education/mba/).
 
 ## Who works on your application
 
 A small team works to one strategy. A lead consultant is responsible for positioning and the overall logic of the application. Mentors with experience in the sector you plan to move into, or stay in, join the work, and where possible an introduction to graduates with a similar profile or goal can be arranged.
 
-Writers and editors with an academic and business background draft and proofread the texts. If a programme asks for the GMAT or GRE, university-level English and mathematics teachers, including native speakers, prepare you for it. The wider [ALBION team](/team/) has its own page.
+Writers and editors with a high standard of academic and business writing draft the texts, and every document is professionally proofread. If a programme asks for the GMAT, GRE or Executive Assessment, university-level English and mathematics teachers, including native speakers, prepare you for it. The wider [ALBION team](/team/) has its own page.
 
 ## What counts as a programme
 
@@ -63,7 +63,7 @@ Many senior candidates arrive with several lines at once: a business of their ow
 
 ### Do I need a GMAT?
 
-On some programmes the GMAT or GRE is part of selection, on others it can be replaced or is not asked for at all. We confirm the rules for each programme at the outset, so that any preparation is planned well before the deadline.
+On some programmes the GMAT or GRE is part of selection, on others an alternative such as the Executive Assessment is accepted, and some ask for no test at all. We confirm the rules for each programme at the outset, so that any preparation is planned well before the deadline.
 
 ### How much does a programme cost, and what does ALBION charge?
 
@@ -75,7 +75,7 @@ Not within one engagement: the limit is three. Three applications can each be co
 
 ### I have not studied for years and have never written an academic essay. Is that a problem?
 
-It is a familiar starting point. The motivation essay is understood differently in Britain than in many other systems, and adult applicants often write about their company when the committee wants to read about them. Our writers help to find the material, and the final text stays yours.
+It is a familiar starting point. The motivation essay is understood differently in Britain than in many other systems, and adult applicants often write about their company when the committee wants to read about them. Our writers and editors draft the text with you, building it on your experience and your voice, and you approve the final version.
 
 ### Is an English certificate always required?
 

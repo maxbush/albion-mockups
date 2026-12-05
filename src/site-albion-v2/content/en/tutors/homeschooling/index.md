@@ -22,19 +22,19 @@ Some families bring in a tutor for the holidays only, to keep momentum. Others o
 
 The first step is an academic assessment, which our teachers run online on past papers. The result is set against UK peers and shows both the gaps and a realistic outlook before any hours are booked. A written academic plan follows: subjects, weekly load, exams and dates. Where the aim is a UK qualification, the work follows [GCSE](/tutors/gcse/), [A-Level](/tutors/a-level/) or [IB](/tutors/ib/) content.
 
-We have more than 150 tutors across different time zones, and Jonathan Mintram selects each of them personally. For a family on another continent that range makes a workable lesson time possible. Whether a tutor travels or lessons run another way is settled during matching. Subjects and stages are covered more broadly on the [tutors](/tutors/) page.
+We have more than 150 tutors across different time zones, and their recruitment is led by Jonathan Mintram. For a family on another continent that range makes a workable lesson time possible. Whether a tutor travels or lessons run another way is settled during matching. Subjects and stages are covered more broadly on the [tutors](/tutors/) page.
 
 ## Rates
 
 Home education is charged at the tutor's hourly rate. The level is settled at the start and depends on the goal, the difficulty of the work and which specialists are available.
 
-| Tutor level | Academic lessons, per hour |
-|---|---|
-| Academic tutor | from £65 |
-| Specialist tutor | from £85 |
-| Senior specialist tutor | from £95 |
+| **Tutor level**         | **Academic lessons, per hour** |
+|-------------------------|--------------------------------|
+| Academic tutor          | from £65                       |
+| Specialist tutor        | from £85                       |
+| Senior specialist tutor | from £95                       |
 
-An academic tutor raises results in a subject and prepares for exams. A specialist or senior specialist is brought in when subject depth or experience of competitive preparation is needed. Entrance exam and interview preparation costs more, and those rates are on the [tutors page](/tutors/). The total follows hours per week and the length of the programme.
+An academic tutor raises results in a subject and prepares for exams. A specialist or senior specialist is brought in when subject depth or experience of competitive preparation is needed. Entrance exam and interview preparation costs more, and those rates are on the [tutors](/tutors/) page. The total follows hours per week and the length of the programme.
 
 ## What this service does not replace
 

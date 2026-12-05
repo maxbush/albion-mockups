@@ -4,7 +4,7 @@ url_pair: /ru/postuplenie-v-universitety/oksbridzh/
 lang: en
 page_type: money
 title: Oxbridge Admissions: Tests, Interviews, Colleges | ALBION Oxford
-description: Oxford and Cambridge applications with a personal mentor: tests, interviews, college choice. Full programme £9,500, consultation £500. 3 in 4 reach interview.
+description: Oxford and Cambridge applications with a personal mentor: admissions tests, interviews, college choice. Full programme £9,500, consultation £500.
 publish: true
 ---
 
@@ -14,7 +14,7 @@ The two Oxbridge universities ask for more than other UK universities do: a sing
 
 ## Who reads the application
 
-Applications arrive through UCAS, but they are read by tutors at a college and in a faculty. Oxford has 32 undergraduate colleges, and every one runs its own admissions panel, open days and calendar. The choice of college decides whose panel considers the file.
+Applications arrive through UCAS, but they are read by tutors at a college and in a faculty. Oxford has more than 30 colleges, each with its own admissions tutors, open days and calendar. The choice of college decides whose panel considers the file.
 
 Four things are weighed together: actual and predicted grades, the personal statement, the admissions test where the course has one, and the interview. Because of that, the first step is to look at the whole profile and say where it would stand beside British applicants of the same age.
 
@@ -28,11 +28,11 @@ Oxbridge applications still leave other places on the UCAS form, and they carry 
 
 Oxford admissions tests, like Cambridge's, are tied to the course, and which courses need a test depends on the university and the year of entry. The table is a guide only, and the requirements for your year are checked on the college or faculty website before any plan is made.
 
-| Test | Typically used for |
-|---|---|
+| **Test** | **Typically used for** |
+|----|----|
 | LNAT | Law |
-| MAT | Mathematics at Oxford |
-| TSA and TARA | Thinking and reasoning tests on selected Oxford and Cambridge courses |
+| TMUA and ESAT | Mathematics-based courses (TMUA); engineering and sciences (ESAT); both used by Oxford and Cambridge |
+| TARA | Critical thinking and writing, for selected Oxford courses such as PPE and Economics and Management |
 
 Our page on [admissions tests](/university-admissions/admissions-tests/) covers each one in more detail.
 
@@ -42,15 +42,39 @@ The Oxford interview, like the Cambridge one, is a conversation about your subje
 
 One mentor runs the process. Tutors and senior consultants join at the stages where they are needed, and test preparation follows the mentor's plan, with feedback from the mock interviews fed back into it. The programme contains:
 
-1. an assessment of how competitive you are, made at the start;
-2. choice of subject and college, with the reasoning set out;
-3. profile development and positioning;
-4. a personal statement taken through several rounds of revision;
-5. preparation for admissions tests (TSA, TARA, MAT, LNAT and others), with tutor lessons billed separately;
-6. interview preparation with mock sessions and a review after each;
-7. preparation for, and accompaniment at, open days;
-8. risk management and a strategy for fallback universities;
-9. help in analysing offers and making the final decision.
+> 1\. an assessment of how competitive you are, made at the start;
+
+>
+
+> 2\. choice of subject and college, with the reasoning set out;
+
+>
+
+> 3\. profile development and positioning;
+
+>
+
+> 4\. a personal statement taken through several rounds of revision;
+
+>
+
+> 5\. preparation for admissions tests (TMUA, ESAT, TARA, LNAT and others), with tutor lessons billed separately;
+
+>
+
+> 6\. interview preparation with mock sessions and a review after each;
+
+>
+
+> 7\. preparation for, and accompaniment at, open days;
+
+>
+
+> 8\. risk management and a strategy for fallback universities;
+
+>
+
+> 9\. help in analysing offers and making the final decision.
 
 ## Open days and college visits
 
@@ -60,7 +84,7 @@ ALBION prepares the strategy and schedule for each visit and can go with you on 
 
 ## Starting two to four years early
 
-Well before the application, there is more to work with. For families who target Oxbridge and prepare in good time, ALBION advises on school subjects with the future application in mind, draws up individual reading lists and discusses what has been read. Our consultants also recommend summer schools, lectures and masterclasses, and help students find essay competitions, olympiads and academic contests, along with internships and relevant work experience where opportunities exist.
+Well before the application, there is more to work with. For families who target Oxbridge and prepare in good time, ALBION advises on school subjects with the future application in mind, draws up individual reading lists and discusses what has been read. Our consultants also recommend summer schools, lectures and masterclasses, and help students find essay competitions, olympiads, research projects and other super-curricular activities, along with internships and relevant work experience where opportunities exist.
 
 Some of this fits into the [Oxford summer schools](/summer-schools/oxford/), and subject depth can be built through ALBION tutors for [A-Level](/tutors/a-level/) or [IB](/tutors/ib/).
 
@@ -68,21 +92,21 @@ Some of this fits into the [Oxford summer schools](/summer-schools/oxford/), and
 
 The work begins with a consultation and written report at £500, which includes an assessment of how competitive your application is. Should the work continue on the full programme within that cycle, the consultation fee is credited against it.
 
-| Stage | What it covers | Fee |
-|---|---|---|
+| **Stage** | **What it covers** | **Fee** |
+|----|----|----|
 | Consultation and written report | Oxbridge-focused consultation, competitiveness assessment, written report | £500 |
-| 1. Research and choice | Oxbridge options, competitiveness assessment, subject and college choice, planning of eligibility and submission, roadmap | £2,500 |
-| 2. Positioning | Candidate narrative for Oxbridge, gap analysis, coordination of test preparation, supervision, risk management, strategy for other universities | £4,000 |
-| 3. Application preparation | Application management, additional rounds of statement revision, oversight of submission, interview preparation | £3,000 |
-| 4. Decision and fallback | Analysis of offers, strategy once results arrive, Clearing and alternatives | £500 |
+| 1\. Research and choice | Oxbridge options, competitiveness assessment, subject and college choice, planning of eligibility and submission, roadmap | £2,500 |
+| 2\. Positioning | Candidate narrative for Oxbridge, gap analysis, coordination of test preparation, supervision, risk management, strategy for other universities | £4,000 |
+| 3\. Application preparation | Application management, additional rounds of statement revision, oversight of submission, interview preparation | £3,000 |
+| 4\. Decision and fallback | Analysis of offers, strategy once results arrive, Clearing and alternatives | £500 |
 
 The full programme is £9,500; paid stage by stage, it comes to £10,500. Stage 4 is free on the full programme.
 
-Academic preparation is billed separately by the hour. For tests and interviews a specialist tutor starts at £110 an hour and suits competitive applications, while a senior specialist starts at £150 and is chosen for the most competitive cases and for in-depth preparation. Other rates are on the [tutors overview](/tutors/).
+Academic preparation is billed separately by the hour. For tests and interviews a specialist tutor starts at £110 an hour and suits competitive applications, while a senior specialist starts at £150 and is chosen for the most competitive cases and for in-depth preparation.
 
 ## What we cannot promise
 
-Nobody can promise an offer. Each place attracts many strong applicants, and the college makes the decision. What ALBION can report is that 3 in 4 of its students are invited to interview at Oxford or Cambridge, which comes from work on individual profiles and says nothing certain about your family.
+Nobody can promise an offer. Each place attracts many strong applicants, and the college makes the decision. In the last admissions cycle, three of our four Oxford candidates were invited to interview; this reflects work on individual profiles and says nothing certain about your family.
 
 If a consultation shows that the profile would not compare well, we say so and suggest building the application around other universities, or returning to Oxbridge later. ALBION earns nothing from where a student applies, so the advice does not depend on the destination. The people who lead this work are introduced on the [team page](/team/).
 
@@ -120,11 +144,11 @@ The Cambridge application goes through UCAS by the Oxbridge deadline of 15 Octob
 
 ### How to get into Oxford University: is the route different from Cambridge?
 
-The steps match those for Cambridge, and the differences lie in the details. Oxford sets the tests by course, for example MAT for mathematics and LNAT for law, and an applicant can name a college or leave the choice to the university. We compare both options against your profile in the consultation.
+The steps match those for Cambridge, and the differences lie in the details. Oxford sets the tests by course, for example TMUA for mathematics and LNAT for law, and an applicant can name a college or leave the choice to the university. We compare both options against your profile in the consultation.
 
-### Where can I find mathematics admissions test past papers?
+### Where can I find admissions test past papers for mathematics?
 
-Oxford publishes past papers for the MAT, and they are the standard practice material. A tutor uses them for a timed diagnostic, goes through each error with you and adjusts the plan. The format for your year is confirmed against the university's own information.
+For 2027 entry, Oxford's mathematics courses use the TMUA, and the official practice materials are published by UAT-UK, which runs the test. Past papers of Oxford's former MAT remain useful extra practice for demanding problems. A tutor uses past papers for a timed diagnostic, goes through each error with you and adjusts the plan.
 
 ### What does it cost to study at Oxford itself?
 

@@ -26,7 +26,7 @@ Every lost mark is given a cause: a gap in knowledge, a slip in calculation, a m
 
 ## Who it suits, and who should wait
 
-A course suits a student who knows the content but sees gaps in mock results. These show up as answers that run out of time, marks lost on wording though the topic is understood, and errors that repeat from paper to paper. It also suits a student aiming higher, for example from a B to an A or from an A to an A*. It is equally useful for a candidate sitting British exams outside a UK school who wants to test preparation against exam board format.
+A course suits a student who knows the content but sees gaps in mock results. These show up as answers that run out of time, marks lost on wording though the topic is understood, and errors that repeat from paper to paper. It also suits a student aiming higher, for example from a B to an A or from an A to an A\*. It is equally useful for a candidate sitting British exams outside a UK school who wants to test preparation against exam board format.
 
 It suits a student less when the basics of a subject are missing and the exam is weeks away. A holiday course cannot rebuild a syllabus. After the diagnosis we say so, and suggest either regular lessons with an [A-Level tutor](/tutors/a-level/) or a [GCSE tutor](/tutors/gcse/), or a narrower aim for the course.
 
@@ -40,7 +40,7 @@ Before a place is confirmed we usually speak with the family about the student's
 
 ## What the Easter course costs
 
-The price of a course depends on its format, the number of hours and the level of tutor, and we give it after a first conversation, once the right programme is clear. For orientation, lessons with an academic tutor start at £65 an hour. The [tutors overview](/tutors/) sets out the other levels.
+The price of a course depends on its format, the number of hours and the level of tutor, and we give it after a first conversation, once the right programme is clear. For orientation, lessons with an academic tutor start at £65 an hour; the other levels are set out on the [tutors overview](/tutors/).
 
 ## What we do not promise
 
@@ -62,7 +62,7 @@ It helps, and it is normally printed in school documents. If you are unsure, we 
 
 ### Is it one-to-one or in a group?
 
-The 2026 course ran online in small groups. One-to-one lessons with an ALBION tutor run through the year, at the rates on the [tutors overview](/tutors/), and we confirm the format of the next intake with its dates.
+The 2026 course ran online in small groups. One-to-one lessons with an ALBION tutor run through the year at the tutor's hourly rate, and we confirm the format of the next intake with its dates.
 
 ### Can families outside the UK take part?
 

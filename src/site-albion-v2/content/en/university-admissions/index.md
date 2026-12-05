@@ -20,8 +20,8 @@ Universities reply with offers. A conditional offer depends on final A-Level or 
 
 Oxford and Cambridge follow a separate track. An applicant may apply to only one of them, the deadline is earlier, many courses require an admissions test, and interviews are held in December. Our [Oxbridge page](/university-admissions/oxbridge/) covers that track in detail.
 
-| When | What happens |
-|---|---|
+| **When** | **What happens** |
+|----|----|
 | 2–4 years before applying | Choice of A-Level or IB subjects, reading, olympiads, building the profile |
 | By 15 October | Oxford, Cambridge and medical courses; registration for tests tied to the chosen courses |
 | December | Oxford and Cambridge interviews |
@@ -44,31 +44,37 @@ The full programme is designed for families who begin early, since it runs the w
 
 Every engagement opens with a consultation with the student and parents and a written report, covering an academic review, a discussion of routes and recommendations. The consultation costs £350, or £500 on the Oxbridge track. If the family then takes the full programme during the same admissions cycle, that fee is credited in full.
 
-| Stage | What it covers | Fee |
-|---|---|---|
+| **Stage** | **What it covers** | **Fee** |
+|----|----|----|
 | Consultation and written report | Meeting with student and parents, academic review, written report | £350 |
-| 1. Research and direction | Profile analysis, subject choice, psychometric tools where useful, strategy for universities and courses, roadmap | £1,500 |
-| 2. Positioning | Academic positioning, mentoring, planning of extra-curricular activity, profile development | £2,000 |
-| 3. Application preparation | Application plan, personal statement, essays, coordination with the school, support at submission | £2,500 |
-| 4. Decision and fallback | Analysis of offers, strategy once results arrive, Clearing and alternatives | £500 |
+| 1\. Research and direction | Profile analysis, subject choice, psychometric tools where useful, strategy for universities and courses, roadmap | £1,500 |
+| 2\. Positioning | Academic positioning, mentoring, planning of extra-curricular activity, profile development | £2,000 |
+| 3\. Application preparation | Application plan, personal statement, essays, coordination with the school, support at submission | £2,500 |
+| 4\. Decision and fallback | Analysis of offers, strategy once results arrive, Clearing and alternatives | £500 |
 
 The full programme is £6,000; bought stage by stage the total is £6,850. Clients on the full programme receive stage 4 at no extra charge. Oxbridge is priced separately, at £9,500 and £10,500, and its stages differ.
 
-Academic preparation sits outside the programme. Subject lessons, preparation for admissions tests and interviews, and mentoring are billed separately, so the family decides how much to take and at what level, and ALBION fits the lessons into the plan. An academic tutor starts at £65 an hour. A specialist tutor starts at £85 for academic lessons and £110 for admissions tests and interviews; a senior specialist at £95 and £150. The level is agreed with the family according to how demanding the application is. The [tutors section](/tutors/) describes the teachers and lists every hourly rate.
+Academic preparation sits outside the programme. Subject lessons, preparation for admissions tests and interviews, and mentoring are billed separately, so the family decides how much to take and at what level, and ALBION fits the lessons into the plan. An academic tutor starts at £65 an hour. A specialist tutor starts at £85 for academic lessons and £110 for admissions tests and interviews; a senior specialist at £95 and £150. The level is agreed with the family according to how demanding the application is. The [tutors section](/tutors/) describes our teachers.
 
 ## Where to go next
 
 - [Oxbridge](/university-admissions/oxbridge/): for a strong profile aiming at Oxford or Cambridge. A personal mentor, tests, interviews and the colleges.
+
 - [Personal statement](/university-admissions/personal-statement/): for applicants to law and medicine, where the text is read with particular care.
-- [Admissions tests](/university-admissions/admissions-tests/): LNAT, TMUA, UCAT, MAT and others, when a course requires one.
+
+- [Admissions tests](/university-admissions/admissions-tests/): LNAT, TMUA, ESAT, TARA, UCAT and others, when a course requires one.
+
 - [Master's admissions](/university-admissions/masters/): applications go directly to universities, without UCAS.
+
 - [PhD admissions](/university-admissions/phd/): research programmes and finding a supervisor.
+
 - [US universities](/university-admissions/usa/) and [universities in Europe](/university-admissions/europe/): different systems, different deadlines.
+
 - [Open days](/events/open-day/): planning visits to universities and colleges.
 
 ## What ALBION does not promise
 
-No adviser can promise an offer, because the admissions panel decides. The record so far is that every client has secured a Russell Group offer (100%). It reflects work on individual profiles and is not a forecast for the next family.
+No adviser can promise an offer, because the admissions panel decides. To date, every client has secured an offer from at least one Russell Group university (100%). This reflects work on individual profiles and is not a forecast for the next family.
 
 ALBION takes no commission from universities, so the course list comes from the student's profile and nothing else. The tutors who prepare students for tests and interviews work alongside the consultant, which keeps the lessons tied to one plan. Admissions for the UK, the US and Europe, and for master's and executive programmes, are overseen by our academic director, William Knox. Other team members are on the [team page](/team/).
 
@@ -96,7 +102,7 @@ Yes. The £6,000 programme is built for UK applications generally. Oxbridge has 
 
 ### Does my course require an admissions test?
 
-It depends on the course: LNAT is tied to law, UCAT to medicine, MAT to mathematics at Oxford. The list changes from year to year and should be checked against the university's own site. The page on [admissions tests](/university-admissions/admissions-tests/) goes through them one by one.
+It depends on the course: LNAT is tied to law, UCAT to medicine, and TMUA to mathematics-based courses at Oxford, Cambridge and several other universities. The list changes from year to year and should be checked against the university's own site. The page on [admissions tests](/university-admissions/admissions-tests/) goes through them one by one.
 
 ### Will ALBION write the personal statement for my child?
 

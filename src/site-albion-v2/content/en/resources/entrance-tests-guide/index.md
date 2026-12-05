@@ -18,8 +18,8 @@ Requirements change, and test names and rules do so from cycle to cycle. Treat w
 
 For admission to an independent school, no single exam applies everywhere. Schools pick from a small group of tests, add their own papers and, in most cases, an interview. The table describes the group by what each test is trying to find out.
 
-| Test | What it looks at | Can you prepare for it? |
-|---|---|---|
+| **Test** | **What it looks at** | **Can you prepare for it?** |
+|----|----|----|
 | ISEB Pre-Test | English, maths, verbal and non-verbal reasoning, online and adaptive, with the score standardised for age | Yes, up to a point: ISEB publishes material for families, and practice mostly removes surprise and builds pace |
 | CAT4 | Four areas of reasoning: verbal, non-verbal, numerical and spatial | Not as a subject, though it helps to see the format beforehand |
 | CEM Select, Quest | Reasoning and academic skills, requested by individual schools | The school says which applies |
@@ -37,16 +37,25 @@ UKiset was developed with Cambridge University Press & Assessment for pupils edu
 
 Four questions settle it, in this order.
 
-1. Which schools are on the list? The tests follow from the schools, so choose the schools first.
-2. What is the entry point? A seven-year-old, a thirteen-year-old and a sixteen-year-old are tested differently. The detail by age is on our page about [11+, 13+ and 16+ entrance exams](/private-schools/entrance-exams/).
-3. Where does the child study now? The route differs for a pupil at a British prep school, at a local school abroad and at an international school on a British curriculum. Abroad, UKiset or a school's own online tasks may be needed, with English checked first.
-4. Does each school actually accept what you plan to send? Ask. Whether a school takes UKiset, offers its own papers instead of Common Entrance, or allows a retake is the school's decision.
+> 1\. Which schools are on the list? The tests follow from the schools, so choose the schools first.
+
+>
+
+> 2\. What is the entry point? A seven-year-old, a thirteen-year-old and a sixteen-year-old are tested differently. The detail by age is on our page about [11+, 13+ and 16+ entrance exams](/private-schools/entrance-exams/).
+
+>
+
+> 3\. Where does the child study now? The route differs for a pupil at a British prep school, at a local school abroad and at an international school on a British curriculum. Abroad, UKiset or a school's own online tasks may be needed, with English checked first.
+
+>
+
+> 4\. Does each school actually accept what you plan to send? Ask. Whether a school takes UKiset, offers its own papers instead of Common Entrance, or allows a retake is the school's decision.
 
 ## University tests
 
 At university level the logic is different. Tests are tied to courses, not to the university as a whole, and for some courses the result helps decide who is invited to interview. Most courses in the UK do not require one.
 
-LNAT is used for law at Oxford and a number of other universities, and has two parts: verbal reasoning and an argumentative essay. TARA and the TSA, which have changed names and course coverage in recent years, are the thinking and reasoning tests at Oxford and Cambridge. TMUA serves mathematics, economics and computer science at some universities, and MAT is Oxford's mathematics test. UCAT is for medicine and dentistry; the older BMAT has been discontinued. For US undergraduate admission there is the SAT, and for business schools and master's programmes the GMAT or GRE, many schools accepting either.
+LNAT is used for law at Oxford and a number of other universities, and has two parts: verbal reasoning and an argumentative essay. For 2027 entry Oxford has moved to the shared UAT-UK tests: TARA, the reasoning and writing test also used by UCL, replaces the TSA on courses such as PPE; TMUA, used for mathematics, economics and computer science at Cambridge and a number of other universities, replaces Oxford's own MAT; and ESAT covers engineering and the sciences, as at Cambridge and Imperial. UCAT is for medicine and dentistry; the older BMAT has been discontinued. For US undergraduate admission there is the SAT, and for business schools and master's programmes the GMAT or GRE, many schools accepting either.
 
 International applicants are also usually asked to show their English, often through IELTS, with the score set by each course.
 
@@ -56,11 +65,11 @@ Which test your course needs in your year is confirmed with the college or facul
 
 Start with a diagnostic. The candidate does past papers under time, and the tutor looks at where marks go: pace, one type of question, or the wording. Without that, practice tends to repeat what the candidate already does well.
 
-Then work on the specific test. LNAT calls for one technique on the verbal section and another on the essay, so they are practised separately. TMUA and MAT rest on the A-Level syllabus they grow out of, so a mathematics tutor builds from that. For the school tests, practice means getting used to the format, the adaptive logic and the clock.
+Then work on the specific test. LNAT calls for one technique on the verbal section and another on the essay, so they are practised separately. TMUA and ESAT rest on the A-Level syllabus they grow out of, so a mathematics or science tutor builds from that. For the school tests, practice means getting used to the format, the adaptive logic and the clock.
 
 For international candidates, English comes first. Language gaps distort every score, so it makes sense to deal with them before reasoning tests, not after. Our [language preparation](/language-preparation/) covers this.
 
-Many candidates prepare alone, particularly for the ISEB Pre-Test, where there is official material. A tutor earns the fee when progress has stalled, time is short, or it is hard to see where marks are going. For entrance and interview preparation, specialist tutors at ALBION start from £110 an hour and senior specialists from £150; the [tutors overview](/tutors/) has the full scale. The number of lessons is set after the diagnostic.
+Many candidates prepare alone, particularly for the ISEB Pre-Test, where there is official material. A tutor earns the fee when progress has stalled, time is short, or it is hard to see where marks are going. For entrance and interview preparation, specialist tutors at ALBION start from £110 an hour and senior specialists from £150. The number of lessons is set after the diagnostic.
 
 ## What a test does not tell you
 

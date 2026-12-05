@@ -10,7 +10,7 @@ publish: true
 
 # MBA Oxford: Applying to the Oxford Saïd MBA
 
-Our co-founder, Anfisa Bashkirova, took her MSc in Major Programme Management at Saïd and now takes part in the school's candidate recruitment as an alumni representative. We work from the same city as the school, and we know what a committee there tends to ask of a candidate with a long career behind them. More than ten adult clients of ALBION have completed Saïd programmes over the past year.
+Our co-founder, Anfisa Bashkirova, completed the MSc in Major Programme Management at Saïd and now serves as the school's Alumni Recruitment Ambassador, representing it within the alumni community and helping to attract candidates to its management programmes. We work from the same city as the school, and we know what a committee there tends to ask of a candidate with a long career behind them. More than ten adult clients of ALBION have completed Saïd programmes over the past year.
 
 [Discuss a Saïd application](/apply/)
 
@@ -30,8 +30,8 @@ A typical file contains your education and management record, proof of English, 
 
 ## How we handle each part of the file
 
-| Part of the file | The risk | What we do |
-|---|---|---|
+| **Part of the file** | **The risk** | **What we do** |
+|----|----|----|
 | Positioning | A layered career looks undirected | Draw it into one line: who you are, where you are going and why this programme |
 | Essays | The candidate writes about the business | Our writers and editors help you find the material you think is irrelevant; the final text is yours |
 | English | No certificate at the point of application | Check whether the programme accepts a reasoned waiver request |
@@ -74,7 +74,7 @@ It depends on the programme and the intake. Where a test is needed, we allow tim
 
 ### Do you represent Saïd?
 
-No. ALBION acts for the candidate and receives no commission from schools. Anfisa Bashkirova takes part in recruitment as an alumni representative, which does not alter the committee's decision.
+No. ALBION acts for the candidate and receives no commission from schools. Anfisa Bashkirova represents Saïd within its alumni community as an Alumni Recruitment Ambassador, which has no bearing on the committee's decision.
 
 ### How many ALBION clients have completed Saïd programmes?
 

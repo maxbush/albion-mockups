@@ -38,7 +38,7 @@ Whichever format you choose, look at the cohort. A director with a wide remit ga
 
 ## How we assess fit
 
-Anfisa Bashkirova, co-founder of ALBION, took her master's in major programme management at Saïd Business School and takes part in its candidate recruitment as an alumni representative. Out of that experience she built a method for assessing compatibility. Your managerial record is split into strengths and areas to reinforce, then set against the academic model of a given programme.
+Anfisa Bashkirova, co-founder of ALBION, completed the MSc in Major Programme Management at Saïd Business School and serves as the school's Alumni Recruitment Ambassador. Out of that experience she built ALBION's method for assessing compatibility. Your managerial record is split into strengths and areas to reinforce, then set against the academic model of a given programme.
 
 The method answers one question first: which course fits the direction you want to take. Documents come after that. It grew out of work with one of the more selective business schools, and it applies to other academic models as well. A closer look at the school itself is on the [Oxford Saïd MBA](/executive-education/mba/oxford-said/) page.
 
@@ -46,12 +46,27 @@ The method answers one question first: which course fits the direction you want 
 
 The mix depends on the programme. A typical file includes:
 
-1. Profile analysis and a list of programmes.
-2. Positioning: the story the application tells and how it differs from the others.
-3. CV, motivation statements and essays.
-4. References: the choice of referees and an agreed outline of each letter.
-5. A test, if the programme asks for one. The GMAT or GRE may be a separate stage, prepared with university-level mathematics and English teachers.
-6. Submission, deadline control and interview preparation.
+> 1\. Profile analysis and a list of programmes.
+
+>
+
+> 2\. Positioning: the story the application tells and how it differs from the others.
+
+>
+
+> 3\. CV, motivation statements and essays.
+
+>
+
+> 4\. References: the choice of referees and an agreed outline of each letter.
+
+>
+
+> 5\. A test, if the programme asks for one. The GMAT, GRE or Executive Assessment may be a separate stage, prepared with university-level mathematics and English teachers.
+
+>
+
+> 6\. Submission, deadline control and interview preparation.
 
 Our team prepares every document, and you approve each one. How the team is organised is described under [executive education](/executive-education/). If you are comparing several kinds of programme, the page on [management programmes](/executive-education/management-programmes/) explains how masters, diplomas and short courses differ from the MBA.
 
@@ -67,7 +82,7 @@ An Executive MBA is for people who already hold a management post: the cohort co
 
 ### Is a GMAT or GRE compulsory?
 
-It depends on the school. Some require a test, some accept an alternative, some do not ask for one. We check the rules once your profile has been reviewed and, if preparation is needed, build it into the plan.
+It depends on the school. Some require a test, some accept an alternative such as the Executive Assessment, and some do not ask for one. We check the rules once your profile has been reviewed and, if preparation is needed, build it into the plan.
 
 ### Is there a part time MBA at Oxford?
 

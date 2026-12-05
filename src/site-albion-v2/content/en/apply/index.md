@@ -4,27 +4,36 @@ url_pair: /ru/anketa/
 lang: en
 page_type: funnel
 title: Start Your Application: Initial Consultation | ALBION Oxford
-description: Two steps: who is applying and how to reach you. A consultant reads every form and, if we are the right fit, invites you to an initial consultation.
+description: A short form about your goal, the applicant's age, timing and budget. A consultant reviews your answers and invites you to an initial consultation.
 publish: true
 ---
 
 # Start Your Application
 
-The form is short and does two jobs. It tells a consultant who the plan is for, what you are aiming at and by when. The first conversation can then start in the right place. It also shows both sides early whether ALBION is the right adviser, and if we are not, we would rather say so after reading the form than after a consultation.
+To make the first consultation genuinely useful, a consultant needs to know the essentials in advance: who is applying, where to, by when and within what budget. The form gathers this before we meet, so the consultation can go straight to what matters: the student, their goals and the possible strategies. Your answers also help us see how ALBION can be most useful in your situation.
 
 ## What we ask
 
-- Who is applying: your child or yourself
-- What you are looking for: school admission, academic assessment, tutoring or university admission — and, for adults, a master's, PhD, MBA or tutoring
-- The student's age and the year you are planning to start
-- How you would like us to reach you: a call, a messenger or email
+- Your goal: admission to an independent school, a university or a master's programme, an MBA or executive programme, or tuition
 
-## Who we are probably not right for
+- Who it is for: the child's age, school year, current school and curriculum or, for an adult, current role and education
 
-If you want a place assured in advance, we cannot help, because the decision always rests with the school or university. If price is your main criterion, bear in mind that schools pay us no commission. Our fees reflect the work of consultants and tutors and nothing else. And [guardianship](/private-schools/guardianship/) is not a service to count on if your admission was handled elsewhere: places are limited and go mainly to pupils whose admission our team supported.
+- When studies should begin: the academic year or month of entry
+
+- Where your family lives now
+
+- Whether the applicant has studied in the UK before, and if so, where and when
+
+- Your approximate budget for our support. Fees depend on the route and the number of stages
+
+- How you would like us to reach you: email, phone or a messaging app
+
+## What we do not do
+
+We do not guarantee admission: the decision always rests with the school or university. We do not compete on price: ALBION receives no commission from schools, and our fees reflect the work of our consultants and tutors. [Guardianship](/private-schools/guardianship/) is offered primarily to students whose admission we supported, as places are limited.
 
 ## What happens next
 
-A consultant reads every form personally. If the brief is one we can take on, you will be invited to an initial consultation to look at the profile and the possible routes. If another format or another adviser would suit you better, we will say so.
+Every form is read personally by a consultant. If we can help, they will contact you and invite you to an initial consultation to discuss the profile and possible strategies. If another format or another specialist would suit your needs better, we will tell you straight away.
 
-If you are not ready yet, read the [case studies](/cases/) or use the [contact page](/contact/).
+If you are not ready to complete the form yet, you may wish to read our [case studies](/cases/) or write to us via the [contact page](/contact/).

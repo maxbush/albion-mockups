@@ -16,8 +16,8 @@ A British school application is easiest to follow if you read it backwards from 
 
 Independent schools admit children at fixed ages, and the labels on school websites (7+, 11+, 13+, 16+) are simply the age at which a child joins. The tests and the competition differ at each of them.
 
-| Joining at | Year group | Kind of school | A question that tends to come up |
-|---|---|---|---|
+| **Joining at** | **Year group** | **Kind of school** | **A question that tends to come up** |
+|----|----|----|----|
 | 7+ or 8+ | Year 3 or 4 | Prep school | Is the child ready to board so young, or is this a stepping stone to 13+? |
 | 11+ | Year 7 | Senior school | Move now, or stay at prep school until thirteen? |
 | 13+ | Year 9 | Senior school | A school that runs to eighteen, or a further change at sixteen? |
@@ -49,7 +49,7 @@ The school decides which tests it uses, what counts as a good result, whom it in
 
 The sequence matters more than the pace, because each stage feeds the next.
 
-First, an assessment. Before anyone looks at schools, someone needs to establish how the child compares with British pupils of the same age, and English is checked first so that language does not distort the other subjects. At ALBION, teachers do this on past papers, as described on our [academic assessment](/assessment/) page.
+First, an assessment. Before anyone looks at schools, someone needs to establish how the child compares with British pupils of the same age, and English is checked first so that language does not distort the other subjects. At ALBION this is the academic assessment: the APT test, lessons in four subjects with our teachers using past papers, and a two-hour session with a consultant, as described on our [academic assessment](/assessment/) page.
 
 Second, a shortlist. The working list can run to ten schools, and each has a stated reason for being there. Together with the family it is cut to five applications. The aim is a spread of selectivity, not five of the same.
 

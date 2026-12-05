@@ -14,16 +14,16 @@ The Oxbridge open day service is a paid one for families applying to Oxford or C
 
 ## The Oxbridge open day service
 
-Oxford alone has 32 undergraduate colleges. Each has its own admissions committee, its own open days and its own timetable, and academic departments run subject events on separate calendars. Cambridge works on the same collegiate principle. No family can see everything, so the real question is which colleges and which subjects to visit first.
+Oxford alone has more than 30 colleges, each with its own admissions tutors, open days and timetable, and academic departments run subject events on separate calendars. Cambridge works on the same collegiate principle. No family can see everything, so the real question is which colleges and which subjects to visit first.
 
 At an open day a student can judge the academic environment, speak to admissions staff and watch demonstration interviews. We plan the visits so that each one feeds into the wider application strategy, instead of being a day out beside it.
 
-| Part of the service | Fee |
-|---|---|
-| Strategy and planning for a visit | £350 per visit |
+| **Part of the service**                | **Fee**        |
+|----------------------------------------|----------------|
+| Strategy and planning for a visit      | £350 per visit |
 | Accompanied attendance at the open day | £350 per visit |
 
-Both parts come at no extra charge with the [full Oxbridge admissions programme](/university-admissions/oxbridge/). The programme fee depends on the stage at which the family joins.
+Both parts come at no extra charge with the [full Oxbridge admissions programme](/university-admissions/oxbridge/).
 
 ## The ALBION Open Day in Oxford
 

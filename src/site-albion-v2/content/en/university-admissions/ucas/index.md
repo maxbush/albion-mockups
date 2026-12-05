@@ -16,8 +16,8 @@ The UCAS deadline depends on the course, not on the applicant. Oxford, Cambridge
 
 These are the UCAS dates for the 2027 cycle, checked against UCAS on 12 October 2026. Deadlines fall at 18:00 UK time.
 
-| Date | What happens |
-|---|---|
+| **Date** | **What happens** |
+|----|----|
 | 1 September 2026 | Completed applications can be submitted; a reference must be in place first |
 | 15 October 2026 | Equal consideration date: Oxford, Cambridge, and most medicine, dentistry and veterinary courses |
 | 13 January 2027 | Equal consideration date for most other undergraduate courses |
@@ -65,7 +65,7 @@ The consultation with student and parents comes first, with a written report: £
 
 Stage 3, "Application preparation" (£2,500 on the standard programme), is where the application itself is built: an application plan, the personal statement, essays, coordination with the school and support at submission. On the Oxbridge programme this stage also covers further rounds of work on the statement, supervision of submission and interview preparation. Admissions tests are prepared separately with specialist tutors, and the [admissions tests page](/university-admissions/admissions-tests/) lists them.
 
-After offers arrive, stage 4, "Decision and fallback" (£500, included for full-programme clients), covers analysis of the offers, a plan for results day, Clearing and alternatives. ALBION does not write the statement or the reference: the voice belongs to the applicant, and the reference to the school. The full programme costs £6,000, and the stages are set out in the [admissions overview](/university-admissions/).
+After offers arrive, stage 4, "Decision and fallback" (£500, included for full-programme clients), covers analysis of the offers, a plan for results day, Clearing and alternatives. ALBION does not write the statement or the reference: the voice belongs to the applicant, and the reference to the school. The full programme costs £6,000.
 
 ## Who needs help and who can manage alone
 

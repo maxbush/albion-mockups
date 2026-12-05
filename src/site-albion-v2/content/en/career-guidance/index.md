@@ -14,8 +14,8 @@ Few choices in a British education look like career decisions when they are made
 
 ## Where the decisions fall
 
-| Stage | What it commonly shapes |
-|---|---|
+| **Stage** | **What it commonly shapes** |
+|----|----|
 | GCSE options | which sixth-form subjects are open |
 | A-Level or IB choices | which degree courses the student can apply for |
 | University course | the profession, or the postgraduate route, that follows |
@@ -28,7 +28,7 @@ A university is a tool, not an end in itself. A well-produced prospectus and a l
 
 ## What guidance involves
 
-Guidance starts from the student's present profile: subjects, results and interests. Where a clearer view of academic level is needed, an [academic assessment](/assessment/) is added. We then map how the chosen subjects connect with courses, and what each combination would leave closed.
+Guidance starts from the student's present profile: subjects, results and interests. Where useful, we use career-interest assessments such as the Morrisby Profile (UK) or the Strong Interest Inventory (US) and discuss the results with a consultant, and an [academic assessment](/assessment/) is added where a clearer view of academic level is needed. We then map how the chosen subjects connect with courses, and what each combination would leave closed.
 
 Beyond lessons, an adviser discusses what could strengthen a future application: summer schools, lectures and masterclasses, essay competitions, olympiads, internships and work experience in the relevant field where such options exist. We also go through what the student has read and done, to see which of it reflects real interest in the subject. Once the direction is clear, the next step is usually [university admissions](/university-admissions/) or [master's admissions](/university-admissions/masters/), with [subject tutoring](/tutors/) for exams on the way and [summer schools](/summer-schools/) for the holidays.
 

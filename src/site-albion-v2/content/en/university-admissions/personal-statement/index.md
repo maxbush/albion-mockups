@@ -40,8 +40,8 @@ Published personal statement examples for university entry are useful as an illu
 
 ## Law and medicine side by side
 
-| | Law | Medicine |
-|---|---|---|
+|  | **Law** | **Medicine** |
+|----|----|----|
 | What the text must show | Interest in law itself: how rules work, arguments about fairness, particular cases and debates the applicant has read or analysed | A considered choice of profession: what the applicant has seen and done near medicine, what they drew from it, a realistic picture of a doctor's work |
 | Linked test | LNAT, required by a number of universities including Oxford | UCAT |
 | Timing | The test has its own registration, to be arranged ahead of the application | Medical courses normally share the 15 October deadline with Oxford and Cambridge, so the statement is needed early |

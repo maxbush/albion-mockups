@@ -38,7 +38,7 @@ It is also a snapshot of one or two hours. Writing at length, interview manner a
 
 ## Where ALBION fits
 
-ALBION's [academic assessment](/assessment/) comes before schools are chosen: consultants look at past work and aptitude test results, write a report and talk it through with the family. An APT result can be read alongside those: it describes general ability, while conclusions about schools and timing rest on the whole picture.
+The APT is part of ALBION's [academic assessment](/assessment/), which we carry out before schools are chosen: alongside it, the student is assessed in four subjects by British teachers, and a consultant holds a two-hour session using ALBION's ACLP method. The APT shows general ability, while our conclusions about schools and timing rest on the whole picture and are discussed with the parents in a written report.
 
 [Tell us about your child in the application form](/apply/)
 
@@ -58,7 +58,7 @@ Yes, though not quickly. Peers improve too, so unless your child progresses fast
 
 ### Does ALBION run the APT, and what does it cost?
 
-The test runs on aptonline.co.uk, where, according to the site, a parent can register directly. How it relates to ALBION's assessment, whether it can be taken through us and what it costs, we explain at the first conversation, after the application form.
+Yes: the APT is part of ALBION's academic assessment, and we arrange it together with the other components. We quote the cost of the assessment after the application form. Parents can also register for the test directly at aptonline.co.uk.
 
 ### What should we do with a low score?
 

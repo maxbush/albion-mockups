@@ -16,8 +16,8 @@ For 2024 entry, 23,061 people applied to Oxford, 3,793 received an offer and 3,2
 
 This is the latest cycle for which we have checked the official data of both universities. New figures appear once a year.
 
-| | Applications | Offers | Admitted | Offers per application | Admitted per application |
-|---|---|---|---|---|---|
+|  | **Applications** | **Offers** | **Admitted** | **Offers per application** | **Admitted per application** |
+|----|----|----|----|----|----|
 | Oxford | 23,061 | 3,793 | 3,245 | 16.4% | 14.1% |
 | Cambridge | 22,153 | 4,760 | 3,632 | 21.5% | 16.4% |
 
@@ -33,8 +33,8 @@ Compare like with like: offers with offers, admissions with admissions. The over
 
 Cambridge publishes a table for every course. A few lines from 2024:
 
-| Course | Applications | Offers | Accepted | Success rate |
-|---|---|---|---|---|
+| **Course** | **Applications** | **Offers** | **Accepted** | **Success rate** |
+|----|----|----|----|----|
 | Computer Science | 1,863 | 168 | 141 | 7.6% |
 | Economics | 1,571 | 197 | 161 | 10.2% |
 | Mathematics | 1,840 | 537 | 260 | 14.1% |
@@ -51,8 +51,8 @@ The distance between Computer Science and the languages is more than sevenfold. 
 
 Oxford breaks applicants down by domicile. For 2024:
 
-| Domicile | Applications | Offers | Admitted | Offers per application |
-|---|---|---|---|---|
+| **Domicile** | **Applications** | **Offers** | **Admitted** | **Offers per application** |
+|----|----|----|----|----|
 | United Kingdom | 14,694 | 2,996 | 2,612 | 20.4% |
 | EU | 1,492 | 125 | 103 | 8.4% |
 | Rest of the world | 6,875 | 672 | 530 | 9.8% |
@@ -61,20 +61,29 @@ We worked out the offers and admissions for the rest of the world by subtracting
 
 ## The grades of those who are admitted
 
-Oxford states that its minimum standard offer for A-Level candidates is three A grades, and that many courses, particularly in the sciences, require at least one A*. A*AA or better was achieved by 54.1% of applicants and 85.6% of admitted students, and 45.5% of those admitted had three A* grades or better. Grades are necessary but not sufficient: more than half of applicants already held A*AA, and roughly one in seven was admitted.
+Oxford states that its minimum standard offer for A-Level candidates is three A grades, and that many courses, particularly in the sciences, require at least one A\*. A\*AA or better was achieved by 54.1% of applicants and 85.6% of admitted students, and 45.5% of those admitted had three A\* grades or better. Grades are necessary but not sufficient: more than half of applicants already held A\*AA, and roughly one in seven was admitted.
 
 ## What the rate does not tell you
 
 An overall figure averages courses, countries and profiles. It leaves out admissions tests, interviews and the way an application is put together, which are exactly what separates candidates with the same grades. Judging your own chances from the headline rate is therefore unreliable. The better guide is the course, the university's test requirements and the student's real level.
 
-Three in four of ALBION's candidates are invited to an Oxbridge interview, and 100% of our clients receive an offer from at least one Russell Group university. Those are the results of work on individual profiles, not a promise to the next family, and they do not replace the general statistics. Our approach to course, test and application is set out on the page about [Oxford and Cambridge admission](/university-admissions/oxbridge/).
+In the last admissions cycle, three of our four Oxford candidates were invited to interview, and 100% of our clients receive an offer from at least one Russell Group university. Those are the results of work on individual profiles, not a promise to the next family, and they do not replace the general statistics. Our approach to course, test and application is set out on the page about [Oxford and Cambridge admission](/university-admissions/oxbridge/).
 
 ## What to do with these numbers
 
-1. Check the chosen course against the table and weigh its competition against the student's profile.
-2. Find out whether an admissions test is required and put it in the plan. The page on [university admissions tests](/university-admissions/admissions-tests/) explains which exist.
-3. Prepare the interview in the subject early. The [interview guide](/resources/interview-guide/) explains how it works.
-4. Mind the date: applications to Oxford, Cambridge and most medical courses are normally due by 15 October, and UCAS allows only one of the two universities.
+> 1\. Check the chosen course against the table and weigh its competition against the student's profile.
+
+>
+
+> 2\. Find out whether an admissions test is required and put it in the plan. The page on [university admissions tests](/university-admissions/admissions-tests/) explains which exist.
+
+>
+
+> 3\. Prepare the interview in the subject early. The [interview guide](/resources/interview-guide/) explains how it works.
+
+>
+
+> 4\. Mind the date: applications to Oxford, Cambridge and most medical courses are normally due by 15 October, and UCAS allows only one of the two universities.
 
 ## Questions and answers
 

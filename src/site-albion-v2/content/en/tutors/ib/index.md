@@ -16,8 +16,8 @@ A student on the IB Diploma is being assessed in several places at once. There a
 
 The Diploma carries a maximum of 45 points: up to 42 from the six subjects and up to 3 from the Extended Essay and TOK together. CAS earns no points, but the Diploma is not awarded without it. Tutoring looks different for each part.
 
-| Part | What it involves | What a tutor does |
-|---|---|---|
+| **Part** | **What it involves** | **What a tutor does** |
+|----|----|----|
 | Subjects, HL and SL | Six subjects from different groups, three or four at Higher Level and the others at Standard Level | Works through gaps topic by topic and practises exam papers against IB mark schemes |
 | Internal assessments | Coursework within a subject, marked by the teacher and sampled by the IB | Helps narrow the topic and method, checks drafts against the criteria and talks through feedback |
 | Extended Essay | An independent research paper of up to 4,000 words | Helps frame the research question, plan the work and keep to a timetable, with comments on drafts |
@@ -56,7 +56,7 @@ Both qualifications are accepted by UK universities. The IB is broader, with six
 
 ## IB tuition: format and fees
 
-Lessons are online and fitted around the student's school day, wherever the family lives. In-person lessons in Oxford can be arranged. Jonathan Mintram selects each tutor personally, and the level is settled after a conversation with the family.
+Lessons are online and fitted around the student's school day, wherever the family lives. In-person lessons in Oxford can be arranged. Tutor recruitment is led by Jonathan Mintram, and the tutor's level is settled after a conversation with the family.
 
 Tutor levels and hourly rates are on the [tutors overview](/tutors/). The number of hours depends on subject, level and the size of the task. The first step is an [academic assessment](/assessment/), which shows where the student stands and how much work is needed. Without it, any estimate would be a guess. For May exams, an intensive block in the school holidays is often practical: see our [revision courses](/tutors/revision-courses/).
 

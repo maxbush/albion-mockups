@@ -28,8 +28,8 @@ References are the third trap: the school needs a letter that explains why this 
 
 The decision turns on the time you can give. Not every long programme fits a working diary, and the formats differ in selection logic as well as length.
 
-| Format | Suits | Note |
-|---|---|---|
+| **Format** | **Suits** | **Note** |
+|----|----|----|
 | Executive MBA | A leader who stays in post | Modular teaching; cohort of experienced managers |
 | Full-time MBA | Someone who can step out of work to change field or country | A more classical model, as at the Saïd MBA |
 | Executive Diploma | A candidate who wants a shorter programme | Different selection logic; a separate application |
@@ -40,7 +40,7 @@ We compare the options at the analysis stage so that your effort does not go int
 
 Clients on this track include senior executives, owners who are scaling or restructuring a business, entrepreneurs entering new markets, and people who moved to the UK for work. The first step is the same for all of them: a review of role, scale of responsibility, career trajectory and the task the degree is meant to serve. We use the compatibility method developed by Anfisa Bashkirova, a Saïd graduate, to judge whether the cohort's level matches yours and whether this is the right moment to apply.
 
-Documents follow: CV, essays, motivation statements and references. Our writers and editors work on them in dialogue with you: the material and the voice stay yours, and you approve each one before submission. Mentors with experience in your industry join the work, and where possible we arrange a conversation with graduates whose profile or aim is close to yours. If a GMAT or GRE is required, university-level mathematics and English teachers handle preparation. The process closes with submission, deadline control and interview rehearsal.
+Documents follow: CV, essays, motivation statements and references. Our writers and editors work on them in dialogue with you: the material and the voice stay yours, and you approve each one before submission. Mentors with experience in your industry join the work, and where possible we arrange a conversation with graduates whose profile or aim is close to yours. If a GMAT, GRE or Executive Assessment is required, university-level mathematics and English teachers handle preparation. The process closes with submission, deadline control and interview rehearsal.
 
 An engagement covers no more than three applications, each treated as a separate programme with its own positioning. The Executive MBA and the [Oxford Saïd MBA](/executive-education/mba/oxford-said/) would count as two.
 
@@ -60,7 +60,7 @@ That is what the format is designed for: it is modular and does not ask you to l
 
 ### Is a GMAT needed for the Executive MBA?
 
-It depends on the school and the intake. Some programmes treat a test as a possible stage, others replace it or do not ask for it. We establish this at the start and, if required, build in preparation.
+It depends on the school and the intake. Some programmes treat a test as a possible stage, others accept an alternative such as the Executive Assessment, and some do not ask for one. We establish this at the start and, if required, build in preparation.
 
 ### How much does the Oxford Executive MBA cost?
 

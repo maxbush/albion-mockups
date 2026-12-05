@@ -24,8 +24,8 @@ The ISEB Pre-Test is an adaptive online test: its difficulty adjusts to the chil
 
 ## Where the two differ
 
-| | Grammar schools | Independent schools |
-|---|---|---|
+|  | **Grammar schools** | **Independent schools** |
+|----|----|----|
 | Status | State schools, selection by test | Fee-paying, their own entrance assessments |
 | What is sat | An entry test | A set chosen by each school: Pre-Test, CAT4 or CEM Select, the school's papers, Common Entrance 11+, interview |
 | Family abroad | Generally closed without UK status | Open, with the assessments confirmed school by school |
@@ -41,9 +41,15 @@ The Pre-Test and CAT4 cannot be learned like a syllabus, but a child can get use
 
 ## Three common mistakes
 
-1. Treating the 11+ as a single exam when schools set different ones.
-2. Preparing for a test that is not in the set used by the shortlisted schools.
-3. Putting off the English check for a child who is not at a British school.
+> 1\. Treating the 11+ as a single exam when schools set different ones.
+
+>
+
+> 2\. Preparing for a test that is not in the set used by the shortlisted schools.
+
+>
+
+> 3\. Putting off the English check for a child who is not at a British school.
 
 ## Questions and answers
 

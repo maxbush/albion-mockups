@@ -18,8 +18,8 @@ The main GCSE and A-Level series falls in May and June, and the IB session is al
 
 What a course concentrates on depends on the qualification.
 
-| Qualification | Where the weight falls | What a course works on |
-|---|---|---|
+| **Qualification** | **Where the weight falls** | **What a course works on** |
+|----|----|----|
 | GCSE and IGCSE | English, maths and the sciences, where single papers count for a lot | Question wording, mark schemes, accuracy under time |
 | A-Level | Three or four subjects that set the conditions of a university offer | Depth of argument, higher-mark questions, board-specific formats |
 | IB Diploma | Subject papers, internal assessments and the Extended Essay | Whatever is still open: paper technique, coursework criteria, the EE timetable |
@@ -49,15 +49,18 @@ When a student is also going through university admissions, a consultant can see
 ## Where to go next
 
 - [Easter revision courses for A-Level and GCSE](/tutors/revision-courses/easter/): the last holiday before the exam series, focused on exam technique and error analysis.
+
 - [GCSE tutors](/tutors/gcse/): regular lessons through Year 10 and Year 11, when the need is to build understanding, not only to revise.
+
 - [A-Level tutors](/tutors/a-level/): support in the subjects on which university conditions depend.
+
 - [IB tutors](/tutors/ib/): HL and SL subjects, the Extended Essay, TOK and internal assessments.
 
 ## What a course costs
 
 What a course costs depends on its format, the number of hours and the level of tutor, and we give a figure after a first conversation with the family. One-to-one lesson rates are on the [tutors overview](/tutors/), but they are lesson rates, not the price of a course.
 
-The [tutors overview](/tutors/) describes each level. An [academic assessment](/assessment/) is the quickest way to learn how much work a student needs.
+An [academic assessment](/assessment/) is the quickest way to learn how much work a student needs.
 
 ## Questions and answers
 
@@ -71,7 +74,7 @@ Not always. If the basics are missing, a whole syllabus cannot be rebuilt in a s
 
 ### Are courses one-to-one or in groups?
 
-ALBION revision courses run in small groups. The rates on the [tutors overview](/tutors/) are for one-to-one lessons, and that format is discussed separately.
+ALBION revision courses run in small groups. The published rates are for one-to-one lessons, and that format is discussed separately.
 
 ### Can a course take place in person in Oxford?
 

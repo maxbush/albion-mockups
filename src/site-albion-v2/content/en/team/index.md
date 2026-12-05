@@ -4,48 +4,44 @@ url_pair: /ru/komanda/
 lang: en
 page_type: trust
 title: Our Team: Consultants, Academics and Tutors | ALBION Oxford
-description: Meet the ALBION founders, Academic Director, Director of Development and Head of tutor selection, with qualifications, plus 150+ tutors working across time zones.
+description: Meet ALBION's co-founders, Academic Director, Director of Development, Head of Tutor Recruitment and consultants: their qualifications and experience. Over 150 tutors across time zones.
 publish: true
 ---
 
 # Our team
 
-Five people run ALBION's work, and the leadership team has more than 20 years of professional experience in international education between them. Each is profiled below with role and qualifications, so you know who may be advising you before the first call. The tutors who teach alongside them are described at the end.
+Every area of ALBION's work is led by named specialists, and who you work with depends on your goals. The leadership team brings more than 20 years of professional experience in international education. Consultants, mentors and tutors work with students and adult clients. Below you can read about the people who lead each area and what they do.
 
-## Anfisa Bashkirova, MSc Oxon
+## Anfisa Bashkirova, MSc (Oxon)
 
-![Anfisa Bashkirova](/images/team/team-anfisa-bashkirova.webp)
-
-Co-founder. Anfisa holds an MSc in Major Programme Management from Saïd Business School, University of Oxford. Before moving into education consultancy she managed risk internationally at Intel, and she still reads a situation by asking what could go wrong before settling on the obvious route. She has worked in British education for 16 years. As an alumni representative for Saïd, she takes part in the recruitment of candidates and has seen that process from the school's side.
+Co-founder and Head of Individual Tuition. Anfisa supports applications to universities in the UK and the US, as well as to postgraduate and executive education programmes. In 2016 she completed the MSc in Major Programme Management at Saïd Business School, University of Oxford. At Intel she worked in crisis management and risk assessment in an international context, which shaped her habit of anticipating what could go wrong before settling on a plan. She has worked in private education since 2010. As an Alumni Recruitment Ambassador for Saïd Business School, she represents the school within its alumni community and knows at first hand how candidates for executive programmes are selected.
 
 ## Altynay Yeshmatova, LLM
 
-![Altynay Yeshmatova](/images/team/team-altynay-yeshmatova.webp)
-
-Co-founder and Head of Guardianship. Altynay specialises in admission to independent schools and has worked in school consultancy since 2010. She holds a Master of Research in law from the University of Buckingham. She knows the system from two sides: as an adviser, and as a parent whose own children went through boarding schools in England.
-
-## Vladimir Ivanov-Krymskiy, MSc
-
-![Vladimir Ivanov-Krymskiy](/images/team/team-vladimir-ivanov-krymskiy.webp)
-
-Director of Development. Vladimir is a graduate of a British business school with a master's degree, and he built a language school of his own, so he knows education from the founder's side as well as the customer's. At ALBION he is responsible for strategy and the partner network.
+Co-founder and Head of Guardianship. Altynay specialises in admission to British independent schools and has worked in school consultancy since 2010, guiding families from the initial profile assessment through examinations and interviews to the final decision. Her legal training (LLM in International Law) strengthens professional communication between families and schools. She knows the system from two sides: as a consultant, and as a mother whose sons were educated at leading schools in England.
 
 ## William Knox, MA, MLitt, MSc
 
-![William Knox](/images/team/team-william-knox.webp)
+Academic Director. William supports applications to universities in the UK, the US and Europe, as well as to postgraduate and executive education programmes, and oversees the preparation of applications, academic essays and personal statements. He holds an MA (Hons) in English from the University of Aberdeen, an MLitt in Creative Writing from the University of Glasgow and an MSc in Education Studies. He previously served as Director of an English language school in Germany and has worked as an editor and journalist.
 
-Academic Director. William advises on admission to universities in the UK, the USA and Europe, and on master's and executive programmes. He holds an MLitt in Creative Writing from the University of Glasgow and an MA (Hons) in English from the University of Aberdeen. His academic mentoring is combined with management experience in education, and the depth of his knowledge is apparent within minutes of talking to him.
+## Vladimir Ivanov-Krymskiy, MSc
+
+Director of Development. Vladimir oversees ALBION's strategic development and partnerships, and brings more than 15 years of experience in business development and educational initiatives. He holds a master's degree from a British business school. He founded a language school of his own and has worked with British educational institutions, so he understands education not only from the client's side but also from the inside, as a founder.
 
 ## Jonathan Mintram, BA (Hons), CELTA
 
-![Jonathan Mintram](/images/team/team-jonathan-mintram.webp)
+Jonathan leads tutor recruitment at ALBION and builds the teaching team for individual tuition and academic courses. Every candidate is assessed for subject expertise, methodological precision and the capacity to work in an academically demanding environment, and each tutor is matched to a specific student's needs. Before joining ALBION, Jonathan worked in recruitment for several British companies; he graduated from the University of Birmingham and holds a CELTA qualification.
 
-Jonathan selects every ALBION tutor personally and builds the teaching team for one-to-one lessons and academic courses. A tutor is chosen for a specific pupil's needs, not pulled from a general list.
+## Anastasia Kraevskaya
 
-The pool numbers 150+ across time zones, and together they deliver 3,000+ hours of teaching a year. Many have long academic and practical careers, some with decades in the classroom. They prepare pupils for GCSE, A-Level and IB and for school and university entrance tests, and they teach at home or on location for families who travel. How tutors and consultants work together is covered in [about ALBION](/about/), and levels and formats are under [tutors](/tutors/).
+Education Consultant. Anastasia advises international families on admission to leading schools and universities in the UK, Europe and the US.
+
+## Our tutors
+
+More than 150 tutors work with ALBION across different time zones, together delivering over 3,000 hours of tuition a year. They include specialists with extensive academic and practical experience, some with decades of teaching behind them. Our tutors prepare students for GCSE, A-Level and IB, and for school and university entrance tests. How the work of our tutors connects with that of our consultants is explained on the [about ALBION](/about/) page, and formats and levels of tuition are described under [tutors](/tutors/).
 
 ## Where to begin
 
-Questions about schools and guardianship belong under [private schools](/private-schools/), universities and Oxbridge under [university admissions](/university-admissions/), and MBAs and management programmes under [executive education](/executive-education/). If you are unsure, the form is enough: the team reads it and decides who should take your case.
+For schools and guardianship, see [private schools](/private-schools/); for universities and Oxbridge, [university admissions](/university-admissions/); for MBAs and executive programmes, [executive education](/executive-education/). If you are not sure whom to approach, complete the form and we will decide who in the team should handle your enquiry.
 
 [Send your case to the team](/apply/)

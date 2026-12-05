@@ -14,7 +14,7 @@ Management programmes differ in length, academic standing and the way applicants
 
 ## What we prepare
 
-Once your profile has been reviewed, we prepare the CV in the form each school expects, along with motivation statements and essays. References are part of the work: the choice of referees and letters written in an academic register. Where a programme requires the GMAT or GRE, university-level mathematics and English teachers prepare you for it. Interview rehearsal and control of submission dates complete the list.
+Once your profile has been reviewed, we prepare the CV in the form each school expects, along with motivation statements and essays. References are part of the work: the choice of referees and letters written in an academic register. Where a programme requires the GMAT, GRE or Executive Assessment, university-level mathematics and English teachers prepare you for it. Interview rehearsal and control of submission dates complete the list.
 
 The people behind this are introduced on the [team page](/team/), and examples of earlier work are on the [cases page](/cases/).
 
@@ -52,7 +52,7 @@ That is what the group is for: it is aimed at specialists moving into management
 
 ### Is a GMAT needed for every programme?
 
-Not everywhere. The programme sets the rule: some require the test, others replace it or do not ask for it. We establish which before any drafting begins.
+Not everywhere. The programme sets the rule: some require the test, others accept an alternative such as the Executive Assessment or do not ask for a test. We establish which before any drafting begins.
 
 ### Are short programmes worth it if I cannot spare time for a long course?
 
@@ -60,6 +60,6 @@ When the format and the cohort suit your task, they can be. Choosing one takes t
 
 ### Who writes the essays?
 
-Our writers and editors prepare the texts in constant dialogue with you. The material, the biographical detail and the voice are yours, and you approve the final version.
+ALBION's writers and editors prepare the essays as part of our turnkey support, in constant dialogue with you. The material, the biographical detail and the voice are yours, and you approve the final version.
 
 [Check which format fits you](/apply/)

@@ -16,8 +16,8 @@ A family asking about language preparation usually has one of two things in mind
 
 Individual tuition suits a fixed exam and a fixed date.
 
-| Exam | Language | Used for |
-|---|---|---|
+| **Exam** | **Language** | **Used for** |
+|----|----|----|
 | IELTS | English | university and programme applications that ask for a certificate |
 | DELF | French | French-language programmes, or a recognised record of level |
 | Goethe-Zertifikat | German | German-language programmes |
@@ -60,4 +60,4 @@ Yes. Tutors teach French, Chinese and other languages, and prepare students for 
 
 ### How much does it cost?
 
-There is no fixed price. Language school fees depend on the school, the student's age, the season and the length of stay. Tutoring is charged by the level of the tutor; guide rates are on the [tutors overview](/tutors/). We give the total after an initial consultation.
+There is no fixed price. Language school fees depend on the school, the student's age, the season and the length of stay. Tutoring is charged by the level of the tutor. We give the total after an initial consultation.

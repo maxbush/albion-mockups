@@ -16,8 +16,8 @@ Interview procedures vary from school to school and change between admissions cy
 
 ## Two conversations, side by side
 
-| | School interview | Oxford or Cambridge interview |
-|---|---|---|
+|  | **School interview** | **Oxford or Cambridge interview** |
+|----|----|----|
 | Who is invited | Applicants at many schools, from prep school to sixth form | Candidates whose written application and, where required, test result have been read and short-listed |
 | What it is about | The child: how they talk, what they care about, why they want this school | The subject: how the candidate reasons and how deep their knowledge goes |
 | Who prepares | The family, with a tutor or consultant if wanted | The candidate with a mentor, and a subject tutor for gaps |
@@ -34,7 +34,7 @@ ALBION runs mock interviews before the real ones, on subjects and on the child, 
 
 ## The Oxford and Cambridge interview
 
-Getting invited is the first result, and not a small one. Of ALBION's pupils, three in four are invited to interview at Oxford or Cambridge, and that figure describes our work with particular profiles and does not predict the next family's outcome. Oxford interviews take place in December in the current cycle, so the preparation has to be well under way by the autumn. Check the date for your own year.
+Getting invited is the first result, and not a small one. In the last admissions cycle, three of our four Oxford candidates were invited to interview; that result describes our work with particular profiles and does not predict the next family's outcome. Oxford interviews take place in December in the current cycle, so the preparation has to be well under way by the autumn. Check the date for your own year.
 
 What the interview is built around is the subject. The college wants to see academic argument and depth of knowledge, not general confidence. It follows that the interview rewards a candidate who has actually read and thought about the subject, and punishes one who has learnt to sound fluent.
 
@@ -80,7 +80,7 @@ Usually questions about the child: interests, favourite subjects, why this schoo
 
 ### How many Oxbridge applicants are invited to interview?
 
-That varies by course and by year, and the universities publish their own figures, which are worth reading for your subject. For ALBION's own pupils, three in four are invited, which says something about our work with particular profiles and does not predict anyone's result.
+That varies by course and by year, and the universities publish their own figures, which are worth reading for your subject. In the last admissions cycle, three of our four Oxford candidates were invited to interview, which says something about our work with particular profiles and does not predict anyone's result.
 
 ### Can I prepare for an Oxford or Cambridge interview on my own?
 

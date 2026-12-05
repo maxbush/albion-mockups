@@ -4,13 +4,13 @@ url_pair: /ru/akademicheskaya-otsenka/
 lang: en
 page_type: service
 title: Academic Assessment and Testing Online | ALBION Oxford
-description: An online academic assessment with ALBION teachers: past papers, comparison with British independent school peers, written subject reports, an admissions plan.
+description: ALBION's academic assessment: the APT test, lessons in four subjects with ALBION teachers, comparison with British independent school peers, written reports and a plan for admission.
 publish: true
 ---
 
 # Academic assessment: an honest picture of where your child stands
 
-Parents of a child educated outside the UK often know how the child is doing at home, but not how that compares with pupils at British independent schools. ALBION's academic assessment settles that question before schools are chosen and before preparation time is spent. It is run online by ALBION teachers and suits children from overseas schools, including international schools that follow the British curriculum. The scheme is built for sixth form entry.
+Parents of a child educated outside the UK often know how the child is doing at home, but not how that compares with pupils at British independent schools. ALBION's academic assessment settles that question before schools are chosen and before preparation time is spent. It is run online by ALBION teachers for students who have not studied in the UK, including those at international schools following the British curriculum, and is available for every entry point from senior school to sixth form.
 
 ## What you receive
 
@@ -22,9 +22,9 @@ A disappointing result is still a useful one. If the schools you have in mind lo
 
 English is checked before anything else. A child who cannot yet follow the tasks and the teacher easily will score below their real ability, and the assessment would end up measuring language. Where it is needed, English lessons come first.
 
-Subjects follow. The format depends on the child's starting point and can include an online test, a written task, a written paper and a lesson with a teacher. Up to four of the A-Level subjects the student intends to study are assessed. Each has a one-to-one online lesson, and the student also sits past papers under exam conditions.
+The student then takes the APT test, which compares cognitive development, English and maths with British peers. Next comes the subject assessment, covering four subjects that matter for the next stage: for sixth-form entry, the A-Level subjects the student intends to study; for earlier entry points, subjects at the appropriate level, such as GCSE. Each subject includes a one-to-one online lesson with a British teacher and past papers under exam conditions. A consultant then holds a two-hour session using ALBION's ACLP method, assessing cognitive load and advising on the choice of academic pathway.
 
-Teachers look at depth of understanding, analysis and interpretation, written work, critical thinking and readiness for sixth form, and form a view of the student's potential in each subject at A-Level.
+Teachers look at depth of understanding, analysis and interpretation, written work, critical thinking and readiness for the next stage of study.
 
 ## What the reports are used for
 
@@ -36,7 +36,7 @@ Where gaps appear, our [A-Level tutors](/tutors/a-level/) take the work forward 
 
 ### How much does the assessment cost?
 
-The price depends on the scope of the work, and we give it after you complete the application form.
+We quote the cost of the assessment after you complete the application form.
 
 ### Should my child prepare in advance?
 
@@ -44,7 +44,7 @@ Usually not. The point is to see the current level as it is, which is why past p
 
 ### Is this only for sixth form entry?
 
-The scheme described here, built on A-Level subjects, is designed for sixth form entry. What can be offered for earlier entry points is discussed separately, after the form.
+No. For students preparing for GCSE or applying at earlier entry points, the assessment follows the curriculum of the appropriate level, for example maths and the sciences at GCSE. We agree the subjects after the application form.
 
 ### Does the assessment replace entrance exams?
 

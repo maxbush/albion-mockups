@@ -12,25 +12,29 @@ publish: true
 
 Tutoring can be aimed at very different things: a school offer, a predicted grade, a university test, a gap that has opened in one subject. At ALBION the first conversation is about which of these it is, and the tutor is chosen from the answer rather than from a list of profiles.
 
-More than 150 tutors work with the company from different time zones, and between them they teach over 3,000 hours a year. A lesson with a subject specialist can be set at an hour that suits your family, wherever you live.
+More than 150 tutors work with ALBION across different time zones, and together they teach over 3,000 hours a year. A lesson with a subject specialist can be set at an hour that suits your family, wherever you live.
 
 ## Where to start
 
 - [GCSE and IGCSE tutors](/tutors/gcse/): subjects, exam boards and how a preparation plan is built, for Years 10 and 11 and for pupils moving into the British system.
+
 - [A-Level tutors](/tutors/a-level/): choosing subjects with a degree in mind, predicted grades and exam preparation.
+
 - [IB tutors](/tutors/ib/): the Diploma Programme, Extended Essay, TOK and CAS.
+
 - [Revision courses](/tutors/revision-courses/): structured holiday preparation before exam season, including [Easter revision](/tutors/revision-courses/easter/).
+
 - [Homeschooling with our tutors](/tutors/homeschooling/): for a child studying outside a school, with the whole timetable built around academic and non-academic needs.
 
 If the target is a place rather than a grade, see [entrance exams for 11+, 13+ and 16+](/private-schools/entrance-exams/) and [university admissions tests](/university-admissions/admissions-tests/).
 
 ## What our tutoring services cover
 
-| Need | What it covers |
-|---|---|
+| **Need** | **What it covers** |
+|----|----|
 | School exams | GCSE and IGCSE, A-Level, IB: subject teaching, gap work, past papers |
 | School entrance | 7+, 8+, 11+, 13+ and 16+: ISEB, Quest, UKiset, CAT4, English, maths, verbal and non-verbal reasoning, sciences; assessment and interview preparation |
-| University tests | LNAT, TARA and TMUA for the UK; SAT, GMAT and GRE for the US and business schools |
+| University tests | LNAT, TMUA, ESAT, TARA and UCAT for the UK; SAT, GMAT and GRE for the US and business schools |
 | Languages | English, French, Chinese and others; IELTS, DELF and Goethe-Zertifikat |
 | Support after admission | lessons that help a pupil keep pace with the academic standard of their new school |
 
@@ -42,18 +46,18 @@ Online tutoring for maths begins with a diagnostic lesson, so that the tutor can
 
 English is checked first. A pupil who struggles to read the question will under-perform in every subject, and the results then mean little. After that a tutor gives a one-to-one online lesson in each chosen subject and assesses knowledge, skills and potential at the next level, set against British peers at independent schools.
 
-You then receive a written plan: which gaps come first, how often to meet, which exam or entrance test the work is aimed at. We do not sell hour packages in advance, because the scope comes from the assessment.
+Teachers then write a report on each subject, and an ALBION consultant adds an overall profile of the pupil and a written plan: which gaps come first, how often to meet, which exam or entrance test the work is aimed at. We do not sell hour packages in advance, because the scope comes from the assessment.
 
-Every tutor is personally selected by Jonathan Mintram (BA Hons, CELTA), and your consultant explains why a particular person is being recommended.
+Tutor recruitment is led by Jonathan Mintram, BA (Hons), CELTA: every candidate is assessed for subject expertise, teaching method and the ability to work in an academically demanding environment. Each tutor is matched to the pupil's subject, age and exam board, and your consultant explains why a particular person is being recommended.
 
 ## Formats and hourly rates
 
 Lessons run online, one to one, in your time zone. In Oxford they can also be held in person, for families who live in or visit the UK. Tutors can travel to a family anywhere in the world, during holidays or term time.
 
-Rates are published, always as a starting point.
+Hourly rates are given below as starting points.
 
-| Level | Who it suits | Academic lessons | Entrance exam and interview preparation |
-|---|---|---|---|
+| **Level** | **Who it suits** | **Academic lessons** | **Entrance exam and interview preparation** |
+|----|----|----|----|
 | Academic tutor | An experienced tutor for subject support, better results and exam preparation | from £65 | not offered at this level |
 | Specialist tutor | Subject expertise plus experience preparing candidates for competitive entry | from £85 | from £110 |
 | Senior specialist tutor | Extensive teaching and admissions experience and/or exceptional academic or professional record, including study at highly selective universities where relevant | from £95 | from £150 |
@@ -104,4 +108,4 @@ Yes, where the aim is a university or business school test or a language exam: G
 
 [Tell us about your child](/apply/)
 
-If budget is the first question, other ALBION fees are quoted after an initial consultation.
+If budget is the first question, say so in the form, and a consultant will give you a figure for your situation.

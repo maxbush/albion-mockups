@@ -3,14 +3,14 @@ url: /summer-schools/oxford/
 url_pair: /ru/letnie-shkoly/oksford/
 lang: en
 page_type: money
-title: Oxford Day Camps and Summer Options for Teens | ALBION Oxford
-description: Oxford summer programmes explained: day camps for ages 6–12 at £595 a week, how to judge courses for high school students, and how summer ties to Oxbridge plans.
+title: Oxford Summer Schools for Children and Teens | ALBION Oxford
+description: Oxford summer programmes: day camps for ages 6–12 and residential academic courses in Oxford colleges for ages 13–18. Matched through the application form.
 publish: true
 ---
 
 # Oxford Summer Schools: Day Camps and Options for Teens
 
-The Oxford summer programmes we can describe with confidence are day camps for children aged 6 to 12, run by Ultimate Activity Camps in two independent schools. For academic Oxford summer schools for high school students, held in the university's colleges, there are no verified details, so the page names no courses, dates or fees for them. For teenagers, the nearest options we can verify are in other cities.
+Oxford hosts summer programmes for different ages. For children aged 6 to 12 there are day camps in two independent schools, with daily English lessons and more than 40 activities to choose from. For teenagers there are residential academic programmes: Oxford Royale, for ages 13 to 18, is held in colleges of the University of Oxford, and Oxford College runs its College Pathways Plus programme for ages 15 to 17. We match the programme to the child's age, level of English and interests.
 
 ## Oxford summer term dates and summer programme dates
 
@@ -26,14 +26,18 @@ The 2024 materials give Chandlings five weeks, from 22 July to 23 August, and He
 
 ## Oxford summer courses for high school students
 
-The provider files for 2025 and 2026 list no Oxford summer school for ages 13 to 18, so the nearest options are elsewhere. Dukes Cambridge is for ages 14 to 17, InvestIN career programmes on the UCL and LSE campuses for 15 to 18, and Earlscliffe in Kent for 13 to 17. Ages, content and fees are set out on the main summer schools page.
+Oxford Royale runs two-week residential programmes for ages 13 to 18, with teaching and accommodation in colleges of the University of Oxford: more than 20 hours of classes a week, lectures and debates with guest experts, and a cultural programme. Subjects include business, engineering, medicine, law, economics and finance, psychology, history, philosophy and literature, film-making and English; in 2026 sessions started on 5 and 19 July and 2 August, and two weeks cost £6,995. Oxford College offers College Pathways Plus for ages 15 to 17, in global leadership, law, medicine (with The Medic Portal) and business, from English level B1+; in 2026 two weeks cost £6,695. Options in other cities, Dukes Cambridge, InvestIN and Earlscliffe, are described on the main summer schools page.
 
 A programme billed as a University of Oxford summer school may be run by the university itself, or by an independent provider that hires its rooms. The name alone does not tell you which, so ask who the organiser is first. Courses in any university city differ more than their websites suggest. Before paying a deposit on an Oxford summer course, put five questions to the organiser.
 
 - who teaches, and how many hours a week are lessons;
+
 - where the children sleep, and who is responsible for them outside lessons;
+
 - what your child receives at the end: certificate, report, reference;
+
 - the dates, minimum age and level of English;
+
 - what the fee includes, and what is extra (transfers, excursions, meals).
 
 ## If Oxford or Cambridge is the goal
@@ -48,11 +52,11 @@ No. We match children to provider programmes and help with the choice, while the
 
 ### Can my 15-year-old take an academic course in Oxford this summer?
 
-No Oxford college course is confirmed for that age. Send the questionnaire with your child's age, subject interest and budget, and an adviser will come back with options we have been able to check.
+Yes. Oxford Royale takes teenagers aged 13 to 18 and Oxford College ages 15 to 17; both are residential two-week programmes. Give your child's age, subject interest and budget in the questionnaire, and an adviser will come back with options and current dates.
 
 ### Are there Oxford summer English courses for teenagers?
 
-Not for teenagers: our Oxford day camps, with English lessons, are for ages 6 to 12. For teenagers, English comes inside programmes elsewhere. Earlscliffe's Think Global course takes ages 13 to 17 from A2+, and the English Pathway at Dukes Cambridge takes ages 14 to 17 at any level. Fees and dates are on the main summer schools page.
+Yes. Oxford Royale's programme for ages 13 to 18 includes English among its subjects, and our Oxford day camps, with daily English lessons, are for ages 6 to 12. Elsewhere, Earlscliffe's Think Global course takes ages 13 to 17 from A2+, and the English Pathway at Dukes Cambridge takes ages 14 to 17 at any level. Fees and dates are on the main summer schools page.
 
 ### Is there an Oxford summer internship for a teenager?
 
@@ -64,7 +68,7 @@ There is no verified internship in Oxford for school-age students. The nearest a
 
 ### What are the dates of Oxford summer programmes?
 
-The provider of each programme sets them, and they change from year to year. Day camps run in weekly blocks, Monday to Friday, between July and August, with exact weeks confirmed for the new season.
+The provider of each programme sets them, and they change from year to year. Day camps run in weekly blocks, Monday to Friday, between July and August; the two-week programmes for teenagers started in early July, mid-July and early August in 2026. Exact dates for the new summer are confirmed separately.
 
 ### My child speaks very little English. Is a day camp realistic?
 
@@ -76,4 +80,4 @@ It depends on your child's nationality and the length of the trip. ALBION helps 
 
 [Request a summer programme match](/apply/)
 
-If you need subject lessons rather than a camp, see [ALBION tutors](/tutors/), where their rates are set out.
+If you need subject lessons rather than a camp, see [ALBION tutors](/tutors/) and their rates.

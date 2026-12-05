@@ -4,44 +4,44 @@ url_pair: /ru/o-kompanii/
 lang: en
 page_type: trust
 title: About ALBION: Education Consultants in Oxford | ALBION Oxford
-description: ALBION is an Oxford education consultancy working since 2010. We take no commission from schools or universities, and consultants and tutors share one team.
+description: ALBION is an education consultancy based in Oxford: independent advice with no commission from schools or universities, consultants and tutors in one team, and support from school to MBA.
 publish: true
 ---
 
 # About ALBION
 
-ALBION is an Oxford consultancy that has advised families on British schools and universities since 2010, and has guided adult clients towards postgraduate and executive programmes. Its motto is "More than consultancy". The evidence for it is practical: who pays for the advice, how the team is organised, and what a family never has to explain.
+ALBION is an education consultancy based in Oxford. We support students and their families at every stage of British education, from choosing a preparatory school to university, and guide adult clients through applications to master's, MBA and executive programmes. More than twenty years of professional experience in international education within our leadership team have shaped a consistent methodology: we view education as a continuous progression, in which each decision is taken with the next stage in mind.
 
 ## Working from Oxford
 
-Oxford is a city where academic tradition is part of ordinary life and scientific breakthroughs sit alongside eccentric student customs. That setting shapes the firm's habits: decisions are considered, and education is treated as a long project that deserves real investment. The team visits schools, boarding houses and universities across the UK, so what it says about a school comes from recent first-hand knowledge.
+ALBION is based in Oxford, a city where academic tradition remains part of the everyday intellectual environment. This context shapes our professional approach: considered decision-making, systematic thinking, and respect for education as a long-term project and a tangible investment in the future. Our consultants regularly visit schools, boarding houses and universities across the UK, so our advice reflects the system as it is today.
 
 ## A shared language
 
-Many clients are international families, and the team speaks their language in both senses. Its members studied in Britain themselves, and were parents who wanted the best for their children and had to understand an unfamiliar system from scratch. A family rarely has to explain what a guardian does or what preparing for 13+ involves.
+Many of our clients are international families, and we speak their language in more than one sense. Members of our team studied in Britain themselves, and some have been through British education as parents, working out an unfamiliar system from scratch. We know the questions a family faces on first meeting the British system, and we explain it clearly and to the point: what a guardian does, how preparation for 13+ works, or how the routes to university differ.
 
 ## Advice and teaching under one roof
 
-Families often meet these two roles in different companies: one writes the admissions plan, another teaches the child. At ALBION they work side by side. If the shortlist or the timetable changes, the tutor preparing a child for ISEB, UKiset, CAT4, LNAT or TARA hears at once, and the lessons follow the plan. The 150+ tutors work across time zones, and each one has been chosen personally by Jonathan Mintram.
+The work of our consultants is complemented by a teaching team with extensive academic and practical experience, including specialists with decades of teaching behind them. A network of more than 150 tutors and subject experts allows us to support students at every level, from English language development to preparation for specialised examinations and admission to highly competitive institutions. Admissions strategy and academic preparation operate within one organisation: if the shortlist or the timetable changes, the tutor preparing a child for ISEB, UKiset, CAT4, LNAT or TARA knows at once. Tutor recruitment is led by Jonathan Mintram.
 
-Guardianship belongs to the same structure. It is offered mainly to pupils whose admission the team handled, and places are limited because the consultant stays closely involved. We do not market it as a mass service, and the [guardianship page](/private-schools/guardianship/) has the detail.
+Guardianship belongs to the same structure. It is offered primarily to students whose admission we supported, because the guardian works in close partnership with the consultant, and places are therefore limited. Details are on the [guardianship page](/private-schools/guardianship/).
 
-## Who pays for the advice
+## Independent advice
 
-Families pay us. Schools and universities do not, and no commission comes from either. A shortlist is therefore built around the pupil or candidate: where the application is competitive, and where the person is likely to do well once there.
+We are not agents for schools or universities and receive no commission from them. A shortlist therefore includes the institutions where a student will be competitive and genuinely thrive, not those with which a consultant has an arrangement. Our recommendation is an independent professional judgement; the admissions decision always rests with the school or university.
 
-The same logic governs the choice of course. A university is a tool for a career and a life, not a destination, so each course is judged by where the student is likely to stand in ten years rather than three or four. One limit follows from this. We advise, and the offer of a place is made by the school or the university.
+For us, education is a long-term project and a tangible investment in the future. That is why we choose a course and university by asking who the student wants to become in ten years' time, and only then compare entry requirements.
 
-## How a case is approached
+## Analysis first, then a plan
 
-Analysis comes first, then planning. For a school application the team looks at the child's academic history, level of English, current results, interests and any learning difficulties that need attention. For a university application it looks at subject combination, exam results and the likely direction of a career. A plan follows: selection, positioning, preparation, submission and fallback options.
+Before proposing a plan, we carry out a thorough analysis. For a school application we look at the child's academic history, English language proficiency, current results, interests and individual characteristics, considering both strengths and areas that need additional support. For a university application we assess the subject combination, examination results and the chosen career direction. On this basis we build a strategy: choice of institutions, positioning, preparation, submission and alternative options.
 
-Adults heading for executive programmes have a method of their own, which tests how a professional profile fits a particular programme. Anfisa Bashkirova designed it. She is a Saïd Business School graduate and takes part in candidate recruitment as an alumni representative.
+For adult clients we use our own methodology for assessing how well a candidate's profile matches the expectations of a programme. It was developed by Anfisa Bashkirova, a Saïd Business School graduate who represents the school within its alumni community as an Alumni Recruitment Ambassador.
 
-## The whole span of British education
+## From the first school years to a professional career
 
-The mission is to stay with a family through all of it. The relationship can begin early, with a governess or tutor and a preparatory school, and it can end with an adult on an [MBA or executive programme](/executive-education/). In between lie [private schools](/private-schools/), [university admissions](/university-admissions/) including Oxbridge, master's and doctoral study, and [tutoring](/tutors/).
+We support clients at different stages of life. The relationship can begin early, with the choice of a governess, a tutor or a preparatory school, and continue into adult life, when the question becomes an [MBA or executive programme](/executive-education/). In between lie [private schools](/private-schools/), [university admissions](/university-admissions/) including Oxbridge, master's and doctoral study, summer schools and [tutoring](/tutors/). Families come to us when a structured strategy is needed, when academic results need strengthening, when the next stage of education requires careful preparation, or when a professional path is being reconsidered through education.
 
-Who does the work is described on the [team page](/team/), and how difficult situations were handled is in the [client stories](/cases/).
+You can meet the people who lead our work on the [team page](/team/), and see how we resolve difficult situations in our [client stories](/cases/).
 
 [Ask the ALBION team a question](/contact/)

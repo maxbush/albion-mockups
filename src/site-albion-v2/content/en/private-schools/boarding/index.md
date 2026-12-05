@@ -4,7 +4,7 @@ url_pair: /ru/chastnye-shkoly/pansiony/
 lang: en
 page_type: money
 title: Boarding Schools in the UK: Admissions Support | ALBION Oxford
-description: UK boarding school admissions handled by one team: assessment, tutors, applications, guardianship. A list of ten schools, a final five, no school commission.
+description: UK boarding school admissions handled by one team: assessment, tutors, applications, guardianship. A list of up to ten schools, a final five, and no commission from schools.
 publish: true
 ---
 
@@ -30,7 +30,7 @@ Boarding schools in England are spread across the whole country, so the region m
 
 **1. Application form and first consultation.** You tell us the child's age and year group, the entry year, the current school, where the family lives and a rough budget. The consultation then covers goals, timing and what you expect from boarding.
 
-**2. Academic diagnostic.** English is checked first, so that language does not distort the subject results. The pupil then has one-to-one online lessons with British teachers and sits mock tests under exam conditions. For sixth-form entry the diagnostic covers four A-Level subjects chosen by the pupil, with a detailed report on each.
+**2. Academic** **assessment.** English is checked first, so that language does not distort the subject results. The pupil then takes the APT test, has one-to-one online lessons in four subjects with British teachers and sits mock tests under exam conditions, while a consultant holds a two-hour session using ALBION's ACLP method. For sixth-form entry, the subjects are the A-Levels the pupil intends to study. Teachers write a detailed report on each subject.
 
 **3. The shortlist.** Consultants draw up an initial list of up to ten schools, each with reasons, and explain the application process and entry requirements. We suggest narrowing it to five schools to apply to.
 
@@ -60,7 +60,7 @@ We do not publish a ranking or name schools. The shortlist of up to ten starts f
 
 Published market figures for fees at private boarding schools, per term, are £9,500–15,000 for pupils aged 8–13 and £13,000–18,000 for pupils aged 11–18, over three terms a year. A registration fee, exam fees and the cost of travel and holidays come on top.
 
-What we charge is settled after the form and the first consultation, and it rises with the length of the shortlist and the hours of preparation. Tutoring hours are billed separately, at the rates on the [tutors page](/tutors/). For the wider picture, see our overview of [private schools in the UK](/private-schools/).
+We quote our fee after the form and the initial consultation; it depends on the number of schools on the shortlist and the hours of preparation. Tuition is billed separately. For the wider picture, see our overview of [private schools in the UK](/private-schools/).
 
 ## Competition, timing and what can go wrong
 
