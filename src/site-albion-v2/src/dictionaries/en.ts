@@ -98,8 +98,8 @@ export const en: Dictionary = {
     onGoogle: "on Google",
     stats: [
       {
-        n: "since 2010",
-        cap: "in British education",
+        n: "15 years",
+        cap: "of experience in British education",
       },
       {
         n: "3,000+",
@@ -532,7 +532,7 @@ export const en: Dictionary = {
   },
 
   footer: {
-    tag: "Education consultancy in Oxford for families and adult clients: British schools, universities, MBA and executive programmes. In British education since 2010.",
+    tag: "Education consultancy in Oxford for families and adult clients: British schools, universities, MBA and executive programmes.",
     cta: "Book a consultation",
     email: "Email",
     tel: "Telephone",

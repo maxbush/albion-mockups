@@ -11,14 +11,16 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
       <div className="container-x pt-[clamp(64px,9vw,120px)] pb-10">
         <div className="grid gap-12 lg:grid-cols-12 lg:items-end lg:gap-8">
           <div className="lg:col-span-7">
-            <Image
-              src="/images/brand/Albion_Horizontal_Cream-FFFCF0.svg"
-              alt="ALBION Oxford"
-              width={1233}
-              height={349}
-              className="h-auto w-[min(100%,44rem)] opacity-90"
-            />
-            <p className="mt-7 max-w-[46ch] text-[16px] leading-[1.65] text-cream/75">{t.tag}</p>
+            <div className="flex items-center gap-6 sm:gap-9">
+              <Image
+                src="/images/brand/Albion_Icon_Cream-FFFCF0.svg"
+                alt="ALBION Oxford"
+                width={845}
+                height={1168}
+                className="h-20 w-auto shrink-0 opacity-90 sm:h-24"
+              />
+              <p className="max-w-[46ch] text-[16px] leading-[1.65] text-cream/75">{t.tag}</p>
+            </div>
           </div>
 
           <div className="space-y-7 lg:col-span-4 lg:col-start-9">

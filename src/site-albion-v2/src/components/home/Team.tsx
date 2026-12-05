@@ -5,17 +5,19 @@ import { getDictionary, type Locale } from "@/lib/i18n";
 import { path } from "@/lib/site";
 
 const leadership = [
-  { name: "Anfisa Bashkirova", nameRu: "Анфиса Башкирова" },
-  { name: "Altynay Yeshmatova", nameRu: "Алтынай Ешматова" },
+  { name: "Anfisa Bashkirova", nameRu: "Анфиса Башкирова", shown: true },
+  { name: "Altynay Yeshmatova", nameRu: "Алтынай Ешматова", shown: true },
   { name: "William Knox", nameRu: "Уильям Нокс" },
-  { name: "Vladimir Ivanov-Krymskiy", nameRu: "Владимир Иванов-Крымский" },
+  { name: "Vladimir Ivanov-Krymskiy", nameRu: "Владимир Иванов-Крымский", shown: true },
   { name: "Jonathan Mintram", nameRu: "Джонатан Минтрэм" },
   { name: "Anastasia Kraevskaya", nameRu: "Анастасия Краевская" },
 ];
 
 export default function Team({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).team;
-  const leaders = leadership.map((p, i) => ({ name: lang === "ru" ? p.nameRu : p.name, role: t.roles[i] }));
+  const leaders = leadership
+    .map((p, i) => ({ name: lang === "ru" ? p.nameRu : p.name, role: t.roles[i], shown: p.shown }))
+    .filter((p) => p.shown);
   const groupAlt = lang === "ru" ? "Команда ALBION в офисе в Оксфорде" : "The ALBION team at the Oxford office";
   return (
     <section aria-labelledby="team-title" className="bg-ink-2 py-[clamp(88px,12vw,168px)]">
