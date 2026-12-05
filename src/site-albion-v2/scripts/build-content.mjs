@@ -134,6 +134,12 @@ function parseBlocks(md) {
       continue;
     }
 
+    const imgM = t.match(/^!\[([^\]]*)\]\(([^)\s]+)\)\s*$/);
+    if (imgM) {
+      blocks.push({ type: "image", src: imgM[2], alt: esc(imgM[1]) });
+      i++; continue;
+    }
+
     if (isCtaLine(t)) {
       const m = t.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)\s*$/);
       blocks.push({ type: "cta", label: esc(m[1]), href: LINK_REMAP[m[2]] ?? m[2] });

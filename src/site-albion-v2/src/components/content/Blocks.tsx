@@ -63,7 +63,7 @@ export function BlockGroup({ blocks, idPrefix = "s", lang = "en" }: { blocks: Bl
               <h2
                 key={i}
                 id={`${idPrefix}-${i}`}
-                className="mt-[clamp(40px,5vw,64px)] scroll-mt-[calc(var(--header-h)+24px)] font-display text-[clamp(1.75rem,1.3rem+1.6vw,2.6rem)] leading-[1.1] font-light text-ink-2 first:mt-0"
+                className="clear-both mt-[clamp(40px,5vw,64px)] scroll-mt-[calc(var(--header-h)+24px)] font-display text-[clamp(1.75rem,1.3rem+1.6vw,2.6rem)] leading-[1.1] font-light text-ink-2 first:mt-0"
                 dangerouslySetInnerHTML={html(b.text)}
               />
             );
@@ -150,6 +150,13 @@ export function BlockGroup({ blocks, idPrefix = "s", lang = "en" }: { blocks: Bl
               <Link key={i} href={b.href} className="btn btn-brass mt-7 inline-flex">
                 <span dangerouslySetInnerHTML={html(b.label)} />
               </Link>
+            );
+          case "image":
+            return (
+              <figure key={i} className="float-right mt-2 mr-0 mb-5 ml-6 w-32 sm:w-44 lg:w-52">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`${BASE}${b.src}`} alt={b.alt} className="block w-full shadow-[0_18px_40px_-24px_rgba(15,21,34,0.45)]" />
+              </figure>
             );
           case "faq":
             return <Faq key={i} items={b.items} />;
