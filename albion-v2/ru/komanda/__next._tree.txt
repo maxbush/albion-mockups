@@ -10,4 +10,4 @@
 :HL["/albion-mockups/albion-v2/images/team/team-william-knox.webp","image"]
 :HL["/albion-mockups/albion-v2/images/team/team-jonathan-mintram.webp","image"]
 :HL["/albion-mockups/albion-v2/images/team/team-anastasia-kraevskaya.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"c","key":"komanda","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"0nqlsJDJC2AI97jOmLDxF"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"c","key":"komanda","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"He7NE4TglpurZn8SjP-rs"}

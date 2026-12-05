@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     title: "British Education Consultancy in Oxford | ALBION Oxford",
     description:
-      "Oxford consultancy for UK school and university admissions, Oxbridge, tutoring, MBA and executive study. 15 years of experience in British education. Start with a short form.",
+      "Oxford consultancy for UK school and university admissions, Oxbridge, tutoring, MBA and executive study. Start with a short form.",
   },
 
   site: {

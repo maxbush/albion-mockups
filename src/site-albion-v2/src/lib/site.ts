@@ -167,7 +167,7 @@ const NAV: Record<Locale, NavSection[]> = {
       label: "About us",
       short: "About",
       href: P.en.about,
-      intro: "An Oxford-based consultancy with 15 years of experience: one team for the whole route.",
+      intro: "An Oxford-based consultancy: one team for the whole route.",
       groups: [
         {
           items: [

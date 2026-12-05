@@ -148,7 +148,7 @@ The steps match those for Cambridge, and the differences lie in the details. Oxf
 
 ### Where can I find admissions test past papers for mathematics?
 
-For 2027 entry, Oxford's mathematics courses use the TMUA, and the official practice materials are published by UAT-UK, which runs the test. Past papers of Oxford's former MAT remain useful extra practice for demanding problems. A tutor uses past papers for a timed diagnostic, goes through each error with you and adjusts the plan.
+For 2027 entry, Oxford's mathematics courses use the TMUA, and the official practice materials are published by UAT-UK, which runs the test. Mathematics Admissions Test past papers from Oxford's former MAT remain useful extra practice for demanding problems. A tutor uses past papers for a timed diagnostic, goes through each error with you and adjusts the plan.
 
 ### What does it cost to study at Oxford itself?
 
