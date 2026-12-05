@@ -1,0 +1,39 @@
+# 301-редиректы со старого Wix-сайта albion-consult.com на новую структуру.
+# Инвентарь старых URLов: sitemap.xml + краулер, все проверены живыми (200) 2026-12-05.
+# Формат: redir <старое> <новое> 301 — точное совпадение пути.
+# URLы, совпадающие с новыми слугами (/, /contact, /events, /blog, /executive-education),
+# в редиректах не нуждаются — статика отдаёт их нативно.
+
+# --- EN ---
+redir /guardianship /private-schools/guardianship/ 301
+redir /team-4 /team/ 301
+redir /copy-of-university-placement /summer-schools/ 301
+redir /our-philosophy /about/mission/ 301
+redir /online-revision-courses /tutors/revision-courses/ 301
+redir /courses /tutors/revision-courses/ 301
+redir /blog-1 /blog/ 301
+redir /blog-1/categories/universities /blog/ 301
+redir /university-guidance /university-admissions/ 301
+redir /our-partners /about/ 301
+redir /school-guidance /private-schools/ 301
+redir /tuition /tutors/ 301
+redir /easter-revision /tutors/revision-courses/easter/ 301
+redir /blog-feed.xml /blog/ 301
+
+# --- RU ---
+redir /ru/executive-education /ru/executive-obrazovanie/ 301
+redir /ru/guardianship /ru/chastnye-shkoly/opeka/ 301
+redir /ru/team-4 /ru/komanda/ 301
+redir /ru/copy-of-university-placement /ru/letnie-shkoly/ 301
+redir /ru/our-philosophy /ru/o-kompanii/missiya/ 301
+redir /ru/online-revision-courses /ru/repetitory/intensivy/ 301
+redir /ru/courses /ru/repetitory/intensivy/ 301
+redir /ru/blog-1 /ru/blog/ 301
+redir /ru/university-guidance /ru/postuplenie-v-universitety/ 301
+redir /ru/our-partners /ru/o-kompanii/ 301
+redir /ru/school-guidance /ru/chastnye-shkoly/ 301
+redir /ru/tuition /ru/repetitory/ 301
+redir /ru/easter-revision /ru/repetitory/intensivy/paskha/ 301
+redir /ru/blog-feed.xml /ru/blog/ 301
+redir /ru/contact /ru/kontakty/ 301
+redir /ru/events /ru/sobytiya/ 301
