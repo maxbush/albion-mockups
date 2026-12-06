@@ -3,7 +3,7 @@ url: /ru/letnie-shkoly/oksford/
 url_pair: /summer-schools/oxford/
 lang: ru
 page_type: money
-title: Летние школы в Оксфорде для детей и подростков — ALBION Oxford
+title: Летние школы Оксфорда для детей — ALBION Oxford
 description: Летние программы в Оксфорде: дневные лагеря для детей 6–12 лет и академические курсы с проживанием в колледжах для подростков 13–18 лет. Подбор по анкете.
 publish: true
 ---

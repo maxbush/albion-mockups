@@ -4,7 +4,7 @@ url_pair: /ru/akademicheskaya-otsenka/
 lang: en
 page_type: service
 title: Academic Assessment and Testing Online | ALBION Oxford
-description: ALBION's academic assessment: the APT test, lessons in four subjects with ALBION teachers, comparison with British independent school peers, written reports and a plan for admission.
+description: Academic assessment at ALBION: the APT test, lessons in four subjects, comparison with British independent school peers, written reports and an admission plan.
 publish: true
 ---
 

@@ -4,7 +4,7 @@ url_pair: /ru/komanda/
 lang: en
 page_type: trust
 title: Our Team: Consultants, Academics and Tutors | ALBION Oxford
-description: Meet ALBION's co-founders, Academic Director, Head of Development, Head of Tutor Recruitment and consultants: their qualifications and experience. Over 150 tutors across time zones.
+description: Meet ALBION's co-founders, Academic Director, Head of Development, Head of Tutor Recruitment and consultants. Over 150 tutors across time zones.
 publish: true
 ---
 

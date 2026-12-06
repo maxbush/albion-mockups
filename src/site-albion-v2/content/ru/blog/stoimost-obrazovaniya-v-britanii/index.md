@@ -3,8 +3,8 @@ url: /ru/blog/stoimost-obrazovaniya-v-britanii/
 url_pair: /blog/cost-of-british-education/
 lang: ru
 page_type: guide
-title: Стоимость обучения в Великобритании: школа и вуз — ALBION Oxford
-description: Сколько стоят частная школа и университет в Великобритании для семьи из-за рубежа: плата за триместр, плата за курс, расходы на жизнь и то, что в эти цифры не входит.
+title: Стоимость обучения в Великобритании — ALBION Oxford
+description: Сколько стоят частная школа и университет в Великобритании: плата за триместр и курс, расходы на жизнь и то, что в эти цифры не входит.
 publish: true
 datePublished: 2026-10-15
 dateModified: 2026-12-06

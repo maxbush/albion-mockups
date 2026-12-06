@@ -3,7 +3,7 @@ url: /media/
 url_pair: /ru/media/
 lang: en
 page_type: trust
-title: Press and Media Enquiries: Contact for Journalists | ALBION Oxford
+title: Press and Media Enquiries | ALBION Oxford
 description: Press contact for journalists writing on UK schools, university admissions and executive education. No published coverage of ALBION yet.
 publish: false
 ---

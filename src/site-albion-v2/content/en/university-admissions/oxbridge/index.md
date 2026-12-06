@@ -3,7 +3,7 @@ url: /university-admissions/oxbridge/
 url_pair: /ru/postuplenie-v-universitety/oksbridzh/
 lang: en
 page_type: money
-title: Oxbridge Admissions: Tests, Interviews, Colleges | ALBION Oxford
+title: Oxbridge Admissions: Tests, Interviews | ALBION Oxford
 description: Oxford and Cambridge applications with a personal mentor: admissions tests, interviews, college choice. Full programme £9,500, consultation £500.
 publish: true
 ---

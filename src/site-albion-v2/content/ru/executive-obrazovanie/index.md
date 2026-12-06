@@ -4,7 +4,7 @@ url_pair: /executive-education/
 lang: ru
 page_type: pillar
 title: Образование для руководителей в Оксфорде — ALBION Oxford
-description: Сопровождение поступления на Executive MBA, MBA, управленческие магистратуры и краткосрочные executive-программы: анализ профиля, подбор программ, документы, интервью.
+description: Сопровождение поступления на Executive MBA, MBA и управленческие магистратуры: анализ профиля, подбор программ, документы, интервью.
 publish: true
 ---
 

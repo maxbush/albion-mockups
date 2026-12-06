@@ -3,7 +3,7 @@ url: /events/open-day/
 url_pair: /ru/sobytiya/den-otkrytyh-dverey/
 lang: en
 page_type: funnel
-title: Oxbridge Open Days: Planning and Accompaniment | ALBION Oxford
+title: Oxbridge Open Days: Planning Service | ALBION Oxford
 description: A service for planning visits to Oxford and Cambridge college open days with an adviser accompanying you. £350 per visit, included in the full Oxbridge programme.
 publish: true
 ---

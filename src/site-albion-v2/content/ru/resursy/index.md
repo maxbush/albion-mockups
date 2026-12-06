@@ -3,7 +3,7 @@ url: /ru/resursy/
 url_pair: /resources/
 lang: ru
 page_type: hub
-title: Ресурсы для семей: гиды ALBION по школам и вузам — ALBION Oxford
+title: Ресурсы для семей: гиды по школам и вузам — ALBION Oxford
 description: Три гида ALBION для семей: британские школы, вступительные тесты, интервью в школу и Оксбридж. Читаются прямо на сайте и ведут к подробным разделам.
 publish: true
 ---

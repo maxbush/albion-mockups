@@ -4,7 +4,7 @@ url_pair: /university-admissions/admissions-tests/
 lang: ru
 page_type: money
 title: "Подготовка к LNAT, TARA, TMUA, ESAT и UCAT | ALBION Oxford"
-description: "Подготовка к LNAT, TARA, TMUA, ESAT, UCAT, SAT, GMAT и GRE с тьюторами ALBION. Занятия по вступительным тестам от £110 в час, план согласован со стратегией поступления."
+description: Подготовка к LNAT, TARA, TMUA, ESAT, UCAT, SAT, GMAT и GRE с тьюторами ALBION. От £110 в час, план согласован со стратегией поступления.
 publish: true
 ---
 

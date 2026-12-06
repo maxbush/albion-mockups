@@ -3,7 +3,7 @@ url: /blog/
 url_pair: /ru/blog/
 lang: en
 page_type: hub
-title: The ALBION Blog: UK Schools and University Guides | ALBION Oxford
+title: Blog: UK School and University Guides | ALBION Oxford
 description: Guides from ALBION advisers and tutors on UK schools, entrance exams, university admissions and the cost of study, for parents and applicants planning ahead.
 publish: true
 ---

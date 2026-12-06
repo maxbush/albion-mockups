@@ -3,7 +3,7 @@ url: /ru/postuplenie-v-universitety/oksbridzh/
 url_pair: /university-admissions/oxbridge/
 lang: ru
 page_type: money
-title: "Как поступить в Оксфорд: тесты, интервью, колледжи | ALBION Oxford"
+title: Как поступить в Оксфорд: тесты, интервью | ALBION Oxford
 description: "Поступление в Оксфорд и Кембридж с личным наставником: тесты, интервью, колледж. Программа £9 500. 3 из 4 наших кандидатов приглашают на интервью."
 publish: true
 ---

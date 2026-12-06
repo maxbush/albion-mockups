@@ -3,7 +3,7 @@ url: /ru/media/
 url_pair: /media/
 lang: ru
 page_type: trust
-title: ALBION для прессы: материалы и контакт для СМИ — ALBION Oxford
+title: Для прессы и СМИ — ALBION Oxford
 description: Материалы для журналистов и контакт для СМИ: почта и телефон оксфордского офиса. Публикаций об ALBION пока нет, мы добавим их, когда они появятся.
 publish: false
 ---

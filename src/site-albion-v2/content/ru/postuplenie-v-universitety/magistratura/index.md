@@ -3,7 +3,7 @@ url: /ru/postuplenie-v-universitety/magistratura/
 url_pair: /university-admissions/masters/
 lang: ru
 page_type: money
-title: "Поступление в магистратуру в Великобритании и США | ALBION Oxford"
+title: Поступление в магистратуру в Британии и США | ALBION Oxford
 description: "Подбор программ магистратуры в Великобритании и США, шорт-лист до 3 программ, академическое CV, мотивационное письмо, рекомендации и интервью. Начните с анкеты."
 publish: true
 ---

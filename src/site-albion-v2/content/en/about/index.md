@@ -3,8 +3,8 @@ url: /about/
 url_pair: /ru/o-kompanii/
 lang: en
 page_type: trust
-title: About ALBION: Education Consultants in Oxford | ALBION Oxford
-description: ALBION is an education consultancy based in Oxford: independent advice with no commission from schools or universities, consultants and tutors in one team, and support from school to MBA.
+title: Education Consultants in Oxford | ALBION Oxford
+description: ALBION is an education consultancy in Oxford: independent advice with no commission from schools, consultants and tutors in one team, from school to MBA.
 publish: true
 ---
 

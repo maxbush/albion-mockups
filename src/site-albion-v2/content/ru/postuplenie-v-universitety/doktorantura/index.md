@@ -3,7 +3,7 @@ url: /ru/postuplenie-v-universitety/doktorantura/
 url_pair: /university-admissions/phd/
 lang: ru
 page_type: service
-title: "Поступление в докторантуру в Великобритании и США | ALBION Oxford"
+title: Поступление в докторантуру в Британии и США | ALBION Oxford
 description: "Сопровождение заявки на PhD и MPhil: дорожная карта, подбор программ и научных руководителей, документы, интервью и сравнение предложений. Начните с анкеты."
 publish: true
 ---
