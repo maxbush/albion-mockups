@@ -1,6 +1,6 @@
 .section {
   position: relative;
-  padding: clamp(88px, 12vw, 168px) 0 clamp(88px, 11vw, 150px);
+  padding: clamp(52px, 12vw, 168px) 0 clamp(52px, 11vw, 150px);
   background: var(--ink-2);
 }
 

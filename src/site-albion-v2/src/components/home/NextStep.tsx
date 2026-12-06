@@ -5,7 +5,7 @@ import { path } from "@/lib/site";
 export default function NextStep({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).nextStep;
   return (
-    <section aria-labelledby="nextstep-title" className="bg-ink-2 py-[clamp(88px,12vw,168px)]">
+    <section aria-labelledby="nextstep-title" className="bg-ink-2 py-[clamp(52px,12vw,168px)]">
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-6" data-reveal>
           <p className="label">{t.label}</p>

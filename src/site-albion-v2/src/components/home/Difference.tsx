@@ -5,7 +5,7 @@ import { getDictionary, type Locale } from "@/lib/i18n";
 export default function Difference({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).difference;
   return (
-    <section aria-labelledby="difference-title" className="tone-light py-[clamp(88px,12vw,168px)]">
+    <section aria-labelledby="difference-title" className="tone-light py-[clamp(52px,12vw,168px)]">
       <div className="container-x">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-8" data-reveal>
           <div className="lg:col-span-7">

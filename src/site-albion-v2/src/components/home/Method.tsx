@@ -5,7 +5,7 @@ import { getDictionary, type Locale } from "@/lib/i18n";
 export default function Method({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).method;
   return (
-    <section aria-labelledby="method-title" className="tone-light py-[clamp(88px,12vw,168px)]">
+    <section aria-labelledby="method-title" className="tone-light py-[clamp(52px,12vw,168px)]">
       <div className="container-x grid items-start gap-14 lg:grid-cols-12 lg:gap-8">
         <figure
           className="relative mx-auto w-full max-w-[520px] lg:sticky lg:top-[calc(var(--header-h)+40px)] lg:col-span-5 lg:max-w-none"

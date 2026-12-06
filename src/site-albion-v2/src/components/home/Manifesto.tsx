@@ -6,7 +6,7 @@ export default function Manifesto({ lang }: { lang: Locale }) {
   return (
     <section
       aria-labelledby="manifesto-title"
-      className="relative bg-ink pt-[clamp(72px,10vw,140px)] pb-[clamp(88px,12vw,168px)]"
+      className="relative bg-ink pt-[clamp(44px,10vw,140px)] pb-[clamp(52px,12vw,168px)]"
     >
       <div className="container-x grid gap-12 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-8" data-reveal>

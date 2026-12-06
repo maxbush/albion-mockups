@@ -6,6 +6,8 @@ page_type: guide
 title: Экзамен 11+: частные школы и grammar schools — ALBION Oxford
 description: Что такое 11+: отбор в государственные grammar schools и вступительные испытания частных школ — чем они различаются и как к ним готовиться.
 publish: true
+datePublished: 2026-10-15
+dateModified: 2026-12-06
 ---
 
 # Экзамен 11+: в grammar schools и в частных школах это разные вещи

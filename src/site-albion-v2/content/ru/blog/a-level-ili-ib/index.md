@@ -6,6 +6,8 @@ page_type: guide
 title: A-Level или IB: что выбрать под вуз — ALBION Oxford
 description: Как устроены A-Level и IB Diploma, что требуют Оксфорд и Кембридж и как выбрать диплом с учётом курса, школы и сильных сторон ученика.
 publish: true
+datePublished: 2026-10-15
+dateModified: 2026-12-06
 ---
 
 # A-Level или IB: что выбрать под целевой университет

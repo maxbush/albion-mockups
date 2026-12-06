@@ -6,6 +6,8 @@ page_type: article
 title: A-Level or IB: Which Fits Your Target University | ALBION Oxford
 description: How A-Levels and the IB Diploma differ, what Oxford and Cambridge ask for, and how to choose the qualification that fits the course, the school and the student.
 publish: true
+datePublished: 2026-10-15
+dateModified: 2026-12-05
 ---
 
 # A-Level or IB: Which Fits Your Target University

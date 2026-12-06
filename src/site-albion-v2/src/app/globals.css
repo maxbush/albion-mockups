@@ -537,3 +537,14 @@ img[src*="images/team/team-"]:not([src*="group"]) {
   margin: 0.5rem auto 1.25rem;
   border-radius: 6px;
 }
+
+/* ================= MOBILE CTA BAR ================= */
+html[data-mobile-menu="open"] .mobile-cta-bar {
+  display: none;
+}
+@media (max-width: 1023px) {
+  /* keep the WhatsApp float clear of the bottom CTA bar */
+  .wa-float {
+    bottom: calc(clamp(16px, 3vw, 30px) + 58px);
+  }
+}

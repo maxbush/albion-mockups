@@ -6,6 +6,8 @@ page_type: article
 title: Cost of British Education: School and University | ALBION Oxford
 description: What a private school and a university cost in the UK for a family abroad: termly fees, course fees, living costs and what the figures leave out.
 publish: true
+datePublished: 2026-10-15
+dateModified: 2026-12-05
 ---
 
 # The Cost of Studying in the UK: School and University

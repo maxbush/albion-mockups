@@ -10,6 +10,14 @@ import { TUTOR_BLOCKS } from "@/lib/tutors";
 
 const strip = (s: string) => s.replace(/<[^>]+>/g, "");
 
+const fmtDate = (iso: string, lang: Locale) =>
+  new Intl.DateTimeFormat(lang === "ru" ? "ru-RU" : "en-GB", { day: "numeric", month: "long", year: "numeric" }).format(new Date(iso));
+
+function blogPostOf(url: string): boolean {
+  const segs = url.split("/").filter(Boolean);
+  return (segs[0] === "blog" && segs.length === 2) || (segs[0] === "ru" && segs[1] === "blog" && segs.length === 3);
+}
+
 /** Split blocks into sections at `hr` markers. */
 function sections(blocks: Block[]): Block[][] {
   const out: Block[][] = [[]];
@@ -59,6 +67,20 @@ function JsonLd({ page }: { page: ContentPageData }) {
       isPartOf: { "@type": "WebSite", name: "ALBION Oxford", url: base },
     },
   ];
+  if (blogPostOf(page.url) && page.datePublished) {
+    graph.push({
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: strip(page.h1),
+      description: page.description,
+      url: `${base}${page.url}`,
+      inLanguage: page.lang === "ru" ? "ru" : "en-GB",
+      datePublished: page.datePublished,
+      dateModified: page.dateModified || page.datePublished,
+      author: { "@type": "Organization", name: "ALBION Oxford", url: base },
+      publisher: { "@type": "Organization", name: "ALBION Oxford", url: base },
+    });
+  }
   const faqForSchema = page.faqItems.filter((f) => strip(f.a.join(" ")).trim().length > 0);
   if (page.hasFaq && faqForSchema.length >= 2) {
     graph.push({
@@ -130,6 +152,7 @@ export default function ContentPage({ page }: { page: ContentPageData }) {
   const showContact = CONTACT_PAGES[lang].has(page.url);
   const showReviews = REVIEW_PAGES[lang].has(page.url);
   const tutorBlock = TUTOR_BLOCKS[page.url];
+  const isBlogPost = blogPostOf(page.url);
   const pillar = page.children.length > 0;
   const segs = page.url.split("/").filter(Boolean).slice(lang === "ru" ? 1 : 0);
   const sectionArt: Record<string, string> = {
@@ -195,6 +218,19 @@ export default function ContentPage({ page }: { page: ContentPageData }) {
             </details>
           )}
           <article className="lg:col-span-7 xl:col-span-7">
+            {isBlogPost && page.datePublished && (
+              <p className="mb-8 text-[13px] tracking-wide text-ink-2/55">
+                {lang === "ru" ? "Опубликовано" : "Published"}:{" "}
+                <time dateTime={page.datePublished}>{fmtDate(page.datePublished, lang)}</time>
+                {page.dateModified && page.dateModified !== page.datePublished && (
+                  <>
+                    {" · "}
+                    {lang === "ru" ? "обновлено" : "updated"}:{" "}
+                    <time dateTime={page.dateModified}>{fmtDate(page.dateModified, lang)}</time>
+                  </>
+                )}
+              </p>
+            )}
             {secs.map((blocks, i) => (
               <div
                 key={i}

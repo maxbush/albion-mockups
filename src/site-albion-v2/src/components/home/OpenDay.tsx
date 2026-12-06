@@ -11,7 +11,7 @@ import OpenDayDetails from "./OpenDayDetails";
 export default function OpenDay({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).openDay;
   return (
-    <section id="open-day" aria-labelledby="openday-title" className="relative bg-ink py-[clamp(88px,12vw,168px)]">
+    <section id="open-day" aria-labelledby="openday-title" className="relative bg-ink py-[clamp(52px,12vw,168px)]">
       <div className="container-x grid items-center gap-16 lg:grid-cols-12 lg:gap-8">
         <figure className="relative mx-auto w-full max-w-[480px] lg:col-span-5 lg:max-w-none" data-reveal>
           <span

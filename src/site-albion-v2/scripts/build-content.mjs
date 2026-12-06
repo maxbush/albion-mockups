@@ -190,6 +190,7 @@ for (const lang of RU_ONLY ? ["ru"] : ["ru", "en"]) {
       lang, url, file: file.slice(CONTENT.length + 1).replace(/\\/g, "/"),
       pair: !RU_ONLY && fm.url_pair ? norm(fm.url_pair) : null,
       title: fm.title || "", description: fm.description || "", pageType: fm.page_type || "",
+      datePublished: fm.datePublished || "", dateModified: fm.dateModified || "",
       blocks, todos: [],
     });
   }

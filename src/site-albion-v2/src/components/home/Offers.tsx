@@ -99,7 +99,7 @@ function LogoStrip({ items, reverse = false, label }: { items: Entry[]; reverse?
 export default function Offers({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).offers;
   return (
-    <section aria-labelledby="offers-title" className="tone-light py-[clamp(72px,10vw,132px)]">
+    <section aria-labelledby="offers-title" className="tone-light py-[clamp(44px,10vw,132px)]">
       <div className="container-x">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-8" data-reveal>
           <div className="lg:col-span-7">

@@ -1,4 +1,5 @@
 import Link from "@/lib/navlink";
+import TableNudge from "@/components/content/TableNudge";
 import type { Block } from "@/lib/content";
 
 // Content links are plain HTML, so the gh-pages base path is applied here (Next Links get it automatically).
@@ -109,12 +110,10 @@ export function BlockGroup({ blocks, idPrefix = "s", lang = "en" }: { blocks: Bl
             const cols = b.header.length;
             const minW = cols <= 2 ? 0 : cols === 3 ? 540 : 640;
             return (
-              <div
+              <TableNudge
                 key={i}
                 className="table-scroll mt-7 overflow-x-auto"
-                role="region"
-                aria-label={lang === "ru" ? "Таблица, листается по горизонтали" : "Scrollable table"}
-                tabIndex={0}
+                label={lang === "ru" ? "Таблица, листается по горизонтали" : "Scrollable table"}
               >
                 <table className="w-full border-collapse text-[15px]" style={minW ? { minWidth: `${minW}px` } : undefined}>
                   <thead>
@@ -134,7 +133,7 @@ export function BlockGroup({ blocks, idPrefix = "s", lang = "en" }: { blocks: Bl
                     ))}
                   </tbody>
                 </table>
-              </div>
+              </TableNudge>
             );
           }
           case "quote":

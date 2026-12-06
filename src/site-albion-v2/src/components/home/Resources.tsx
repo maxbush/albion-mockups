@@ -8,7 +8,7 @@ import { path } from "@/lib/site";
 export default function Resources({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).resources;
   return (
-    <section aria-labelledby="guides-title" className="tone-light border-t border-ink-2/10 py-[clamp(80px,11vw,150px)]">
+    <section aria-labelledby="guides-title" className="tone-light border-t border-ink-2/10 py-[clamp(48px,11vw,150px)]">
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-8">
         <figure className="mx-auto w-full max-w-[420px] self-start lg:sticky lg:top-[calc(var(--header-h)+40px)] lg:col-span-5 lg:max-w-none" data-reveal>
           <Image

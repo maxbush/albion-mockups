@@ -6,6 +6,8 @@ page_type: article
 title: Oxford Acceptance Rate: 2024 Statistics | ALBION Oxford
 description: How many people apply to Oxford and Cambridge, how many receive offers and places, why the figures differ by course and by country, and how to read them.
 publish: true
+datePublished: 2026-10-15
+dateModified: 2026-12-05
 ---
 
 # Oxford Acceptance Rate: What the Statistics Show

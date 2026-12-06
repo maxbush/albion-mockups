@@ -14,7 +14,7 @@ const TILT = ["sm:-rotate-[0.8deg]", "sm:rotate-[1.1deg]", "sm:-rotate-[1.2deg]"
 export default function Testimonials({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).testimonials;
   return (
-    <section aria-labelledby="proof-title" className="tone-light py-[clamp(88px,12vw,168px)]">
+    <section aria-labelledby="proof-title" className="tone-light py-[clamp(52px,12vw,168px)]">
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <div className="lg:sticky lg:top-[calc(var(--header-h)+40px)]" data-reveal>

@@ -20,7 +20,7 @@ export default function Team({ lang }: { lang: Locale }) {
     .filter((p) => p.shown);
   const groupAlt = lang === "ru" ? "Команда ALBION в офисе в Оксфорде" : "The ALBION team at the Oxford office";
   return (
-    <section aria-labelledby="team-title" className="bg-ink-2 py-[clamp(88px,12vw,168px)]">
+    <section aria-labelledby="team-title" className="bg-ink-2 py-[clamp(52px,12vw,168px)]">
       <div className="container-x grid gap-16 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-5">
           <div className="lg:sticky lg:top-[calc(var(--header-h)+40px)]" data-reveal>

@@ -13,7 +13,7 @@ export default function Adults({ lang }: { lang: Locale }) {
     <section
       id="adults"
       aria-labelledby="adults-title"
-      className="border-t border-cream/10 bg-ink-2 py-[clamp(72px,9vw,136px)]"
+      className="border-t border-cream/10 bg-ink-2 py-[clamp(44px,9vw,136px)]"
     >
       <div className="container-x grid gap-12 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-5" data-reveal>

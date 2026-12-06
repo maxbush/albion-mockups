@@ -24,6 +24,8 @@ export interface ContentPageData {
   description: string;
   parent: string | null;
   pair: string | null;
+  datePublished?: string;
+  dateModified?: string;
   siblings: string[];
   children: string[];
   hasFaq: boolean;

@@ -6,7 +6,7 @@ import { getDictionary, type Locale } from "@/lib/i18n";
 export default function Consultation({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).consultation;
   return (
-    <section id="consultation" aria-labelledby="consult-title" className="tone-light py-[clamp(88px,12vw,168px)]">
+    <section id="consultation" aria-labelledby="consult-title" className="tone-light py-[clamp(52px,12vw,168px)]">
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-5">
           <div data-reveal>
