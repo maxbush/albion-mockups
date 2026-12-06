@@ -40,7 +40,11 @@ function frontmatter(text) {
   if (!m) return { fm, body: text };
   for (const line of m[1].split(/\r?\n/)) {
     const i = line.indexOf(":");
-    if (i > 0) fm[line.slice(0, i).trim()] = line.slice(i + 1).trim();
+    if (i > 0) {
+      let v = line.slice(i + 1).trim();
+      if (v.length > 1 && ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'")))) v = v.slice(1, -1);
+      fm[line.slice(0, i).trim()] = v;
+    }
   }
   return { fm, body: text.slice(m[0].length) };
 }

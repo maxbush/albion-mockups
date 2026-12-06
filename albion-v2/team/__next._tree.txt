@@ -10,4 +10,4 @@
 :HL["/images/team/team-vladimir-ivanov-krymskiy.webp","image"]
 :HL["/images/team/team-jonathan-mintram.webp","image"]
 :HL["/images/team/team-anastasia-kraevskaya.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"(en)","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"c","key":"team","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"XzEzkMz-AMcr8_kleZD4E"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"(en)","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"c","key":"team","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"JZj6j3yL98hugKglrMFcq"}
