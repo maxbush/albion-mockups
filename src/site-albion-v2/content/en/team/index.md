@@ -12,7 +12,7 @@ publish: true
 
 Every area of ALBION's work is led by named specialists, and who you work with depends on your goals. The leadership team brings more than 20 years of professional experience in international education. Consultants, mentors and tutors work with students and adult clients. Below you can read about the people who lead each area and what they do.
 
-## Anfisa Bashkirova
+## Anfisa Bashkirova, MSc (Oxon)
 
 ![Anfisa Bashkirova](/images/team/team-anfisa-bashkirova.webp)
 
@@ -28,7 +28,7 @@ Co-founder and Head of Guardianship. Altynay specialises in admission to British
 
 ![Vladimir Ivanov-Krymskiy](/images/team/team-vladimir-ivanov-krymskiy.webp)
 
-Head of Development. Vladimir oversees ALBION's strategic development and partnerships, and brings more than 15 years of experience in business development and educational initiatives. He holds a master's degree from a British business school. He founded a language school of his own and has worked with British educational institutions, so he understands education not only from the client's side but also from the inside, as a founder.
+Head of Business Development. Vladimir oversees ALBION's strategic development and partnerships, and brings more than 15 years of experience in business development and educational initiatives. He holds a master's degree from a British business school. He founded a language school of his own and has worked with British educational institutions, so he understands education not only from the client's side but also from the inside, as a founder.
 
 ## William Knox, MA, MLitt, MSc
 
