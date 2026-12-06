@@ -21,6 +21,14 @@ interface Blob {
   delay: number;
 }
 
+const FOLIAGE_WIDE_SRCSET =
+  "/images/hero-foliage-wide-480.webp 480w, /images/hero-foliage-wide-828.webp 828w, /images/hero-foliage-wide-1200.webp 1200w, /images/hero-foliage-wide.webp 1600w";
+const FOLIAGE_TALL_SRCSET =
+  "/images/hero-foliage-tall-480.webp 480w, /images/hero-foliage-tall-828.webp 828w, /images/hero-foliage-tall.webp 1200w";
+const QUAD_WIDE_SRCSET =
+  "/images/hero-quad-480.webp 480w, /images/hero-quad-828.webp 828w, /images/hero-quad-1200.webp 1200w, /images/hero-quad.webp 1496w";
+const QUAD_TALL_SRCSET = "/images/hero-quad-tall-480.webp 480w, /images/hero-quad-tall.webp 572w";
+
 const FOG_FAR: Blob[] = [
   { l: 4, t: 30, w: 56, h: 30, a: 0.42, dx: "4vw", dy: "-1vh", dur: 72, delay: -20 },
   { l: 44, t: 36, w: 60, h: 28, a: 0.38, dx: "-5vw", dy: "1vh", dur: 86, delay: -44 },
@@ -318,15 +326,18 @@ export default function Hero({ dict }: { dict: Dictionary["hero"] }) {
 
   return (
     <section ref={rootRef} className={styles.hero} data-hero="" aria-labelledby="hero-title">
+    {/* LCP preloads: React 19 hoists these link elements into the document head */}
+    <link rel="preload" as="image" href="/images/hero-foliage-wide-828.webp" imageSrcSet={FOLIAGE_WIDE_SRCSET} imageSizes="100vw" media="(orientation: landscape)" fetchPriority="high" />
+    <link rel="preload" as="image" href="/images/hero-foliage-tall-480.webp" imageSrcSet={FOLIAGE_TALL_SRCSET} imageSizes="100vw" media="(orientation: portrait)" fetchPriority="high" />
       <div ref={stageRef} className={styles.stage} data-paused="false">
         {/* Far plane: watercolour Oxford quad in the morning haze */}
         <div className={`${styles.layer} ${styles.quad}`} data-layer="quad">
           <picture className={styles.picture}>
-            <source media="(orientation: landscape)" srcSet="/images/hero-quad-480.webp 480w, /images/hero-quad-828.webp 828w, /images/hero-quad-1200.webp 1200w, /images/hero-quad.webp 1496w" sizes="100vw" />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <source media="(orientation: landscape)" srcSet={QUAD_WIDE_SRCSET} sizes="100vw" />
+            { }
             <img
               {...quadImg}
-              srcSet="/images/hero-quad-tall-480.webp 480w, /images/hero-quad-tall.webp 572w"
+              srcSet={QUAD_TALL_SRCSET}
               alt={dict.imgAlt}
               className={styles.quadImg}
             />
@@ -348,9 +359,9 @@ export default function Hero({ dict }: { dict: Dictionary["hero"] }) {
         {/* Near plane: sunlit foliage & wisteria; paper dissolves via multiply, oval mask opens the centre */}
         <div className={`${styles.layer} ${styles.foliage}`} data-layer="foliage" aria-hidden="true">
           <picture className={styles.picture}>
-            <source media="(orientation: landscape)" srcSet="/images/hero-foliage-wide-480.webp 480w, /images/hero-foliage-wide-828.webp 828w, /images/hero-foliage-wide-1200.webp 1200w, /images/hero-foliage-wide.webp 1600w" sizes="100vw" />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img {...foliageImg} srcSet="/images/hero-foliage-tall-480.webp 480w, /images/hero-foliage-tall-828.webp 828w, /images/hero-foliage-tall.webp 1200w" alt="" className={styles.foliageImg} />
+            <source media="(orientation: landscape)" srcSet={FOLIAGE_WIDE_SRCSET} sizes="100vw" />
+            { }
+            <img {...foliageImg} srcSet={FOLIAGE_TALL_SRCSET} alt="" className={styles.foliageImg} />
           </picture>
         </div>
 
