@@ -9,24 +9,18 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
   return (
     <footer className="relative overflow-hidden border-t border-cream/10 bg-ink text-cream">
       <div className="container-x pt-[clamp(64px,9vw,120px)] pb-10">
-        <div className="grid gap-12 lg:grid-cols-12 lg:items-end lg:gap-8">
-          <div className="lg:col-span-7">
-            <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-10">
-              <Image
-                src="/images/brand/Albion_Vertical_Cream-FFFCF0.svg"
-                alt="ALBION Oxford"
-                width={917}
-                height={603}
-                className="h-28 w-auto shrink-0 opacity-90 sm:h-36"
-              />
-              <p className="max-w-[42ch] text-[16px] leading-[1.65] text-cream/75">{t.tag}</p>
-            </div>
+        <div className="grid gap-12 lg:grid-cols-12 lg:items-start lg:gap-8">
+          <div className="flex items-start lg:col-span-3">
+            <Image
+              src="/images/brand/Albion_Icon_Cream-FFFCF0.svg"
+              alt="ALBION Oxford"
+              width={845}
+              height={1168}
+              className="h-32 w-auto shrink-0 opacity-90 sm:h-40"
+            />
           </div>
 
-          <div className="space-y-7 lg:col-span-4 lg:col-start-9">
-            <Link prefetch={false} href={path(lang, "apply")} className="btn btn-brass w-full sm:w-auto">
-              {t.cta}
-            </Link>
+          <div className="lg:col-span-4">
             <dl className="grid gap-3 text-[14px] text-cream/75">
               <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                 <dt className="min-w-[5.5rem] text-cream/60">{t.email}</dt>
@@ -48,6 +42,11 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
                 <dt className="min-w-[5.5rem] text-cream/60">{t.office}</dt>
                 <dd className="max-w-[28ch]">{CONTACT.address}</dd>
               </div>
+            </dl>
+          </div>
+
+          <div className="lg:col-span-3">
+            <dl className="grid gap-3 text-[14px] text-cream/75">
               <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                 <dt className="min-w-[5.5rem] text-cream/60">{t.follow}</dt>
                 <dd>
@@ -95,6 +94,12 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
                 </dd>
               </div>
             </dl>
+          </div>
+
+          <div className="lg:col-span-2">
+            <Link prefetch={false} href={path(lang, "apply")} className="btn btn-brass w-full sm:w-auto">
+              {t.cta}
+            </Link>
           </div>
         </div>
 
