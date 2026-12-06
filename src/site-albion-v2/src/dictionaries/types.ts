@@ -230,6 +230,7 @@ export interface Dictionary {
     tel: string;
     office: string;
     follow: string;
+    reviewsLabel: string;
     navAria: string;
     openDay: string;
     contact: string;

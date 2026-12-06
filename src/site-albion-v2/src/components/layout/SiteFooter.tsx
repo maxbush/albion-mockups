@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "@/lib/navlink";
 import { getDictionary, type Locale } from "@/lib/i18n";
-import { CONTACT, SOCIALS, getNav, path } from "@/lib/site";
+import { CONTACT, REVIEW_LINKS, SOCIALS, getNav, path } from "@/lib/site";
 
 export default function SiteFooter({ lang }: { lang: Locale }) {
   const t = getDictionary(lang).footer;
@@ -11,15 +11,15 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
       <div className="container-x pt-[clamp(64px,9vw,120px)] pb-10">
         <div className="grid gap-12 lg:grid-cols-12 lg:items-end lg:gap-8">
           <div className="lg:col-span-7">
-            <div className="flex items-center gap-6 sm:gap-9">
+            <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-10">
               <Image
-                src="/images/brand/Albion_Icon_Cream-FFFCF0.svg"
+                src="/images/brand/Albion_Vertical_Cream-FFFCF0.svg"
                 alt="ALBION Oxford"
-                width={845}
-                height={1168}
-                className="h-20 w-auto shrink-0 opacity-90 sm:h-24"
+                width={917}
+                height={603}
+                className="h-28 w-auto shrink-0 opacity-90 sm:h-36"
               />
-              <p className="max-w-[46ch] text-[16px] leading-[1.65] text-cream/75">{t.tag}</p>
+              <p className="max-w-[42ch] text-[16px] leading-[1.65] text-cream/75">{t.tag}</p>
             </div>
           </div>
 
@@ -64,6 +64,33 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
                         </a>
                       </li>
                     ))}
+                  </ul>
+                </dd>
+              </div>
+              <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                <dt className="min-w-[5.5rem] text-cream/60">{t.reviewsLabel}</dt>
+                <dd>
+                  <ul className="flex flex-wrap gap-x-4 gap-y-2">
+                    <li>
+                      <a
+                        href={REVIEW_LINKS.google}
+                        className="link-hair link-hair-soft text-cream/90"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Google
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href={REVIEW_LINKS.trustpilot}
+                        className="link-hair link-hair-soft text-cream/90"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Trustpilot
+                      </a>
+                    </li>
                   </ul>
                 </dd>
               </div>

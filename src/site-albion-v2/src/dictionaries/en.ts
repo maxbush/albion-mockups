@@ -154,7 +154,7 @@ export const en: Dictionary = {
     ],
     cta1: "Describe your situation in the form",
     cta2: "Fees and what each phase includes",
-    imgAlt: "Watercolour: the Bridge of Sighs in Oxford, a cobbled lane and colleges beneath the arch",
+    imgAlt: "Watercolour: a view through stone arches onto a college quad with a tree and lawn",
   },
 
   difference: {
@@ -535,6 +535,7 @@ export const en: Dictionary = {
     tel: "Telephone",
     office: "Office",
     follow: "Follow us",
+    reviewsLabel: "Client reviews",
     navAria: "Site sections",
     openDay: "Open days",
     contact: "Contact",
