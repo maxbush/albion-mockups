@@ -645,25 +645,6 @@
   }
 }
 
-/* Mobile: keep the painting, drop the expensive dressing.
-   Full-screen blurs are the single biggest GPU cost here, tiny particles
-   are invisible on small screens, and fewer composited layers means
-   less memory pressure on low-end devices. */
-@media (max-width: 639px) {
-  .foliageNear {
-    filter: saturate(0.6);
-  }
-  .foliageBottomImg {
-    filter: saturate(0.55);
-  }
-  .motes {
-    display: none;
-  }
-  .layer {
-    will-change: auto;
-  }
-}
-
 /* Short phones: the lead is the first thing to go */
 @media (max-width: 639px) and (max-height: 640px) {
   .content {
