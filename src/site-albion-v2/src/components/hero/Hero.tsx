@@ -322,11 +322,11 @@ export default function Hero({ dict }: { dict: Dictionary["hero"] }) {
         {/* Far plane: watercolour Oxford quad in the morning haze */}
         <div className={`${styles.layer} ${styles.quad}`} data-layer="quad">
           <picture className={styles.picture}>
-            <source media="(orientation: landscape)" srcSet="/images/hero-quad.webp" sizes="100vw" />
+            <source media="(orientation: landscape)" srcSet="/images/hero-quad-480.webp 480w, /images/hero-quad-828.webp 828w, /images/hero-quad-1200.webp 1200w, /images/hero-quad.webp 1496w" sizes="100vw" />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               {...quadImg}
-              srcSet={quadTall}
+              srcSet="/images/hero-quad-tall-480.webp 480w, /images/hero-quad-tall.webp 572w"
               alt={dict.imgAlt}
               className={styles.quadImg}
             />
@@ -348,9 +348,9 @@ export default function Hero({ dict }: { dict: Dictionary["hero"] }) {
         {/* Near plane: sunlit foliage & wisteria; paper dissolves via multiply, oval mask opens the centre */}
         <div className={`${styles.layer} ${styles.foliage}`} data-layer="foliage" aria-hidden="true">
           <picture className={styles.picture}>
-            <source media="(orientation: landscape)" srcSet="/images/hero-foliage-wide.webp" sizes="100vw" />
+            <source media="(orientation: landscape)" srcSet="/images/hero-foliage-wide-480.webp 480w, /images/hero-foliage-wide-828.webp 828w, /images/hero-foliage-wide-1200.webp 1200w, /images/hero-foliage-wide.webp 1600w" sizes="100vw" />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img {...foliageImg} srcSet={foliageTall} alt="" className={styles.foliageImg} />
+            <img {...foliageImg} srcSet="/images/hero-foliage-tall-480.webp 480w, /images/hero-foliage-tall-828.webp 828w, /images/hero-foliage-tall.webp 1200w" alt="" className={styles.foliageImg} />
           </picture>
         </div>
 
