@@ -170,9 +170,24 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
               return (
                 <li key={section.id} onMouseEnter={() => openOnHover(section.id)}>
                   <div className={styles.navItemControl}>
-                    <Link href={section.href} className={`${styles.navButton} ${styles.navParentLink}`} onClick={closeAll}>
-                      {section.short ?? section.label}
-                    </Link>
+                    {section.noLanding ? (
+                      <button
+                        type="button"
+                        className={`${styles.navButton} ${styles.navParentLink}`}
+                        aria-expanded={open}
+                        aria-controls={`nav-panel-${section.id}`}
+                        onClick={() => {
+                          window.clearTimeout(hoverTimer.current);
+                          setOpenId(open ? null : section.id);
+                        }}
+                      >
+                        {section.short ?? section.label}
+                      </button>
+                    ) : (
+                      <Link href={section.href} className={`${styles.navButton} ${styles.navParentLink}`} onClick={closeAll}>
+                        {section.short ?? section.label}
+                      </Link>
+                    )}
                     <button
                       id={`nav-btn-${section.id}`}
                       type="button"
@@ -192,13 +207,20 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
                   <div id={`nav-panel-${section.id}`} className={styles.panel} data-open={open ? "true" : "false"}>
                     <div className={styles.panelInner}>
                       <div>
-                        <Link href={section.href} className="group block" onClick={closeAll}>
-                          <p className={styles.panelTitle}>{section.label}</p>
-                          <p className={styles.panelText}>{section.intro}</p>
-                          <span className="mt-5 inline-block font-display text-[22px] leading-tight font-light text-brass underline decoration-brass/40 underline-offset-6 transition-colors group-hover:decoration-brass">
-                            {t.openSection} {section.label} →
-                          </span>
-                        </Link>
+                        {section.noLanding ? (
+                          <div>
+                            <p className={styles.panelTitle}>{section.label}</p>
+                            <p className={styles.panelText}>{section.intro}</p>
+                          </div>
+                        ) : (
+                          <Link href={section.href} className="group block" onClick={closeAll}>
+                            <p className={styles.panelTitle}>{section.label}</p>
+                            <p className={styles.panelText}>{section.intro}</p>
+                            <span className="mt-5 inline-block font-display text-[22px] leading-tight font-light text-brass underline decoration-brass/40 underline-offset-6 transition-colors group-hover:decoration-brass">
+                              {t.openSection} {section.label} →
+                            </span>
+                          </Link>
+                        )}
                       </div>
                       <div className={styles.groups}>
                         {section.groups.map((group) => (
@@ -297,9 +319,11 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
                     <span className={styles.mPlus} aria-hidden="true" />
                   </button>
                   <div id={`m-panel-${section.id}`} className={styles.mPanel} hidden={!expanded}>
-                    <Link href={section.href} className={styles.mAll} onClick={closeAll}>
-                      {t.openSection} {section.label}
-                    </Link>
+                    {!section.noLanding && (
+                      <Link href={section.href} className={styles.mAll} onClick={closeAll}>
+                        {t.openSection} {section.label}
+                      </Link>
+                    )}
                     {section.groups.map((group) => (
                       <div key={group.title ?? section.id}>
                         {group.title && <p className={styles.mGroupTitle}>{group.title}</p>}

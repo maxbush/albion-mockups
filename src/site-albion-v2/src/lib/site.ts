@@ -157,6 +157,7 @@ export interface NavSection {
   href: string;
   /** single link, no dropdown */
   direct?: boolean;
+  noLanding?: boolean;
   groups: NavGroup[];
 }
 
@@ -183,6 +184,7 @@ const NAV: Record<Locale, NavSection[]> = {
     },
     {
       id: "consulting",
+      noLanding: true,
       label: "Educational consulting",
       short: "Consulting",
       href: P.en.schools,
@@ -324,6 +326,7 @@ const NAV: Record<Locale, NavSection[]> = {
     },
     {
       id: "consulting",
+      noLanding: true,
       label: "Образовательный консалтинг",
       short: "Консалтинг",
       href: P.ru.schools,
