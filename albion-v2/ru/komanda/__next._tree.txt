@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/0yuhdd1i8s2s4.css","style"]
+:HL["/_next/static/chunks/0a7tksnu6h8w3.css","style"]
 :HL["/_next/static/chunks/0n71yky05e0le.css","style"]
 :HL["/_next/static/media/01e4147cff8141ee-s.p.10ked.7w885.g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/0ee4b8f05dcd9fee-s.p.0jr2jo04zlceh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -10,4 +10,4 @@
 :HL["/images/team/team-william-knox.webp","image"]
 :HL["/images/team/team-jonathan-mintram.webp","image"]
 :HL["/images/team/team-anastasia-kraevskaya.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"c","key":"komanda","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"JZj6j3yL98hugKglrMFcq"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"c","key":"komanda","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"3_5b_dc4Erkxhs8VZDYXU"}
