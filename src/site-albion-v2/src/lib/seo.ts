@@ -16,6 +16,25 @@ export const INDEXABLE = process.env.SITE_INDEXABLE === "1";
 
 const OG_IMAGE = "/images/og-default.jpg";
 
+/** Section watercolour for social cards, matched by URL segments in both languages. */
+const OG_BY_SEGMENT: [RegExp, string][] = [
+  [/guardianship|opeka/, "/images/og-guardianship.jpg"],
+  [/private-schools|chastnye-shkoly|boarding|day-schools|assessment|akademicheskaya-otsenka|apt|karernoe|career/, "/images/og-schools.jpg"],
+  [/university-admissions|postuplenie-v-universitety|oxbridge|ucas|oksbrydzh/, "/images/og-universities.jpg"],
+  [/executive|mba|masters|phd|magistratura|doktorantura/, "/images/og-executive.jpg"],
+  [/tutors|repetitory/, "/images/og-tutors.jpg"],
+  [/summer|letnie/, "/images/og-summer.jpg"],
+  [/blog|gidy|resursy|media/, "/images/og-blog.jpg"],
+  [/team|komanda/, "/images/og-team.jpg"],
+];
+
+export function ogImageForUrl(url: string): string {
+  for (const [re, img] of OG_BY_SEGMENT) {
+    if (re.test(url)) return img;
+  }
+  return OG_IMAGE;
+}
+
 /** Open Graph and Twitter card fields. They replace (not merge with) the parent's, so every level passes them whole. */
 export function social(title: string, description: string, url: string, lang: Locale): Pick<Metadata, "openGraph" | "twitter"> {
   return {
@@ -26,9 +45,9 @@ export function social(title: string, description: string, url: string, lang: Lo
       title,
       description,
       url,
-      images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "ALBION Oxford" }],
+      images: [{ url: ogImageForUrl(url), width: 1200, height: 630, alt: "ALBION Oxford" }],
     },
-    twitter: { card: "summary_large_image", title, description, images: [OG_IMAGE] },
+    twitter: { card: "summary_large_image", title, description, images: [ogImageForUrl(url)] },
   };
 }
 

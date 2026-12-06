@@ -1,4 +1,10 @@
+import type { Metadata } from "next";
 import Link from "@/lib/navlink";
+
+export const metadata: Metadata = {
+  title: "Page not found — ALBION Oxford",
+  robots: { index: false, follow: false },
+};
 
 export default function NotFound() {
   return (
