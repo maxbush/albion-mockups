@@ -81,6 +81,26 @@ function JsonLd({ page }: { page: ContentPageData }) {
       publisher: { "@type": "Organization", name: "ALBION Oxford", url: base },
     });
   }
+  if (page.url === "/team/" || page.url === "/ru/komanda/") {
+    const people = [
+      { name: "Anfisa Bashkirova", honors: "MSc (Oxon)", jobTitle: "Co-founder and Head of Individual Tuition", image: "/images/team/team-anfisa-bashkirova.webp" },
+      { name: "Altynay Yeshmatova", honors: "LLM", jobTitle: "Co-founder and Head of Guardianship", image: "/images/team/team-altynay-yeshmatova.webp" },
+      { name: "Vladimir Ivanov-Krymskiy", honors: "MSc", jobTitle: "Head of Business Development", image: "/images/team/team-vladimir-ivanov-krymskiy.webp" },
+      { name: "William Knox", honors: "MA, MLitt, MSc", jobTitle: "Academic Director", image: "/images/team/team-william-knox.webp" },
+      { name: "Jonathan Mintram", honors: "BA (Hons), CELTA", jobTitle: "Head of Tutor Recruitment", image: "/images/team/team-jonathan-mintram.webp" },
+      { name: "Anastasia Kraevskaya", honors: "", jobTitle: "Education Consultant", image: "/images/team/team-anastasia-kraevskaya.webp" },
+    ];
+    for (const p of people) {
+      graph.push({
+        "@context": "https://schema.org",
+        "@type": "Person",
+        name: p.honors ? `${p.name}, ${p.honors}` : p.name,
+        jobTitle: p.jobTitle,
+        image: `${base}${p.image}`,
+        worksFor: { "@type": "Organization", name: "ALBION Oxford", url: base },
+      });
+    }
+  }
   const faqForSchema = page.faqItems.filter((f) => strip(f.a.join(" ")).trim().length > 0);
   if (page.hasFaq && faqForSchema.length >= 2) {
     graph.push({

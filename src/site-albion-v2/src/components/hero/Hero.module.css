@@ -110,7 +110,7 @@
   top: -18%;
   bottom: auto;
   height: 75%;
-  background: url("/images/hero-foliage-wide.webp") 50% 0 / 130% auto no-repeat;
+  background: url("/images/hero-foliage-wide-828.webp") 50% 0 / 130% auto no-repeat;
   mix-blend-mode: multiply;
   filter: blur(2px) saturate(0.6);
   opacity: 0.5;
@@ -642,6 +642,25 @@
   .proofText {
     max-width: none;
     font-size: 10.5px;
+  }
+}
+
+/* Mobile: keep the painting, drop the expensive dressing.
+   Full-screen blurs are the single biggest GPU cost here, tiny particles
+   are invisible on small screens, and fewer composited layers means
+   less memory pressure on low-end devices. */
+@media (max-width: 639px) {
+  .foliageNear {
+    filter: saturate(0.6);
+  }
+  .foliageBottomImg {
+    filter: saturate(0.55);
+  }
+  .motes {
+    display: none;
+  }
+  .layer {
+    will-change: auto;
   }
 }
 

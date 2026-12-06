@@ -113,29 +113,30 @@ export default function CookieConsent({ lang }: { lang: Locale }) {
       role="dialog"
       aria-live="polite"
       aria-label={t.title}
-      className="fixed inset-x-4 bottom-4 z-[70] mx-auto max-w-[42rem] border border-cream/15 bg-ink-2/95 shadow-2xl shadow-black/40 backdrop-blur-sm sm:inset-x-6 sm:bottom-6"
+      className="fixed inset-x-0 bottom-0 z-[70] border-t border-cream/15 bg-ink-2/95 shadow-2xl shadow-black/40 backdrop-blur-sm"
     >
-      <div className="px-5 py-5 sm:px-7 sm:py-6">
-        <p className="font-display text-[19px] font-light text-cream">{t.title}</p>
-        <p className="mt-2 text-[13.5px] leading-[1.6] text-cream/75">{t.text}</p>
-        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-3">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-2 px-4 py-3 sm:px-6">
+        <p className="min-w-0 flex-1 basis-64 text-[12.5px] leading-[1.5] text-cream/75">
+          <span className="font-display text-[15px] font-light text-cream">{t.title}.</span> {t.text}
+        </p>
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
           <button
             type="button"
             onClick={() => decide("accepted")}
-            className="btn btn-brass px-5 py-2.5 text-[13px]"
+            className="btn btn-brass px-4 py-2 text-[12px]"
           >
             {t.accept}
           </button>
           <button
             type="button"
             onClick={() => decide("rejected")}
-            className="border border-cream/25 px-5 py-2.5 text-[13px] font-medium tracking-wide text-cream/85 transition-colors hover:border-cream/50 hover:text-cream"
+            className="border border-cream/25 px-4 py-2 text-[12px] font-medium tracking-wide text-cream/85 transition-colors hover:border-cream/50 hover:text-cream"
           >
             {t.reject}
           </button>
           <a
             href={privacyHref}
-            className="link-hair link-hair-soft text-[13px] text-cream/70"
+            className="link-hair link-hair-soft text-[12px] text-cream/70"
           >
             {t.policyLink}
           </a>
