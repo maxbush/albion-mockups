@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import { notFound } from "next/navigation";
 import ContentPage from "@/components/content/ContentPage";
 import TutorProfile from "@/components/tutors/TutorProfile";

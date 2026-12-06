@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, type FocusEvent } from "react";
 import { getDictionary, locales, type Locale } from "@/lib/i18n";
@@ -213,7 +213,7 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
                             <p className={styles.panelText}>{section.intro}</p>
                           </div>
                         ) : (
-                          <Link href={section.href} className="group block" onClick={closeAll}>
+                          <Link href={section.href} prefetch={false} className="group block" onClick={closeAll}>
                             <p className={styles.panelTitle}>{section.label}</p>
                             <p className={styles.panelText}>{section.intro}</p>
                             <span className="mt-5 inline-block font-display text-[22px] leading-tight font-light text-brass underline decoration-brass/40 underline-offset-6 transition-colors group-hover:decoration-brass">
@@ -231,6 +231,7 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
                                 <li key={item.href}>
                                   <Link
                                     href={item.href}
+                                    prefetch={false}
                                     className={styles.link}
                                     onClick={closeAll}
                                   >
@@ -320,7 +321,7 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
                   </button>
                   <div id={`m-panel-${section.id}`} className={styles.mPanel} hidden={!expanded}>
                     {!section.noLanding && (
-                      <Link href={section.href} className={styles.mAll} onClick={closeAll}>
+                      <Link href={section.href} prefetch={false} className={styles.mAll} onClick={closeAll}>
                         {t.openSection} {section.label}
                       </Link>
                     )}
@@ -330,7 +331,7 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
                         <ul>
                           {group.items.map((item) => (
                             <li key={item.href}>
-                              <Link href={item.href} className={styles.mLink} onClick={closeAll}>
+                              <Link href={item.href} prefetch={false} className={styles.mLink} onClick={closeAll}>
                                 {item.label}
                                 {item.note && <span className="badge ml-3">{item.note}</span>}
                               </Link>

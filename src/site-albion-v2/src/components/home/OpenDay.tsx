@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { path } from "@/lib/site";
 import OpenDayDetails from "./OpenDayDetails";

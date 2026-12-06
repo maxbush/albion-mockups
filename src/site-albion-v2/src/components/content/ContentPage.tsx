@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import PageBand from "@/components/pages/PageBand";
 import EnquiryForm from "@/components/forms/EnquiryForm";
 import { BlockGroup } from "@/components/content/Blocks";

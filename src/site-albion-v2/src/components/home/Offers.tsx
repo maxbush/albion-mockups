@@ -77,6 +77,7 @@ function LogoStrip({ items, reverse = false, label }: { items: Entry[]; reverse?
                 <img
                   src={`/images/institutions/${s.crest}`}
                   alt=""
+                  loading="lazy"
                   width={164}
                   height={62}
                   className="max-h-[62px] w-auto max-w-[164px] object-contain mix-blend-multiply"

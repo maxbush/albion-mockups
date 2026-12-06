@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import type { Locale } from "@/lib/i18n";
 import { allTutors, tutorsFor, tutorsHubUrl, TUTOR_COPY } from "@/lib/tutors";
 import TutorCard from "./TutorCard";

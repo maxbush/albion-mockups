@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { CONTACT, SOCIALS, getNav, path } from "@/lib/site";
 
@@ -24,7 +24,7 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
           </div>
 
           <div className="space-y-7 lg:col-span-4 lg:col-start-9">
-            <Link href={path(lang, "apply")} className="btn btn-brass w-full sm:w-auto">
+            <Link prefetch={false} href={path(lang, "apply")} className="btn btn-brass w-full sm:w-auto">
               {t.cta}
             </Link>
             <dl className="grid gap-3 text-[14px] text-cream/75">
@@ -75,18 +75,18 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
           <ul className="flex flex-wrap gap-x-8 gap-y-3 text-[14px]">
             {nav.map((section) => (
               <li key={section.id}>
-                <Link href={section.href} className="link-hair link-hair-soft text-cream/85">
+                <Link prefetch={false} href={section.href} className="link-hair link-hair-soft text-cream/85">
                   {section.label}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href={path(lang, "openDay")} className="link-hair link-hair-soft text-cream/85">
+              <Link prefetch={false} href={path(lang, "openDay")} className="link-hair link-hair-soft text-cream/85">
                 {t.openDay}
               </Link>
             </li>
             <li>
-              <Link href={path(lang, "contact")} className="link-hair link-hair-soft text-cream/85">
+              <Link prefetch={false} href={path(lang, "contact")} className="link-hair link-hair-soft text-cream/85">
                 {t.contact}
               </Link>
             </li>
@@ -107,7 +107,7 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
         <div className="mt-10 flex flex-col gap-3 text-[13px] text-cream/60 sm:flex-row sm:items-center sm:justify-between">
           <p>{t.rights}</p>
           <p className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <Link href={lang === "ru" ? "/ru/privacy/" : "/privacy/"} className="link-hair link-hair-soft">
+            <Link prefetch={false} href={lang === "ru" ? "/ru/privacy/" : "/privacy/"} className="link-hair link-hair-soft">
               {t.privacy}
             </Link>
             <button type="button" data-consent-open className="link-hair link-hair-soft cursor-pointer">

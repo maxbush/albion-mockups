@@ -1,0 +1,38 @@
+// Generates robots.txt and sitemap.xml into out/ after the static export.
+// Reads the page inventory from src/generated/pages.json so EN/RU pairs
+// become xhtml:link alternates inside the sitemap.
+import { readFileSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+
+const ORIGIN = (process.env.SITE_ORIGIN ?? "https://maxbush.github.io").replace(/\/$/, "");
+const INDEXABLE = process.env.SITE_INDEXABLE === "1";
+const OUT = fileURLToPath(new URL("../out/", import.meta.url));
+const PAGES_JSON = fileURLToPath(new URL("../src/generated/pages.json", import.meta.url));
+
+const { pages } = JSON.parse(readFileSync(PAGES_JSON, "utf8"));
+const live = pages.filter((p) => p.publish !== false);
+
+// ---- robots.txt ----
+const robots = INDEXABLE
+  ? `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`
+  : `User-agent: *\nDisallow: /\n`;
+writeFileSync(`${OUT}robots.txt`, robots);
+console.log(`robots.txt written (indexable=${INDEXABLE})`);
+
+// ---- sitemap.xml ----
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const entries = live.map((p) => {
+  const loc = `${ORIGIN}${p.url}`;
+  const alts = [];
+  if (p.pair) {
+    const selfLang = p.lang === "ru" ? "ru" : "en-GB";
+    const pairLang = p.lang === "ru" ? "en-GB" : "ru";
+    alts.push(`    <xhtml:link rel="alternate" hreflang="${selfLang}" href="${esc(loc)}"/>`);
+    alts.push(`    <xhtml:link rel="alternate" hreflang="${pairLang}" href="${esc(ORIGIN + p.pair)}"/>`);
+    alts.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${esc(p.lang === "ru" ? ORIGIN + p.pair : loc)}"/>`);
+  }
+  return `  <url>\n    <loc>${esc(loc)}</loc>\n${alts.join("\n")}\n  </url>`;
+});
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join("\n")}\n</urlset>\n`;
+writeFileSync(`${OUT}sitemap.xml`, sitemap);
+console.log(`sitemap.xml written: ${live.length} urls`);

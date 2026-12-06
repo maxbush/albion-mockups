@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import PageBand from "@/components/pages/PageBand";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import {

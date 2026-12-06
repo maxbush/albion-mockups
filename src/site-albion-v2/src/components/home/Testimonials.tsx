@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import { revealDelay } from "@/lib/css";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { path, REVIEW_LINKS } from "@/lib/site";

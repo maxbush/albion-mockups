@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import type { Block } from "@/lib/content";
 
 // Content links are plain HTML, so the gh-pages base path is applied here (Next Links get it automatically).

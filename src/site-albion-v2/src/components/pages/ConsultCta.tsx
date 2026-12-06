@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import { getDictionary, type Locale } from "@/lib/i18n";
 
 export default function ConsultCta({ lang, title }: { lang: Locale; title?: string }) {

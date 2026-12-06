@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/lib/navlink";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { getStages, stageLinks } from "@/lib/site";
 import RouteProgress from "./RouteProgress";
