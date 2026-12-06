@@ -529,3 +529,11 @@ fieldset.field > legend {
   outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
+
+/* Team member photos inside content pages: keep them portrait-sized, not full column width */
+img[src*="images/team/team-"]:not([src*="group"]) {
+  display: block;
+  width: min(300px, 72%);
+  margin: 0.5rem auto 1.25rem;
+  border-radius: 6px;
+}
