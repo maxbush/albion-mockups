@@ -645,6 +645,21 @@
   }
 }
 
+/* Mobile: keep the painting and the composited layers (will-change stays —
+   removing it forced main-thread repaints), but drop the full-screen blurs,
+   the most expensive GPU work on phones. Particles are invisible at this size. */
+@media (max-width: 639px) {
+  .foliageNear {
+    filter: saturate(0.6);
+  }
+  .foliageBottomImg {
+    filter: saturate(0.55);
+  }
+  .motes {
+    display: none;
+  }
+}
+
 /* Short phones: the lead is the first thing to go */
 @media (max-width: 639px) and (max-height: 640px) {
   .content {
