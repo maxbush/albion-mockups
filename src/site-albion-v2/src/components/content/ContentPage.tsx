@@ -139,8 +139,8 @@ export default function ContentPage({ page }: { page: ContentPageData }) {
     "university-admissions": "/images/band-university-kings.webp",
     "executive-obrazovanie": "/images/band-executive-said.webp",
     "executive-education": "/images/band-executive-said.webp",
-    "letnie-shkoly": "/images/band-summer-rowing.webp",
-    "summer-schools": "/images/band-summer-rowing.webp",
+    "letnie-shkoly": "/images/band-summer-sport.webp",
+    "summer-schools": "/images/band-summer-sport.webp",
     repetitory: "/images/band-tutors-radcliffe.webp",
     tutors: "/images/band-tutors-radcliffe.webp",
     "akademicheskaya-otsenka": "/images/band-schools.webp",
@@ -148,13 +148,21 @@ export default function ContentPage({ page }: { page: ContentPageData }) {
     "yazykovaya-podgotovka": "/images/band-summer.webp",
     "language-preparation": "/images/band-summer.webp",
     "domashnee-obuchenie": "/images/band-tutors.webp",
+    blog: "/images/band-blog-cloister.webp",
+    sobytiya: "/images/band-events-rowing.webp",
+    events: "/images/band-events-rowing.webp",
+    resursy: "/images/band-resources-quad.webp",
+    resources: "/images/band-resources-quad.webp",
+    gidy: "/images/band-resources-quad.webp",
+    guides: "/images/band-resources-quad.webp",
   };
   const bandArt =
     segs[1] === "opeka" || segs[1] === "guardianship"
-      ? "/images/band-guardianship-sport.webp"
+      ? "/images/band-guardianship-garden.webp"
       : segs[1] === "ssha" || segs[1] === "usa"
         ? "/images/band-usa-harvard.webp"
         : sectionArt[segs[0]];
+  const artFocus: Record<string, string> = { "/images/band-events-rowing.webp": "50% 22%" };
   const toc = secs.flatMap((blocks, si) =>
     blocks.flatMap((b, bi) => (b.type === "h2" ? [{ id: `s${si}-${bi}`, text: strip(b.text) }] : [])),
   );
@@ -168,6 +176,7 @@ export default function ContentPage({ page }: { page: ContentPageData }) {
         title={<span dangerouslySetInnerHTML={{ __html: page.h1 }} />}
         lead={strip(page.lead)}
         variant={pillar ? "pillar" : "compact"}
+        focus={bandArt ? artFocus[bandArt] : undefined}
         cta={showForm ? undefined : { label: dict.consultCta.cta, href: lang === "ru" ? "/ru/anketa/" : "/apply/" }}
         art={bandArt}
       />
