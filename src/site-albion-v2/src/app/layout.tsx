@@ -48,6 +48,10 @@ export const metadata: Metadata = {
   },
   description: DEFAULT_DESCRIPTION,
   ...social(DEFAULT_TITLE, DEFAULT_DESCRIPTION, FALLBACK_LOCALE === "ru" ? "/ru/" : "/", FALLBACK_LOCALE),
+  verification: {
+    google: "QSpzkySMtqn5OsicxJnF9-8UU46XKrDr4ngmBPt56i8",
+    yandex: "3f00c72418837f8a",
+  },
   // Closed mockup: hidden from search until SITE_INDEXABLE=1 is set at launch. Preview builds always stay hidden.
   ...(PREVIEW || !INDEXABLE ? { robots: { index: false, follow: false } } : {}),
 };
