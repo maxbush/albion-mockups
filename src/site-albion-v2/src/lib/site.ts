@@ -186,7 +186,7 @@ const NAV: Record<Locale, NavSection[]> = {
       id: "consulting",
       noLanding: true,
       label: "Educational consulting",
-      short: "Consulting",
+      short: "Students",
       href: P.en.schools,
       intro: "Admission to British schools and to universities worldwide: assessment, selection, applications, guardianship.",
       groups: [
@@ -328,7 +328,7 @@ const NAV: Record<Locale, NavSection[]> = {
       id: "consulting",
       noLanding: true,
       label: "Образовательный консалтинг",
-      short: "Консалтинг",
+      short: "Школьникам",
       href: P.ru.schools,
       intro: "Поступление в британские школы и в университеты мира: оценка, подбор, заявки, опека.",
       groups: [
