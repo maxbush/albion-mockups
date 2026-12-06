@@ -13,13 +13,13 @@ import Testimonials from "@/components/home/Testimonials";
 import NextStep from "@/components/home/NextStep";
 import TrustBar from "@/components/home/TrustBar";
 import { getDictionary, type Locale } from "@/lib/i18n";
-import { organizationJsonLd } from "@/lib/seo";
+import { homeJsonLdGraph } from "@/lib/seo";
 
 export default function HomePage({ lang }: { lang: Locale }) {
   const dict = getDictionary(lang);
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd()) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLdGraph(lang)) }} />
       <Hero dict={dict.hero} />
       <TrustBar lang={lang} />
       <Manifesto lang={lang} />

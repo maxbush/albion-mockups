@@ -431,8 +431,8 @@ export default function Hero({ dict }: { dict: Dictionary["hero"] }) {
           <div className={styles.contentInner}>
             <p className={styles.eyebrow}>{dict.eyebrow}</p>
             <h1 id="hero-title" className={styles.title}>
-              <span className={styles.line}>{dict.title1}</span>
-              <span className={`${styles.line} ${styles.lineIndent}`}>{dict.title2}</span>
+              <span className={styles.line}>{dict.title1}</span>{" "}
+              <span className={`${styles.line} ${styles.lineIndent}`}>{dict.title2}</span>{" "}
               <span className={`${styles.line} ${styles.lineItalic}`}>{dict.title3}</span>
             </h1>
             <p className={styles.lead}>

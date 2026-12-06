@@ -59,3 +59,38 @@ export function organizationJsonLd() {
     ],
   };
 }
+
+/** Home page JSON-LD graph: Organization + WebPage + ProfessionalService (local entity). */
+export function homeJsonLdGraph(lang: "en" | "ru") {
+  const org = organizationJsonLd();
+  const isRu = lang === "ru";
+  const homeUrl = `${SITE_URL}${isRu ? "/ru/" : "/"}`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      org,
+      {
+        "@type": "ProfessionalService",
+        "@id": `${SITE_URL}/#local`,
+        name: "ALBION Oxford",
+        url: homeUrl,
+        email: "info@albionconsult.co.uk",
+        telephone: "+44 1865 236391",
+        priceRange: "££",
+        address: org.address,
+        sameAs: org.sameAs,
+      },
+      {
+        "@type": "WebPage",
+        "@id": homeUrl,
+        url: homeUrl,
+        name: isRu
+          ? "ALBION — образовательный консалтинг в Оксфорде"
+          : "ALBION — British education consultancy in Oxford",
+        inLanguage: isRu ? "ru" : "en-GB",
+        isPartOf: { "@type": "WebSite", url: `${SITE_URL}/`, name: "ALBION" },
+        about: { "@id": `${SITE_URL}/#local` },
+      },
+    ],
+  };
+}

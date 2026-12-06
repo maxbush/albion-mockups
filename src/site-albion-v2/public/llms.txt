@@ -1,0 +1,32 @@
+# ALBION — British Education Consultancy, Oxford
+
+> ALBION is an education consultancy based in Oxford, UK. Founded in 2019 by Anfisa Bashkirova, MSc (Oxon) and Altynay Yeshmatova, LLM. The team supports admission to UK independent schools and universities worldwide, prepares students for exams with its own tutors, provides AEGIS-standard guardianship, and guides adult clients through master's, MBA and executive education applications.
+
+## Key facts
+
+- Office: New Barclay House, 234 Botley Road, Oxford OX2 0HP, United Kingdom
+- Phone: +44 1865 236391, email: info@albionconsult.co.uk
+- 100% of clients receive an offer from at least one Russell Group university
+- 3 in 4 Oxford candidates were invited to interview in the last admissions cycle
+- 150+ English-speaking tutors across time zones, 3000+ hours of tuition per year
+- British Council Certified Consultant; rated 5.0 on Google Reviews
+- The site is bilingual: English (en-GB) at /, Russian at /ru/
+
+## Core services
+
+- Admission to British independent schools (boarding and day): assessment, selection, applications, guardianship — /private-schools/ and /ru/chastnye-shkoly/
+- University admissions worldwide: UCAS, Oxbridge, Europe, USA — /university-admissions/ and /ru/postuplenie-v-universitety/
+- Academic assessment and the Academic Profiling Test (APT) — /private-schools/assessment/ and /ru/akademicheskaya-otsenka/
+- Tutoring: GCSE, A-Level, IB, school and university entrance exams — /tutors/ and /ru/repetitory/
+- Guardianship for international students in the UK — /private-schools/guardianship/ and /ru/chastnye-shkoly/opeka/
+- Executive education, MBA, master's and PhD applications — /executive-education/ and /ru/executive-obrazovanie/
+- Summer schools and language programmes — /summer-schools/ and /ru/letnie-shkoly/
+
+## Important pages
+
+- Team: /team/ and /ru/komanda/
+- Case studies: /cases/ and /ru/kejsy/
+- Reviews: /reviews/ and /ru/otzyvy/
+- Blog and guides: /blog/ and /ru/blog/
+- Enquiry form: /apply/ and /ru/anketa/
+- Contacts: /contact/ and /ru/kontakty/
