@@ -328,6 +328,7 @@ export default function Hero({ dict }: { dict: Dictionary["hero"] }) {
     <section ref={rootRef} className={styles.hero} data-hero="" aria-labelledby="hero-title">
     {/* LCP preloads: React 19 hoists these link elements into the document head */}
     <link rel="preload" as="image" href="/images/hero-foliage-wide-828.webp" imageSrcSet={FOLIAGE_WIDE_SRCSET} imageSizes="100vw" media="(orientation: landscape)" fetchPriority="high" />
+    <link rel="preload" as="image" href="/images/hero-foliage-wide-828.webp" fetchPriority="high" />
     <link rel="preload" as="image" href="/images/hero-foliage-tall-480.webp" imageSrcSet={FOLIAGE_TALL_SRCSET} imageSizes="100vw" media="(orientation: portrait)" fetchPriority="high" />
       <div ref={stageRef} className={styles.stage} data-paused="false">
         {/* Far plane: watercolour Oxford quad in the morning haze */}
