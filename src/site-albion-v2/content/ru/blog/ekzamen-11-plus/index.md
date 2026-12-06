@@ -1,5 +1,6 @@
 ---
 url: /ru/blog/ekzamen-11-plus/
+url_pair: /blog/11-plus-exam/
 lang: ru
 page_type: guide
 title: Экзамен 11+: частные школы и grammar schools — ALBION Oxford

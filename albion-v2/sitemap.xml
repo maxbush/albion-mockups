@@ -224,19 +224,27 @@
   </url>
   <url>
     <loc>https://dev.albion-consult.com/ru/blog/a-level-ili-ib/</loc>
-
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/a-level-ili-ib/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/a-level-or-ib/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/a-level-or-ib/"/>
   </url>
   <url>
     <loc>https://dev.albion-consult.com/ru/blog/ekzamen-11-plus/</loc>
-
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/ekzamen-11-plus/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/11-plus-exam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/11-plus-exam/"/>
   </url>
   <url>
     <loc>https://dev.albion-consult.com/ru/blog/skolko-postupaet-v-oksford/</loc>
-
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/skolko-postupaet-v-oksford/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/oxford-acceptance-rate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/oxford-acceptance-rate/"/>
   </url>
   <url>
     <loc>https://dev.albion-consult.com/ru/blog/stoimost-obrazovaniya-v-britanii/</loc>
-
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/stoimost-obrazovaniya-v-britanii/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/cost-of-british-education/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/cost-of-british-education/"/>
   </url>
   <url>
     <loc>https://dev.albion-consult.com/ru/chastnye-shkoly/</loc>

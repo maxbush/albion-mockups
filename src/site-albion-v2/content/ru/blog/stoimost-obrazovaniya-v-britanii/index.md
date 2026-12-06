@@ -1,5 +1,6 @@
 ---
 url: /ru/blog/stoimost-obrazovaniya-v-britanii/
+url_pair: /blog/cost-of-british-education/
 lang: ru
 page_type: guide
 title: Стоимость обучения в Великобритании: школа и вуз — ALBION Oxford

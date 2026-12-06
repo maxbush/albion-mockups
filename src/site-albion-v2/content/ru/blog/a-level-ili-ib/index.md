@@ -1,5 +1,6 @@
 ---
 url: /ru/blog/a-level-ili-ib/
+url_pair: /blog/a-level-or-ib/
 lang: ru
 page_type: guide
 title: A-Level или IB: что выбрать под вуз — ALBION Oxford
