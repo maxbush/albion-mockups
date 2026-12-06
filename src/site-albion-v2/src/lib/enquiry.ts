@@ -110,12 +110,18 @@ export function validateEnquiry(
   }
 
   if (parentName.length < 2) errors.parentName = msgs.parentName;
-  if (audience === "child" && studentName.length < 2) errors.studentName = msgs.studentName;
+  // Student name is optional context: many families are not ready to disclose it at first touch.
   if (!channelValues.has(channel)) errors.channel = msgs.channel;
 
-  if (!EMAIL_RE.test(email)) errors.email = msgs.email;
-  if (!phone) errors.phone = msgs.contact;
-  else if (!PHONE_RE.test(phone)) errors.phone = msgs.phone;
+  // Only the chosen channel is mandatory — the other contact field is optional context.
+  if (channel === "email") {
+    if (!EMAIL_RE.test(email)) errors.email = msgs.email;
+  } else if (!phone) {
+    errors.phone = msgs.contact;
+  } else if (!PHONE_RE.test(phone)) {
+    errors.phone = msgs.phone;
+  }
+  if (email && !EMAIL_RE.test(email)) errors.email = msgs.email;
 
   if (!consent) errors.consent = msgs.consent;
 

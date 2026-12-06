@@ -20,7 +20,6 @@ const cormorantItalic = Cormorant_Garamond({
   style: ["italic"],
   variable: "--font-cormorant-italic",
   display: "swap",
-  preload: false,
 });
 
 const interTight = Inter_Tight({

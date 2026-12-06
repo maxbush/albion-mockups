@@ -470,7 +470,8 @@ export default function EnquiryForm({
               <input
                 id={id("phone")}
                 name="phone"
-                type="tel"
+                type="text"
+                inputMode="text"
                 autoComplete="tel"
                 className="field-control"
                 aria-invalid={Boolean(errors.phone)}
@@ -523,7 +524,10 @@ export default function EnquiryForm({
                 aria-describedby={describedBy("consent")}
               />
               <span>
-                {t.consentPre}
+                {t.consentPre}{" "}
+                <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${lang === "ru" ? "/ru/privacy/" : "/privacy/"}`} className="link-hair link-hair-soft underline">
+                  {t.consentLinkText}
+                </a>
               </span>
             </label>
             {errors.consent && (

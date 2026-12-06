@@ -397,7 +397,7 @@ export const en: Dictionary = {
     next: "Continue",
     back: "Back",
     name: "Your name",
-    studentName: "Student's first and last name",
+    studentName: "Student's first and last name (optional)",
     channelLegend: "How would you like us to reach you",
     channelOptions: [
       {
@@ -420,6 +420,7 @@ export const en: Dictionary = {
     messageOpenDay: "Which courses and colleges interest you (optional)",
     company: "Company",
     consentPre: "I agree that ALBION may contact me about this enquiry and process the details provided.",
+    consentLinkText: "Privacy policy",
     sending: "Sending…",
     sendingNote: "Sending your enquiry…",
     requiredNote: "We will reach you the way you chose.",

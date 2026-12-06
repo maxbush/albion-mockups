@@ -55,9 +55,12 @@ export function social(title: string, description: string, url: string, lang: Lo
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": ["Organization", "EducationalOrganization"],
+    "@id": `${SITE_URL}/#organization`,
     name: "ALBION",
     alternateName: "ALBION Oxford",
+    legalName: "ALBION CONSULT LIMITED",
+    identifier: { "@type": "PropertyValue", propertyID: "UK Companies House", value: "11787216" },
     url: `${SITE_URL}/`,
     foundingDate: "2019",
     email: "info@albionconsult.co.uk",
@@ -70,6 +73,9 @@ export function organizationJsonLd() {
       addressCountry: "GB",
     },
     sameAs: [
+      "https://find-and-update.company-information.service.gov.uk/company/11787216",
+      "https://www.google.com/maps?cid=962086464612808454",
+      "https://www.trustpilot.com/review/albion-consult.com",
       "https://www.instagram.com/albionconsult/",
       "https://www.youtube.com/@ALBION_consult",
       "https://www.facebook.com/albionconsult",

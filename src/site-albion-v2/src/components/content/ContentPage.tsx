@@ -4,6 +4,7 @@ import EnquiryForm from "@/components/forms/EnquiryForm";
 import { BlockGroup } from "@/components/content/Blocks";
 import TutorsSection from "@/components/tutors/TutorsSection";
 import { crumbsFor, pageByUrl, siloOf, type Block, type ContentPageData } from "@/lib/content";
+import { organizationJsonLd } from "@/lib/seo";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { CONTACT, REVIEW_LINKS } from "@/lib/site";
 import { TUTOR_BLOCKS } from "@/lib/tutors";
@@ -28,34 +29,17 @@ function sections(blocks: Block[]): Block[][] {
   return out.filter((s) => s.length);
 }
 
-function JsonLd({ page }: { page: ContentPageData }) {
+function JsonLd({ page, homeLabel }: { page: ContentPageData; homeLabel: string }) {
   const base = "https://albion-consult.com";
-  const org = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "ALBION Oxford",
-    url: base,
-    telephone: "+44 1865 236391",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "234 Botley Road, New Barclay House",
-      addressLocality: "Oxford",
-      postalCode: "OX2 0HP",
-      addressCountry: "GB",
-    },
-  };
-  const segs = page.url.split("/").filter(Boolean);
-  const crumbs = [
-    { "@type": "ListItem", position: 1, name: "ALBION", item: `${base}${page.lang === "ru" ? "/ru/" : "/"}` },
-    ...segs.map((s, i) => ({
-      "@type": "ListItem",
-      position: i + 2,
-      name: decodeURIComponent(s),
-      item: `${base}/${segs.slice(0, i + 1).join("/")}/`,
-    })),
-  ];
+  const visualCrumbs = crumbsFor(page, homeLabel);
+  const crumbs = visualCrumbs.map((c, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: c.label,
+    ...(c.href ? { item: `${base}${c.href}` } : {}),
+  }));
   const graph: object[] = [
-    org,
+    organizationJsonLd(),
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs },
     {
       "@context": "https://schema.org",
@@ -212,7 +196,7 @@ export default function ContentPage({ page }: { page: ContentPageData }) {
 
   return (
     <>
-      <JsonLd page={page} />
+      <JsonLd page={page} homeLabel={dict.slugPage.homeCrumb} />
       <PageBand
         crumbs={crumbs}
         eyebrow={eyebrow}

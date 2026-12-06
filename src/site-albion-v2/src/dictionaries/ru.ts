@@ -401,7 +401,7 @@ export const ru: Dictionary = {
     next: "Продолжить",
     back: "Назад",
     name: "Ваше имя",
-    studentName: "Имя и фамилия студента",
+    studentName: "Имя и фамилия студента (необязательно)",
     channelLegend: "Как Вам удобнее связаться",
     channelOptions: [
       {
@@ -424,6 +424,7 @@ export const ru: Dictionary = {
     messageOpenDay: "Какие курсы и колледжи интересуют (необязательно)",
     company: "Компания",
     consentPre: "Разрешаю ALBION связаться со мной по этой заявке и обрабатывать указанные данные.",
+    consentLinkText: "Политика конфиденциальности",
     sending: "Отправляем…",
     sendingNote: "Отправляем Вашу заявку…",
     requiredNote: "Свяжемся тем способом, который Вы выбрали.",

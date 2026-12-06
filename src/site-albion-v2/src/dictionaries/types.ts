@@ -155,6 +155,7 @@ export interface Dictionary {
     messageOpenDay: string;
     company: string;
     consentPre: string;
+    consentLinkText: string;
     sending: string;
     sendingNote: string;
     requiredNote: string;

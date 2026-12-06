@@ -22,6 +22,23 @@ console.log(`robots.txt written (indexable=${INDEXABLE})`);
 
 // ---- sitemap.xml ----
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+// The homepages are React components, not markdown pages, so they never reach pages.json.
+// Add them manually — after a migration the root URLs are the most important entries in the map.
+const rootEntries = ["/", "/ru/"].map((root) => {
+  const loc = `${ORIGIN}${root}`;
+  const pair = root === "/" ? `${ORIGIN}/ru/` : `${ORIGIN}/`;
+  const selfLang = root === "/" ? "en-GB" : "ru";
+  const pairLang = root === "/" ? "ru" : "en-GB";
+  const xDefault = `${ORIGIN}/`;
+  return `  <url>
+    <loc>${esc(loc)}</loc>
+    <lastmod>${BUILD_DATE}</lastmod>
+    <xhtml:link rel="alternate" hreflang="${selfLang}" href="${esc(loc)}"/>
+    <xhtml:link rel="alternate" hreflang="${pairLang}" href="${esc(pair)}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${esc(xDefault)}"/>
+  </url>`;
+});
+
 const entries = live.map((p) => {
   const loc = `${ORIGIN}${p.url}`;
   const alts = [];
@@ -35,6 +52,6 @@ const entries = live.map((p) => {
   return `  <url>\n    <loc>${esc(loc)}</loc>
     <lastmod>${BUILD_DATE}</lastmod>\n${alts.join("\n")}\n  </url>`;
 });
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join("\n")}\n</urlset>\n`;
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[...rootEntries, ...entries].join("\n")}\n</urlset>\n`;
 writeFileSync(`${OUT}sitemap.xml`, sitemap);
-console.log(`sitemap.xml written: ${live.length} urls`);
+console.log(`sitemap.xml written: ${live.length + 2} urls`);
