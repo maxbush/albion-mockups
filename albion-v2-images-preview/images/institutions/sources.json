@@ -1,0 +1,2867 @@
+{
+  "universities": [
+    [
+      "oxford",
+      "Oxford",
+      "Oxford",
+      "ox.ac.uk"
+    ],
+    [
+      "imperial",
+      "Imperial",
+      "London",
+      "imperial.ac.uk"
+    ],
+    [
+      "warwick",
+      "Warwick",
+      "Coventry",
+      "warwick.ac.uk"
+    ],
+    [
+      "ucl",
+      "UCL",
+      "London",
+      "ucl.ac.uk"
+    ],
+    [
+      "kcl",
+      "King's College",
+      "London",
+      "kcl.ac.uk"
+    ],
+    [
+      "edinburgh",
+      "Edinburgh",
+      "Edinburgh",
+      "ed.ac.uk"
+    ],
+    [
+      "bocconi",
+      "Bocconi",
+      "Milan",
+      "unibocconi.it"
+    ],
+    [
+      "bath",
+      "Bath",
+      "Bath",
+      "bath.ac.uk"
+    ],
+    [
+      "oxford-brookes",
+      "Oxford Brookes",
+      "Oxford",
+      "brookes.ac.uk"
+    ],
+    [
+      "reading",
+      "Reading",
+      "Reading",
+      "reading.ac.uk"
+    ],
+    [
+      "loughborough",
+      "Loughborough",
+      "Loughborough",
+      "lboro.ac.uk"
+    ],
+    [
+      "cuny",
+      "CUNY",
+      "New York",
+      "cuny.edu"
+    ],
+    [
+      "uc-riverside",
+      "UC Riverside",
+      "Riverside",
+      "ucr.edu"
+    ],
+    [
+      "nevada-reno",
+      "Nevada Reno",
+      "Reno",
+      "unr.edu"
+    ],
+    [
+      "temple",
+      "Temple",
+      "Philadelphia",
+      "temple.edu"
+    ],
+    [
+      "dartmouth",
+      "Dartmouth",
+      "Hanover",
+      "dartmouth.edu"
+    ]
+  ],
+  "schools": [
+    [
+      "nlcs-dubai",
+      "NLCS Dubai",
+      "Dubai",
+      "nlcsdubai.ae"
+    ],
+    [
+      "natmatsci",
+      "NatMatSci",
+      "Coventry",
+      "natmatsci.ac.uk"
+    ],
+    [
+      "fulham-prep",
+      "Fulham Prep",
+      "London",
+      "fulhamprep.co.uk"
+    ],
+    [
+      "canford",
+      "Canford",
+      "Wimborne",
+      "canford.com"
+    ],
+    [
+      "windlesham",
+      "Windlesham House",
+      "West Sussex",
+      "windlesham.com"
+    ],
+    [
+      "chandlings",
+      "Chandlings",
+      "Oxford",
+      "chandlings.org.uk"
+    ],
+    [
+      "oxford-international",
+      "Oxford International",
+      "Oxford",
+      "oxcoll.com"
+    ],
+    [
+      "kcs-wimbledon",
+      "King's College School",
+      "Wimbledon",
+      "kcs.org.uk"
+    ],
+    [
+      "highgate",
+      "Highgate",
+      "London",
+      "highgateschool.org.uk"
+    ],
+    [
+      "magdalen-college-school",
+      "Magdalen College School",
+      "Oxford",
+      "mcsoxford.org"
+    ],
+    [
+      "brighton-college",
+      "Brighton College",
+      "Brighton",
+      "brightoncollege.org.uk"
+    ],
+    [
+      "harrow",
+      "Harrow",
+      "London",
+      "harrowschool.org.uk"
+    ],
+    [
+      "radley",
+      "Radley College",
+      "Abingdon",
+      "radley.org.uk"
+    ],
+    [
+      "oxford-high",
+      "Oxford High",
+      "Oxford",
+      "oxfordhigh.gdst.net"
+    ],
+    [
+      "doverbroecks",
+      "d'Overbroeck's",
+      "Oxford",
+      "doverbroecks.com"
+    ],
+    [
+      "kings-canterbury",
+      "King's Canterbury",
+      "Canterbury",
+      "kings-school.co.uk"
+    ],
+    [
+      "charterhouse",
+      "Charterhouse",
+      "Godalming",
+      "charterhouse.org.uk"
+    ],
+    [
+      "marlborough",
+      "Marlborough College",
+      "Marlborough",
+      "marlboroughcollege.org"
+    ],
+    [
+      "st-edwards-oxford",
+      "St Edward's Oxford",
+      "Oxford",
+      "stedwards.oxon.sch.uk"
+    ],
+    [
+      "dragon-school",
+      "Dragon School",
+      "Oxford",
+      "dragonschool.org"
+    ],
+    [
+      "christ-church-cathedral",
+      "Christ Church Cathedral",
+      "Oxford",
+      "cccs.org.uk"
+    ],
+    [
+      "abingdon",
+      "Abingdon School",
+      "Abingdon",
+      "abingdon.org.uk"
+    ],
+    [
+      "headington-rye",
+      "Headington Rye",
+      "Oxford",
+      "headingtonrye.co.uk"
+    ]
+  ],
+  "results": {
+    "oxford": {
+      "key": "oxford",
+      "name": "Oxford",
+      "city": "Oxford",
+      "domain": "ox.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://ox.ac.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://ox.ac.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://ox.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=ox.ac.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": null,
+      "file": "oxford.webp",
+      "source": "https://seeklogo.com/vector-logo/432312/university-of-oxford",
+      "origin": "manual-brand-adjustment",
+      "width": 616,
+      "height": 182,
+      "kind": "webp",
+      "note": "manual rectangular logo prepared for restricted-height card"
+    },
+    "imperial": {
+      "key": "imperial",
+      "name": "Imperial",
+      "city": "London",
+      "domain": "imperial.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon.svg",
+          "origin": "site-icon",
+          "quality": 305.0,
+          "width": 310,
+          "height": 310,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon.ico",
+          "origin": "site-icon",
+          "quality": 36.0,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-57.png",
+          "origin": "site-icon",
+          "quality": 85.55,
+          "width": 57,
+          "height": 57,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-76.png",
+          "origin": "site-icon",
+          "quality": 107.4,
+          "width": 76,
+          "height": 76,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-96.png",
+          "origin": "site-icon",
+          "quality": 130.4,
+          "width": 96,
+          "height": 96,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-128.png",
+          "origin": "site-icon",
+          "quality": 167.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-192.png",
+          "origin": "site-icon",
+          "quality": 240.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-228.png",
+          "origin": "site-icon",
+          "quality": 282.2,
+          "width": 228,
+          "height": 228,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-196.png",
+          "origin": "site-icon",
+          "quality": 245.4,
+          "width": 196,
+          "height": 196,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-120.png",
+          "origin": "site-icon",
+          "quality": 193.0,
+          "width": 120,
+          "height": 120,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-152.png",
+          "origin": "site-icon",
+          "quality": 229.8,
+          "width": 152,
+          "height": 152,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon-180.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.imperial.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=imperial.ac.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.imperial.ac.uk/",
+      "file": "imperial.svg",
+      "source": "https://www.imperial.ac.uk/assets/website/images/favicon/favicon.svg",
+      "origin": "site-icon",
+      "width": 310,
+      "height": 310,
+      "kind": "svg"
+    },
+    "warwick": {
+      "key": "warwick",
+      "name": "Warwick",
+      "city": "Coventry",
+      "domain": "warwick.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://d36jn9qou1tztq.cloudfront.net/static_war/render/id7/images/crest-dynamic.svg.481631441674",
+          "origin": "site-icon",
+          "quality": 299.1374045801527,
+          "width": 463,
+          "height": 655,
+          "kind": "svg"
+        },
+        {
+          "url": "https://d36jn9qou1tztq.cloudfront.net/static_war/render/id7/images/favicon-32x32.png.316569982511",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://d36jn9qou1tztq.cloudfront.net/static_war/render/id7/images/apple-touch-icon-180x180.png.265479534550",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://d36jn9qou1tztq.cloudfront.net/static_war/render/id7/images/pwa-icon-512x512.png",
+          "origin": "site-manifest",
+          "quality": 633.8,
+          "width": 512,
+          "height": 512,
+          "kind": "raster"
+        },
+        {
+          "url": "https://d36jn9qou1tztq.cloudfront.net/static_war/render/id7/images/android-chrome-512x512.png",
+          "origin": "site-manifest",
+          "quality": 633.8,
+          "width": 512,
+          "height": 512,
+          "kind": "raster"
+        },
+        {
+          "url": "https://d36jn9qou1tztq.cloudfront.net/static_war/render/id7/images/favicon.ico.425836117052",
+          "origin": "site-icon",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://d36jn9qou1tztq.cloudfront.net/static_war/render/id7/images/favicon-dark-mode.ico.326472871356",
+          "origin": "site-icon",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://warwick.ac.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://warwick.ac.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://warwick.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=warwick.ac.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://warwick.ac.uk/",
+      "file": "warwick.webp",
+      "source": "https://d36jn9qou1tztq.cloudfront.net/static_war/render/id7/images/pwa-icon-512x512.png",
+      "origin": "site-manifest",
+      "width": 512,
+      "height": 512,
+      "kind": "raster"
+    },
+    "ucl": {
+      "key": "ucl",
+      "name": "UCL",
+      "city": "London",
+      "domain": "ucl.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://ucl.ac.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 276.0,
+          "width": 256,
+          "height": 256,
+          "kind": "raster"
+        },
+        {
+          "url": "https://ucl.ac.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://ucl.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=ucl.ac.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": null,
+      "file": "ucl.webp",
+      "source": "https://seeklogo.com/vector-logo/384008/university-college-london-ucl",
+      "origin": "manual-brand-adjustment",
+      "width": 659,
+      "height": 209,
+      "kind": "webp",
+      "note": "manual horizontal marque with added clear space"
+    },
+    "kcl": {
+      "key": "kcl",
+      "name": "King's College",
+      "city": "London",
+      "domain": "kcl.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.kcl.ac.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kcl.ac.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.kcl.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=kcl.ac.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 51.2,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.kcl.ac.uk/",
+      "file": "kcl.webp",
+      "source": "https://www.kcl.ac.uk/favicon.ico",
+      "origin": "site-common",
+      "width": 32,
+      "height": 32,
+      "kind": "raster"
+    },
+    "edinburgh": {
+      "key": "edinburgh",
+      "name": "Edinburgh",
+      "city": "Edinburgh",
+      "domain": "ed.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.ed.ac.uk/themes/upstream/wpp_theme/images/favicon.ico",
+          "origin": "site-icon",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.ed.ac.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.ed.ac.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.ed.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=ed.ac.uk&sz=128",
+          "error": "download failed"
+        }
+      ],
+      "homepage": "https://www.ed.ac.uk/",
+      "file": "edinburgh.webp",
+      "source": "https://www.ed.ac.uk/themes/upstream/wpp_theme/images/favicon.ico",
+      "origin": "site-icon",
+      "width": 48,
+      "height": 48,
+      "kind": "raster"
+    },
+    "bocconi": {
+      "key": "bocconi",
+      "name": "Bocconi",
+      "city": "Milan",
+      "domain": "unibocconi.it",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.unibocconi.it/themes/custom/bocconi_ds_corporate/favicon.ico",
+          "origin": "site-icon",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.unibocconi.it/themes/contrib/bocconi_ds/favicon/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.unibocconi.it/themes/contrib/bocconi_ds/favicon/favicon-16x16.png",
+          "origin": "site-icon",
+          "quality": 38.4,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.unibocconi.it/themes/contrib/bocconi_ds/favicon/favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.unibocconi.it/themes/contrib/bocconi_ds/favicon/favicon.svg",
+          "origin": "site-icon",
+          "quality": 304.42857142857144,
+          "width": 34,
+          "height": 35,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.unibocconi.it/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.unibocconi.it/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.unibocconi.it/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=unibocconi.it&sz=128",
+          "error": "download failed"
+        }
+      ],
+      "homepage": "https://www.unibocconi.it/it",
+      "file": "bocconi.webp",
+      "source": "https://www.unibocconi.it/",
+      "origin": "manual-brand-adjustment",
+      "width": 601,
+      "height": 119,
+      "kind": "webp",
+      "note": "manual official wordmark with added clear space"
+    },
+    "bath": {
+      "key": "bath",
+      "name": "Bath",
+      "city": "Bath",
+      "domain": "bath.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.bath.ac.uk/assembly/1/assets/university-of-bath/images/favicon/favicon.ico",
+          "origin": "site-icon",
+          "quality": 72.8,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.bath.ac.uk/assembly/1/assets/university-of-bath/images/favicon/favicon.svg",
+          "origin": "site-icon",
+          "quality": 305.0,
+          "width": 64,
+          "height": 64,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.bath.ac.uk/assembly/1/assets/university-of-bath/images/favicon/favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.bath.ac.uk/assembly/1/assets/university-of-bath/images/favicon/favicon-16x16.png",
+          "origin": "site-icon",
+          "quality": 38.4,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.bath.ac.uk/assembly/1/assets/university-of-bath/images/favicon/icon-180.png",
+          "origin": "site-icon",
+          "quality": 235.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.bath.ac.uk/assembly/1/assets/university-of-bath/images/favicon/icon-192.png",
+          "origin": "site-manifest",
+          "quality": 265.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.bath.ac.uk/assembly/1/assets/university-of-bath/images/favicon/icon-512.png",
+          "origin": "site-manifest",
+          "quality": 633.8,
+          "width": 512,
+          "height": 512,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.bath.ac.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 36.0,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.bath.ac.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.bath.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=bath.ac.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.bath.ac.uk/",
+      "file": "bath.webp",
+      "source": "https://www.bath.ac.uk/assembly/1/assets/university-of-bath/images/favicon/icon-512.png",
+      "origin": "site-manifest",
+      "width": 512,
+      "height": 512,
+      "kind": "raster"
+    },
+    "oxford-brookes": {
+      "key": "oxford-brookes",
+      "name": "Oxford Brookes",
+      "city": "Oxford",
+      "domain": "brookes.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.brookes.ac.uk/getmedia/adf0f09f-e1ad-4a09-a6f4-26843fc567db/favicon.ico",
+          "origin": "site-icon",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.brookes.ac.uk/getmedia/f8c5fdbe-e6c6-490f-aa3f-94d9589f52c7/icon.svg",
+          "origin": "site-icon",
+          "quality": 305.0,
+          "width": 512,
+          "height": 512,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.brookes.ac.uk/getmedia/2ec2024f-4bc2-4c7b-9da4-57e39b4be5b4/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 235.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.brookes.ac.uk/getmedia/e28815d1-e52d-4466-b044-97027f9d050f/icon-192x192.png",
+          "origin": "site-manifest",
+          "quality": 265.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.brookes.ac.uk/getmedia/6ea94855-0cf9-407c-b6c4-dcb15555b83c/icon-512x512.png",
+          "origin": "site-manifest",
+          "quality": 633.8,
+          "width": 512,
+          "height": 512,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.brookes.ac.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.brookes.ac.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.brookes.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=brookes.ac.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.brookes.ac.uk/",
+      "file": "oxford-brookes.webp",
+      "source": "https://www.brookes.ac.uk/getmedia/6ea94855-0cf9-407c-b6c4-dcb15555b83c/icon-512x512.png",
+      "origin": "site-manifest",
+      "width": 512,
+      "height": 512,
+      "kind": "raster"
+    },
+    "reading": {
+      "key": "reading",
+      "name": "Reading",
+      "city": "Reading",
+      "domain": "reading.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://reading.ac.uk/homepage/web/multimediafiles/legacy-favicon.ico",
+          "origin": "site-icon",
+          "quality": 36.0,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://reading.ac.uk/homepage/web/multimediafiles/legacy-touch-icon-iphone.png",
+          "origin": "site-icon",
+          "quality": 115.0,
+          "width": 60,
+          "height": 60,
+          "kind": "raster"
+        },
+        {
+          "url": "https://reading.ac.uk/homepage/web/multimediafiles/legacy-touch-icon-ipad.png",
+          "origin": "site-icon",
+          "quality": 142.4,
+          "width": 76,
+          "height": 76,
+          "kind": "raster"
+        },
+        {
+          "url": "https://reading.ac.uk/homepage/web/multimediafiles/legacy-touch-icon-iphone-retina.png",
+          "origin": "site-icon",
+          "quality": 193.0,
+          "width": 120,
+          "height": 120,
+          "kind": "raster"
+        },
+        {
+          "url": "https://reading.ac.uk/homepage/web/multimediafiles/legacy-touch-icon-ipad-retina.png",
+          "origin": "site-icon",
+          "quality": 229.8,
+          "width": 152,
+          "height": 152,
+          "kind": "raster"
+        },
+        {
+          "url": "https://reading.ac.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 36.0,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://reading.ac.uk/apple-touch-icon.png",
+          "error": "not an image"
+        },
+        {
+          "url": "https://reading.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "not an image"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=reading.ac.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://reading.ac.uk/",
+      "file": "reading.webp",
+      "source": "https://reading.ac.uk/homepage/web/multimediafiles/legacy-touch-icon-ipad-retina.png",
+      "origin": "site-icon",
+      "width": 152,
+      "height": 152,
+      "kind": "raster"
+    },
+    "loughborough": {
+      "key": "loughborough",
+      "name": "Loughborough",
+      "city": "Loughborough",
+      "domain": "lboro.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/apple-touch-icon-57x57.png",
+          "origin": "site-icon",
+          "quality": 120.55,
+          "width": 57,
+          "height": 57,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/apple-touch-icon-60x60.png",
+          "origin": "site-icon",
+          "quality": 124.0,
+          "width": 60,
+          "height": 60,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/apple-touch-icon-72x72.png",
+          "origin": "site-icon",
+          "quality": 137.8,
+          "width": 72,
+          "height": 72,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/apple-touch-icon-76x76.png",
+          "origin": "site-icon",
+          "quality": 142.4,
+          "width": 76,
+          "height": 76,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/apple-touch-icon-114x114.png",
+          "origin": "site-icon",
+          "quality": 186.1,
+          "width": 114,
+          "height": 114,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/apple-touch-icon-120x120.png",
+          "origin": "site-icon",
+          "quality": 193.0,
+          "width": 120,
+          "height": 120,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/apple-touch-icon-144x144.png",
+          "origin": "site-icon",
+          "quality": 220.6,
+          "width": 144,
+          "height": 144,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/apple-touch-icon-152x152.png",
+          "origin": "site-icon",
+          "quality": 229.8,
+          "width": 152,
+          "height": 152,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/favicon-16x16.png",
+          "origin": "site-icon",
+          "quality": 38.4,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/favicon-96x96.png",
+          "origin": "site-icon",
+          "quality": 130.4,
+          "width": 96,
+          "height": 96,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/favicon-128.png",
+          "origin": "site-icon",
+          "quality": 167.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/web-assets/shared/favicon/favicon-196x196.png",
+          "origin": "site-icon",
+          "quality": 245.4,
+          "width": 196,
+          "height": 196,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.lboro.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=lboro.ac.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.lboro.ac.uk/",
+      "file": "loughborough.webp",
+      "source": "https://www.lboro.ac.uk/web-assets/shared/favicon/favicon-196x196.png",
+      "origin": "site-icon",
+      "width": 196,
+      "height": 196,
+      "kind": "raster"
+    },
+    "cuny": {
+      "key": "cuny",
+      "name": "CUNY",
+      "city": "New York",
+      "domain": "cuny.edu",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.cuny.edu/favicon.ico",
+          "origin": "site-icon",
+          "quality": 36.0,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.cuny.edu/wp-content/uploads/sites/4/media-assets/cropped-logo-sq-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.cuny.edu/wp-content/uploads/sites/4/media-assets/cropped-logo-sq-192x192.png",
+          "origin": "site-icon",
+          "quality": 240.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.cuny.edu/wp-content/uploads/sites/4/media-assets/cropped-logo-sq-180x180.png",
+          "origin": "site-icon",
+          "quality": 235.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.cuny.edu/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.cuny.edu/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=cuny.edu&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.cuny.edu/",
+      "file": "cuny.webp",
+      "source": "https://www.cuny.edu/wp-content/uploads/sites/4/media-assets/cropped-logo-sq-192x192.png",
+      "origin": "site-icon",
+      "width": 192,
+      "height": 192,
+      "kind": "raster"
+    },
+    "uc-riverside": {
+      "key": "uc-riverside",
+      "name": "UC Riverside",
+      "city": "Riverside",
+      "domain": "ucr.edu",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.ucr.edu/profiles/custom/ucr_umbrella_profile/themes/custom/ucr_umbrella_theme/favicon.ico",
+          "origin": "site-icon",
+          "quality": 36.0,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.ucr.edu/favicon.ico",
+          "origin": "site-common",
+          "quality": 36.0,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.ucr.edu/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.ucr.edu/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=ucr.edu&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 35.2,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.ucr.edu",
+      "file": "uc-riverside.webp",
+      "source": "https://www.ucr.edu/profiles/custom/ucr_umbrella_profile/themes/custom/ucr_umbrella_theme/favicon.ico",
+      "origin": "site-icon",
+      "width": 16,
+      "height": 16,
+      "kind": "raster"
+    },
+    "nevada-reno": {
+      "key": "nevada-reno",
+      "name": "Nevada Reno",
+      "city": "Reno",
+      "domain": "unr.edu",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.unr.edu/Assets/Icons/other/favicon.ico",
+          "origin": "site-icon",
+          "quality": 75.2,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.unr.edu/Assets/Icons/other/favicon.svg",
+          "origin": "site-icon",
+          "quality": 305.0,
+          "width": 180,
+          "height": 180,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.unr.edu/Assets/Icons/other/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.unr.edu/Assets/Icons/other/android-chrome-192x192.png",
+          "origin": "site-manifest",
+          "quality": 265.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.unr.edu/Assets/Icons/other/android-chrome-512x512.png",
+          "origin": "site-manifest",
+          "quality": 633.8,
+          "width": 512,
+          "height": 512,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.unr.edu/Assets/Icons/other/safari-pinned-tab.svg",
+          "origin": "site-icon",
+          "quality": 285.0,
+          "width": 180,
+          "height": 180,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.unr.edu/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.unr.edu/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.unr.edu/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=unr.edu&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.unr.edu/",
+      "file": "nevada-reno.webp",
+      "source": "https://www.unr.edu/Assets/Icons/other/android-chrome-512x512.png",
+      "origin": "site-manifest",
+      "width": 512,
+      "height": 512,
+      "kind": "raster"
+    },
+    "temple": {
+      "key": "temple",
+      "name": "Temple",
+      "city": "Philadelphia",
+      "domain": "temple.edu",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.temple.edu/modules/custom/tu_layout/images/brand/favicon.ico",
+          "origin": "site-icon",
+          "quality": 36.0,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.temple.edu/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.temple.edu/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.temple.edu/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=temple.edu&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 35.2,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.temple.edu/",
+      "file": "temple.webp",
+      "source": "https://www.temple.edu/modules/custom/tu_layout/images/brand/favicon.ico",
+      "origin": "site-icon",
+      "width": 16,
+      "height": 16,
+      "kind": "raster"
+    },
+    "dartmouth": {
+      "key": "dartmouth",
+      "name": "Dartmouth",
+      "city": "Hanover",
+      "domain": "dartmouth.edu",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://home.dartmouth.edu/themes/custom/darthome_2021/favicon.ico",
+          "origin": "site-icon",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://home.dartmouth.edu/themes/custom/darthome_2021/dist/images/touch-icons/apple-touch-icon-iphone-60x60.png",
+          "origin": "site-icon",
+          "quality": 115.0,
+          "width": 60,
+          "height": 60,
+          "kind": "raster"
+        },
+        {
+          "url": "https://home.dartmouth.edu/themes/custom/darthome_2021/dist/images/touch-icons/apple-touch-icon-ipad-76x76.png",
+          "origin": "site-icon",
+          "quality": 140.0,
+          "width": 76,
+          "height": 76,
+          "kind": "raster"
+        },
+        {
+          "url": "https://home.dartmouth.edu/themes/custom/darthome_2021/dist/images/touch-icons/apple-touch-icon-iphone-retina-120x120.png",
+          "origin": "site-icon",
+          "quality": 192.1,
+          "width": 120,
+          "height": 120,
+          "kind": "raster"
+        },
+        {
+          "url": "https://home.dartmouth.edu/themes/custom/darthome_2021/dist/images/touch-icons/apple-touch-icon-ipad-retina-152x152.png",
+          "origin": "site-icon",
+          "quality": 228.6,
+          "width": 152,
+          "height": 152,
+          "kind": "raster"
+        },
+        {
+          "url": "https://home.dartmouth.edu/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://home.dartmouth.edu/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://home.dartmouth.edu/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=dartmouth.edu&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://home.dartmouth.edu/",
+      "file": "dartmouth.webp",
+      "source": "https://home.dartmouth.edu/themes/custom/darthome_2021/dist/images/touch-icons/apple-touch-icon-ipad-retina-152x152.png",
+      "origin": "site-icon",
+      "width": 152,
+      "height": 152,
+      "kind": "raster"
+    },
+    "nlcs-dubai": {
+      "key": "nlcs-dubai",
+      "name": "NLCS Dubai",
+      "city": "Dubai",
+      "domain": "nlcsdubai.ae",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://nlcsdubai.ae/wp-content/themes/nlcs/img/icone/favicon.ico",
+          "origin": "site-icon",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://nlcsdubai.ae/wp-content/themes/nlcs/img/icone/bookmark-icon.png",
+          "origin": "site-icon",
+          "quality": 131.0,
+          "width": 76,
+          "height": 76,
+          "kind": "raster"
+        },
+        {
+          "url": "https://nlcsdubai.ae/wp-content/uploads/2022/12/cropped-icon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://nlcsdubai.ae/wp-content/uploads/2022/12/cropped-icon-192x192.png",
+          "origin": "site-icon",
+          "quality": 240.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://nlcsdubai.ae/wp-content/uploads/2022/12/cropped-icon-180x180.png",
+          "origin": "site-icon",
+          "quality": 235.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://nlcsdubai.ae/favicon.ico",
+          "origin": "site-common",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://nlcsdubai.ae/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://nlcsdubai.ae/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=nlcsdubai.ae&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://nlcsdubai.ae/",
+      "file": "nlcs-dubai.webp",
+      "source": "https://nlcsdubai.ae/wp-content/uploads/2022/12/cropped-icon-192x192.png",
+      "origin": "site-icon",
+      "width": 192,
+      "height": 192,
+      "kind": "raster"
+    },
+    "natmatsci": {
+      "key": "natmatsci",
+      "name": "NatMatSci",
+      "city": "Coventry",
+      "domain": "natmatsci.ac.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://natmatsci.ac.uk/wp-content/uploads/2021/09/cropped-android-chrome-512x512-1-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://natmatsci.ac.uk/wp-content/uploads/2021/09/cropped-android-chrome-512x512-1-192x192.png",
+          "origin": "site-icon",
+          "quality": 240.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://natmatsci.ac.uk/wp-content/uploads/2021/09/cropped-android-chrome-512x512-1-180x180.png",
+          "origin": "site-icon",
+          "quality": 235.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://natmatsci.ac.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://natmatsci.ac.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://natmatsci.ac.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=natmatsci.ac.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://natmatsci.ac.uk/",
+      "file": "natmatsci.webp",
+      "source": "https://natmatsci.ac.uk/wp-content/uploads/2021/09/cropped-android-chrome-512x512-1-192x192.png",
+      "origin": "site-icon",
+      "width": 192,
+      "height": 192,
+      "kind": "raster"
+    },
+    "fulham-prep": {
+      "key": "fulham-prep",
+      "name": "Fulham Prep",
+      "city": "London",
+      "domain": "fulhamprep.co.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://d24d7vsshzrslo.cloudfront.net/sites/school82/files/Fulahmlogo32x32_%281%29.png",
+          "origin": "site-icon",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.fulhamprep.co.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.fulhamprep.co.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.fulhamprep.co.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=fulhamprep.co.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 51.2,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.fulhamprep.co.uk/",
+      "file": "fulham-prep.webp",
+      "source": "https://d24d7vsshzrslo.cloudfront.net/sites/school82/files/Fulahmlogo32x32_%281%29.png",
+      "origin": "site-icon",
+      "width": 32,
+      "height": 32,
+      "kind": "raster"
+    },
+    "canford": {
+      "key": "canford",
+      "name": "Canford",
+      "city": "Wimborne",
+      "domain": "canford.com",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.canford.com/uploaded/favicon_canford.ico",
+          "origin": "site-icon",
+          "quality": 84.0,
+          "width": 64,
+          "height": 64,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.canford.com/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.canford.com/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.canford.com/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=canford.com&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 83.2,
+          "width": 64,
+          "height": 64,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.canford.com/",
+      "file": "canford.webp",
+      "source": "https://www.canford.com/uploaded/favicon_canford.ico",
+      "origin": "site-icon",
+      "width": 64,
+      "height": 64,
+      "kind": "raster"
+    },
+    "windlesham": {
+      "key": "windlesham",
+      "name": "Windlesham House",
+      "city": "West Sussex",
+      "domain": "windlesham.com",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.windlesham.com/wp-content/uploads/2026/05/cropped-fav-icon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.windlesham.com/wp-content/uploads/2026/05/cropped-fav-icon-192x192.png",
+          "origin": "site-icon",
+          "quality": 240.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.windlesham.com/wp-content/uploads/2026/05/cropped-fav-icon-180x180.png",
+          "origin": "site-icon",
+          "quality": 235.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.windlesham.com/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.windlesham.com/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.windlesham.com/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=windlesham.com&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.windlesham.com/",
+      "file": "windlesham.webp",
+      "source": "https://www.windlesham.com/wp-content/uploads/2026/05/cropped-fav-icon-192x192.png",
+      "origin": "site-icon",
+      "width": 192,
+      "height": 192,
+      "kind": "raster"
+    },
+    "chandlings": {
+      "key": "chandlings",
+      "name": "Chandlings",
+      "city": "Oxford",
+      "domain": "chandlings.org.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://chandlings.org.uk/wp-content/uploads/2025/02/cropped-Chandlings-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://chandlings.org.uk/wp-content/uploads/2025/02/cropped-Chandlings-192x192.png",
+          "origin": "site-icon",
+          "quality": 240.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://chandlings.org.uk/wp-content/uploads/2025/02/cropped-Chandlings-180x180.png",
+          "origin": "site-icon",
+          "quality": 235.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://chandlings.org.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://chandlings.org.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://chandlings.org.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=chandlings.org.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://chandlings.org.uk/",
+      "file": "chandlings.webp",
+      "source": "https://chandlings.org.uk/wp-content/uploads/2025/02/cropped-Chandlings-192x192.png",
+      "origin": "site-icon",
+      "width": 192,
+      "height": 192,
+      "kind": "raster"
+    },
+    "oxford-international": {
+      "key": "oxford-international",
+      "name": "Oxford International",
+      "city": "Oxford",
+      "domain": "oxcoll.com",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.oxcoll.com/oxford/-/media/oic-oxford/oic-favicon.png?h=92&w=84&rev=2cf6da7212864710be22e9e70de7b646&hash=5724C3C204E18BD7546AD51C283CC288",
+          "origin": "site-icon",
+          "quality": 102.26086956521739,
+          "width": 84,
+          "height": 92,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.oxcoll.com/favicon.ico",
+          "origin": "site-common",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.oxcoll.com/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.oxcoll.com/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=oxcoll.com&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 101.4608695652174,
+          "width": 84,
+          "height": 92,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.oxcoll.com/oxford",
+      "file": "oxford-international.webp",
+      "source": "https://www.oxcoll.com/oxford/-/media/oic-oxford/oic-favicon.png?h=92&w=84&rev=2cf6da7212864710be22e9e70de7b646&hash=5724C3C204E18BD7546AD51C283CC288",
+      "origin": "site-icon",
+      "width": 84,
+      "height": 92,
+      "kind": "raster"
+    },
+    "kcs-wimbledon": {
+      "key": "kcs-wimbledon",
+      "name": "King's College School",
+      "city": "Wimbledon",
+      "domain": "kcs.org.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.kcs.org.uk/assets/favicon/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kcs.org.uk/assets/favicon/favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kcs.org.uk/assets/favicon/favicon-16x16.png",
+          "origin": "site-icon",
+          "quality": 38.4,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kcs.org.uk/assets/favicon/android-chrome-192x192.png",
+          "origin": "site-manifest",
+          "quality": 265.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kcs.org.uk/assets/favicon/android-chrome-256x256.png",
+          "origin": "site-manifest",
+          "quality": 339.4,
+          "width": 256,
+          "height": 256,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kcs.org.uk/assets/favicon/safari-pinned-tab.svg",
+          "origin": "site-icon",
+          "quality": 285.0,
+          "width": 260,
+          "height": 260,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.kcs.org.uk/assets/favicon/favicon.ico",
+          "origin": "site-icon",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kcs.org.uk/favicon.ico",
+          "error": "not an image"
+        },
+        {
+          "url": "https://www.kcs.org.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.kcs.org.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=kcs.org.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.kcs.org.uk/",
+      "file": "kcs-wimbledon.webp",
+      "source": "https://www.kcs.org.uk/assets/favicon/android-chrome-256x256.png",
+      "origin": "site-manifest",
+      "width": 256,
+      "height": 256,
+      "kind": "raster"
+    },
+    "highgate": {
+      "key": "highgate",
+      "name": "Highgate",
+      "city": "London",
+      "domain": "highgateschool.org.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.highgateschool.org.uk/wp-content/themes/highgate-school-theme/favicon/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.highgateschool.org.uk/wp-content/themes/highgate-school-theme/favicon/favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.highgateschool.org.uk/wp-content/themes/highgate-school-theme/favicon/favicon-16x16.png",
+          "origin": "site-icon",
+          "quality": 38.4,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.highgateschool.org.uk/wp-content/themes/highgate-school-theme/favicon/android-chrome-192x192.png",
+          "origin": "site-manifest",
+          "quality": 265.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.highgateschool.org.uk/wp-content/themes/highgate-school-theme/favicon/android-chrome-256x256.png",
+          "origin": "site-manifest",
+          "quality": 339.4,
+          "width": 256,
+          "height": 256,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.highgateschool.org.uk/wp-content/themes/highgate-school-theme/favicon/safari-pinned-tab.svg",
+          "origin": "site-icon",
+          "quality": 285.0,
+          "width": 260,
+          "height": 260,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.highgateschool.org.uk/wp-content/themes/highgate-school-theme/favicon/favicon.ico",
+          "origin": "site-icon",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.highgateschool.org.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 100.0,
+          "width": 80,
+          "height": 80,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.highgateschool.org.uk/apple-touch-icon.png",
+          "error": "not an image"
+        },
+        {
+          "url": "https://www.highgateschool.org.uk/apple-touch-icon-precomposed.png",
+          "error": "not an image"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=highgateschool.org.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.highgateschool.org.uk/",
+      "file": "highgate.webp",
+      "source": "https://www.highgateschool.org.uk/wp-content/themes/highgate-school-theme/favicon/android-chrome-256x256.png",
+      "origin": "site-manifest",
+      "width": 256,
+      "height": 256,
+      "kind": "raster"
+    },
+    "magdalen-college-school": {
+      "key": "magdalen-college-school",
+      "name": "Magdalen College School",
+      "city": "Oxford",
+      "domain": "mcsoxford.org",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.mcsoxford.org/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.mcsoxford.org/favicon-32x32.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.mcsoxford.org/favicon-16x16.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.mcsoxford.org/safari-pinned-tab.svg",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.mcsoxford.org/wp-content/uploads/2021/11/cropped-LilyFavicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.mcsoxford.org/wp-content/uploads/2021/11/cropped-LilyFavicon-192x192.png",
+          "origin": "site-icon",
+          "quality": 240.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.mcsoxford.org/wp-content/uploads/2021/11/cropped-LilyFavicon-180x180.png",
+          "origin": "site-icon",
+          "quality": 235.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.mcsoxford.org/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.mcsoxford.org/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=mcsoxford.org&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.mcsoxford.org/",
+      "file": "magdalen-college-school.webp",
+      "source": "https://www.mcsoxford.org/wp-content/uploads/2021/11/cropped-LilyFavicon-192x192.png",
+      "origin": "site-icon",
+      "width": 192,
+      "height": 192,
+      "kind": "raster"
+    },
+    "brighton-college": {
+      "key": "brighton-college",
+      "name": "Brighton College",
+      "city": "Brighton",
+      "domain": "brightoncollege.org.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.brightoncollege.org.uk/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.brightoncollege.org.uk/favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.brightoncollege.org.uk/favicon-16x16.png",
+          "origin": "site-icon",
+          "quality": 38.4,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.brightoncollege.org.uk/safari-pinned-tab.svg",
+          "origin": "site-icon",
+          "quality": 285.0,
+          "width": 663,
+          "height": 663,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.brightoncollege.org.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.brightoncollege.org.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=brightoncollege.org.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.brightoncollege.org.uk/",
+      "file": "brighton-college.svg",
+      "source": "https://www.brightoncollege.org.uk/safari-pinned-tab.svg",
+      "origin": "site-icon",
+      "width": 663,
+      "height": 663,
+      "kind": "svg"
+    },
+    "harrow": {
+      "key": "harrow",
+      "name": "Harrow",
+      "city": "London",
+      "domain": "harrowschool.org.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.harrowschool.org.uk/uploaded/themes/default_19/images/favicon.ico",
+          "origin": "site-icon",
+          "quality": 36.0,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.harrowschool.org.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.harrowschool.org.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.harrowschool.org.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=harrowschool.org.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 35.2,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.harrowschool.org.uk/",
+      "file": "harrow.webp",
+      "source": "https://www.harrowschool.org.uk/uploaded/themes/default_19/images/favicon.ico",
+      "origin": "site-icon",
+      "width": 16,
+      "height": 16,
+      "kind": "raster"
+    },
+    "radley": {
+      "key": "radley",
+      "name": "Radley College",
+      "city": "Abingdon",
+      "domain": "radley.org.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.radley.org.uk/wp-content/themes/radley/assets/img/favicon/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.radley.org.uk/wp-content/themes/radley/assets/img/favicon/favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.radley.org.uk/wp-content/themes/radley/assets/img/favicon/favicon-16x16.png",
+          "origin": "site-icon",
+          "quality": 38.4,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.radley.org.uk/android-chrome-192x192.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.radley.org.uk/android-chrome-512x512.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.radley.org.uk/wp-content/themes/radley/assets/img/favicon/safari-pinned-tab.svg",
+          "origin": "site-icon",
+          "quality": 285.0,
+          "width": 700,
+          "height": 700,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.radley.org.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.radley.org.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.radley.org.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=radley.org.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.radley.org.uk/",
+      "file": "radley.svg",
+      "source": "https://www.radley.org.uk/wp-content/themes/radley/assets/img/favicon/safari-pinned-tab.svg",
+      "origin": "site-icon",
+      "width": 700,
+      "height": 700,
+      "kind": "svg"
+    },
+    "oxford-high": {
+      "key": "oxford-high",
+      "name": "Oxford High",
+      "city": "Oxford",
+      "domain": "oxfordhigh.gdst.net",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://oxfordhigh.gdst.net/favicon-96x96.png",
+          "origin": "site-icon",
+          "quality": 130.4,
+          "width": 96,
+          "height": 96,
+          "kind": "raster"
+        },
+        {
+          "url": "https://oxfordhigh.gdst.net/favicon.svg",
+          "origin": "site-icon",
+          "quality": 305.0,
+          "width": 120,
+          "height": 120,
+          "kind": "svg"
+        },
+        {
+          "url": "https://oxfordhigh.gdst.net/favicon.ico",
+          "origin": "site-icon",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://oxfordhigh.gdst.net/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://oxfordhigh.gdst.net/web-app-manifest-192x192.png",
+          "origin": "site-manifest",
+          "quality": 265.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://oxfordhigh.gdst.net/web-app-manifest-512x512.png",
+          "origin": "site-manifest",
+          "quality": 633.8,
+          "width": 512,
+          "height": 512,
+          "kind": "raster"
+        },
+        {
+          "url": "https://oxfordhigh.gdst.net/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=oxfordhigh.gdst.net&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 139.2,
+          "width": 120,
+          "height": 120,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://oxfordhigh.gdst.net/",
+      "file": "oxford-high.webp",
+      "source": "https://oxfordhigh.gdst.net/web-app-manifest-512x512.png",
+      "origin": "site-manifest",
+      "width": 512,
+      "height": 512,
+      "kind": "raster"
+    },
+    "doverbroecks": {
+      "key": "doverbroecks",
+      "name": "d'Overbroeck's",
+      "city": "Oxford",
+      "domain": "doverbroecks.com",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.doverbroecks.com/-/media/doverbroecks/doverbroecks-favicon.png?h=50&w=50&rev=c832a9e068d745b7bc9834b272cefed0&hash=309BE25E1579FD7DB36FFBD28240D654",
+          "origin": "site-icon",
+          "quality": 70.0,
+          "width": 50,
+          "height": 50,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.doverbroecks.com/favicon.ico",
+          "origin": "site-common",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.doverbroecks.com/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.doverbroecks.com/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=doverbroecks.com&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 69.2,
+          "width": 50,
+          "height": 50,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.doverbroecks.com/",
+      "file": "doverbroecks.webp",
+      "source": "https://www.doverbroecks.com/-/media/doverbroecks/doverbroecks-favicon.png?h=50&w=50&rev=c832a9e068d745b7bc9834b272cefed0&hash=309BE25E1579FD7DB36FFBD28240D654",
+      "origin": "site-icon",
+      "width": 50,
+      "height": 50,
+      "kind": "raster"
+    },
+    "kings-canterbury": {
+      "key": "kings-canterbury",
+      "name": "King's Canterbury",
+      "city": "Canterbury",
+      "domain": "kings-school.co.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.kings-school.co.uk/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kings-school.co.uk/favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kings-school.co.uk/favicon-16x16.png",
+          "origin": "site-icon",
+          "quality": 38.4,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kings-school.co.uk/android-chrome-192x192.png",
+          "origin": "site-manifest",
+          "quality": 265.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kings-school.co.uk/android-chrome-512x512.png",
+          "origin": "site-manifest",
+          "quality": 633.8,
+          "width": 512,
+          "height": 512,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kings-school.co.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.kings-school.co.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=kings-school.co.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.kings-school.co.uk/",
+      "file": "kings-canterbury.webp",
+      "source": "https://www.kings-school.co.uk/android-chrome-512x512.png",
+      "origin": "site-manifest",
+      "width": 512,
+      "height": 512,
+      "kind": "raster"
+    },
+    "charterhouse": {
+      "key": "charterhouse",
+      "name": "Charterhouse",
+      "city": "Godalming",
+      "domain": "charterhouse.org.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://charterhouse.org.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://charterhouse.org.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://charterhouse.org.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=charterhouse.org.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 83.2,
+          "width": 64,
+          "height": 64,
+          "kind": "raster"
+        }
+      ],
+      "homepage": null,
+      "file": "charterhouse.webp",
+      "source": "https://www.google.com/s2/favicons?domain=charterhouse.org.uk&sz=128",
+      "origin": "domain-icon-fallback",
+      "width": 64,
+      "height": 64,
+      "kind": "raster"
+    },
+    "marlborough": {
+      "key": "marlborough",
+      "name": "Marlborough College",
+      "city": "Marlborough",
+      "domain": "marlboroughcollege.org",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.marlboroughcollege.org/wp-content/uploads/2021/01/cropped-Marlborough_College_Logo-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.marlboroughcollege.org/wp-content/uploads/2021/01/cropped-Marlborough_College_Logo-192x192.png",
+          "origin": "site-icon",
+          "quality": 240.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.marlboroughcollege.org/wp-content/uploads/2021/01/cropped-Marlborough_College_Logo-180x180.png",
+          "origin": "site-icon",
+          "quality": 235.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.marlboroughcollege.org/favicon.ico",
+          "origin": "site-common",
+          "quality": 52.0,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.marlboroughcollege.org/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.marlboroughcollege.org/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=marlboroughcollege.org&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.marlboroughcollege.org/",
+      "file": "marlborough.webp",
+      "source": "https://www.marlboroughcollege.org/wp-content/uploads/2021/01/cropped-Marlborough_College_Logo-192x192.png",
+      "origin": "site-icon",
+      "width": 192,
+      "height": 192,
+      "kind": "raster"
+    },
+    "st-edwards-oxford": {
+      "key": "st-edwards-oxford",
+      "name": "St Edward's Oxford",
+      "city": "Oxford",
+      "domain": "stedwards.oxon.sch.uk",
+      "ok": false,
+      "tried": [
+        {
+          "url": "https://stedwards.oxon.sch.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://stedwards.oxon.sch.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://stedwards.oxon.sch.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=stedwards.oxon.sch.uk&sz=128",
+          "error": "download failed"
+        }
+      ],
+      "homepage": null
+    },
+    "dragon-school": {
+      "key": "dragon-school",
+      "name": "Dragon School",
+      "city": "Oxford",
+      "domain": "dragonschool.org",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://cdn-ildmdne.nitrocdn.com/QztDTVWkkVpGIDTrUmGlrxFcwLBSVVju/assets/images/optimized/rev-70deaaf/www.dragonschool.org/wp-content/uploads/2023/09/cropped-Dragon-Favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://cdn-ildmdne.nitrocdn.com/QztDTVWkkVpGIDTrUmGlrxFcwLBSVVju/assets/images/optimized/rev-70deaaf/www.dragonschool.org/wp-content/uploads/2023/09/cropped-Dragon-Favicon-192x192.png",
+          "origin": "site-icon",
+          "quality": 240.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://cdn-ildmdne.nitrocdn.com/QztDTVWkkVpGIDTrUmGlrxFcwLBSVVju/assets/images/optimized/rev-70deaaf/www.dragonschool.org/wp-content/uploads/2023/09/cropped-Dragon-Favicon-180x180.png",
+          "origin": "site-icon",
+          "quality": 235.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.dragonschool.org/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.dragonschool.org/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.dragonschool.org/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=dragonschool.org&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.dragonschool.org/",
+      "file": "dragon-school.webp",
+      "source": "https://cdn-ildmdne.nitrocdn.com/QztDTVWkkVpGIDTrUmGlrxFcwLBSVVju/assets/images/optimized/rev-70deaaf/www.dragonschool.org/wp-content/uploads/2023/09/cropped-Dragon-Favicon-192x192.png",
+      "origin": "site-icon",
+      "width": 192,
+      "height": 192,
+      "kind": "raster"
+    },
+    "christ-church-cathedral": {
+      "key": "christ-church-cathedral",
+      "name": "Christ Church Cathedral",
+      "city": "Oxford",
+      "domain": "cccs.org.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.cccs.org.uk/_site/images/favicons/favicon.ico",
+          "origin": "site-icon",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.cccs.org.uk/_site/images/favicons/favicon.png",
+          "origin": "site-icon",
+          "quality": 325.0,
+          "width": 270,
+          "height": 270,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.cccs.org.uk/favicon.ico",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.cccs.org.uk/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.cccs.org.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=cccs.org.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.cccs.org.uk/",
+      "file": "christ-church-cathedral.webp",
+      "source": "https://www.cccs.org.uk/_site/images/favicons/favicon.png",
+      "origin": "site-icon",
+      "width": 270,
+      "height": 270,
+      "kind": "raster"
+    },
+    "abingdon": {
+      "key": "abingdon",
+      "name": "Abingdon School",
+      "city": "Abingdon",
+      "domain": "abingdon.org.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://www.abingdon.org.uk/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.abingdon.org.uk/favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.abingdon.org.uk/favicon-16x16.png",
+          "origin": "site-icon",
+          "quality": 38.4,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.abingdon.org.uk/android-chrome-192x192.png",
+          "origin": "site-manifest",
+          "quality": 265.8,
+          "width": 192,
+          "height": 192,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.abingdon.org.uk/android-chrome-256x256.png",
+          "origin": "site-manifest",
+          "quality": 339.4,
+          "width": 256,
+          "height": 256,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.abingdon.org.uk/safari-pinned-tab.svg",
+          "origin": "site-icon",
+          "quality": 285.0,
+          "width": 260,
+          "height": 260,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.abingdon.org.uk/favicon.ico",
+          "origin": "site-common",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.abingdon.org.uk/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=abingdon.org.uk&sz=128",
+          "origin": "domain-icon-fallback",
+          "quality": 147.2,
+          "width": 128,
+          "height": 128,
+          "kind": "raster"
+        }
+      ],
+      "homepage": "https://www.abingdon.org.uk/",
+      "file": "abingdon.webp",
+      "source": "https://www.abingdon.org.uk/android-chrome-256x256.png",
+      "origin": "site-manifest",
+      "width": 256,
+      "height": 256,
+      "kind": "raster"
+    },
+    "headington-rye": {
+      "key": "headington-rye",
+      "name": "Headington Rye",
+      "city": "Oxford",
+      "domain": "headingtonrye.co.uk",
+      "ok": true,
+      "tried": [
+        {
+          "url": "https://2cadb912.delivery.rocketcdn.me/wp-content/themes/headington/assets/img/favicons/apple-touch-icon.png",
+          "origin": "site-icon",
+          "quality": 262.0,
+          "width": 180,
+          "height": 180,
+          "kind": "raster"
+        },
+        {
+          "url": "https://2cadb912.delivery.rocketcdn.me/wp-content/themes/headington/assets/img/favicons/favicon-32x32.png",
+          "origin": "site-icon",
+          "quality": 56.8,
+          "width": 32,
+          "height": 32,
+          "kind": "raster"
+        },
+        {
+          "url": "https://2cadb912.delivery.rocketcdn.me/wp-content/themes/headington/assets/img/favicons/favicon-16x16.png",
+          "origin": "site-icon",
+          "quality": 38.4,
+          "width": 16,
+          "height": 16,
+          "kind": "raster"
+        },
+        {
+          "url": "https://2cadb912.delivery.rocketcdn.me/android-chrome-192x192.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://2cadb912.delivery.rocketcdn.me/android-chrome-512x512.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://2cadb912.delivery.rocketcdn.me/wp-content/themes/headington/assets/img/favicons/safari-pinned-tab.svg",
+          "origin": "site-icon",
+          "quality": 285.0,
+          "width": 700,
+          "height": 700,
+          "kind": "svg"
+        },
+        {
+          "url": "https://www.headingtonschool.com/favicon.ico",
+          "origin": "site-common",
+          "quality": 68.0,
+          "width": 48,
+          "height": 48,
+          "kind": "raster"
+        },
+        {
+          "url": "https://www.headingtonschool.com/apple-touch-icon.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.headingtonschool.com/apple-touch-icon-precomposed.png",
+          "error": "download failed"
+        },
+        {
+          "url": "https://www.google.com/s2/favicons?domain=headingtonrye.co.uk&sz=128",
+          "error": "download failed"
+        }
+      ],
+      "homepage": "https://www.headingtonschool.com/",
+      "file": "headington-rye.svg",
+      "source": "https://2cadb912.delivery.rocketcdn.me/wp-content/themes/headington/assets/img/favicons/safari-pinned-tab.svg",
+      "origin": "site-icon",
+      "width": 700,
+      "height": 700,
+      "kind": "svg"
+    }
+  }
+}
