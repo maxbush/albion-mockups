@@ -406,7 +406,7 @@
   padding: 28px var(--gutter) 40px;
 }
 
-@media (min-width: 1320px) {
+@media (min-width: 1024px) {
   .nav {
     display: block;
   }
@@ -422,8 +422,8 @@
   }
 }
 
-/* 1320–1599 px: tighter items and the short call to action, so six items + button + language fit one line */
-@media (min-width: 1320px) and (max-width: 1599px) {
+/* 1024–1599 px: tighter items and the short call to action, so six items + button + language fit one line */
+@media (min-width: 1024px) and (max-width: 1599px) {
   .navButton {
     padding: 0 8px;
     gap: 7px;
@@ -445,6 +445,37 @@
   }
   .brandLogo {
     width: 138px;
+  }
+}
+
+
+/* 1024–1319 px: extra compression so 8 items + button + language fit below the old 1320 breakpoint */
+@media (min-width: 1024px) and (max-width: 1319px) {
+  .navButton {
+    padding: 0 6px;
+    gap: 5px;
+    font-size: 12px;
+  }
+  .navButton::after {
+    left: 6px;
+    right: 6px;
+  }
+  .navToggle {
+    width: 15px;
+  }
+  .brandLogo {
+    width: 118px;
+  }
+  .cta {
+    padding: 0 10px;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+  }
+  .lang {
+    margin-left: 8px;
+  }
+  .langLink {
+    padding: 6px 5px;
   }
 }
 
@@ -502,7 +533,7 @@
   border: 1px solid rgba(240, 235, 221, 0.2);
 }
 
-@media (min-width: 1320px) {
+@media (min-width: 1024px) {
   .lang {
     display: inline-flex;
   }
