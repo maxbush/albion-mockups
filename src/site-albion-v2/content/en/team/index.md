@@ -4,7 +4,7 @@ url_pair: /ru/komanda/
 lang: en
 page_type: trust
 title: Our Team: Consultants, Academics and Tutors | ALBION Oxford
-description: Meet ALBION's co-founders, Academic Director, Director of Development, Head of Tutor Recruitment and consultants: their qualifications and experience. Over 150 tutors across time zones.
+description: Meet ALBION's co-founders, Academic Director, Head of Development, Head of Tutor Recruitment and consultants: their qualifications and experience. Over 150 tutors across time zones.
 publish: true
 ---
 
@@ -12,7 +12,7 @@ publish: true
 
 Every area of ALBION's work is led by named specialists, and who you work with depends on your goals. The leadership team brings more than 20 years of professional experience in international education. Consultants, mentors and tutors work with students and adult clients. Below you can read about the people who lead each area and what they do.
 
-## Anfisa Bashkirova, MSc (Oxon)
+## Anfisa Bashkirova
 
 ![Anfisa Bashkirova](/images/team/team-anfisa-bashkirova.webp)
 
@@ -24,17 +24,17 @@ Co-founder and Head of Individual Tuition. Anfisa supports applications to unive
 
 Co-founder and Head of Guardianship. Altynay specialises in admission to British independent schools and has worked in school consultancy since 2010, guiding families from the initial profile assessment through examinations and interviews to the final decision. Her legal training (LLM in International Law) strengthens professional communication between families and schools. She knows the system from two sides: as a consultant, and as a mother whose sons were educated at leading schools in England.
 
+## Vladimir Ivanov-Krymskiy, MSc
+
+![Vladimir Ivanov-Krymskiy](/images/team/team-vladimir-ivanov-krymskiy.webp)
+
+Head of Development. Vladimir oversees ALBION's strategic development and partnerships, and brings more than 15 years of experience in business development and educational initiatives. He holds a master's degree from a British business school. He founded a language school of his own and has worked with British educational institutions, so he understands education not only from the client's side but also from the inside, as a founder.
+
 ## William Knox, MA, MLitt, MSc
 
 ![William Knox](/images/team/team-william-knox.webp)
 
 Academic Director. William supports applications to universities in the UK, the US and Europe, as well as to postgraduate and executive education programmes, and oversees the preparation of applications, academic essays and personal statements. He holds an MA (Hons) in English from the University of Aberdeen, an MLitt in Creative Writing from the University of Glasgow and an MSc in Education Studies. He previously served as Director of an English language school in Germany and has worked as an editor and journalist.
-
-## Vladimir Ivanov-Krymskiy, MSc
-
-![Vladimir Ivanov-Krymskiy](/images/team/team-vladimir-ivanov-krymskiy.webp)
-
-Director of Development. Vladimir oversees ALBION's strategic development and partnerships, and brings more than 15 years of experience in business development and educational initiatives. He holds a master's degree from a British business school. He founded a language school of his own and has worked with British educational institutions, so he understands education not only from the client's side but also from the inside, as a founder.
 
 ## Jonathan Mintram, BA (Hons), CELTA
 
