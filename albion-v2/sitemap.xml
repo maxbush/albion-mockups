@@ -1,627 +1,745 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://dev.albion-consult.com/about/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/about/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/o-kompanii/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/about/"/>
+    <loc>https://albion-consult.com/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/about/mission/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/about/mission/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/o-kompanii/missiya/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/about/mission/"/>
+    <loc>https://albion-consult.com/ru/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/about/results/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/about/results/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/o-kompanii/rezultaty/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/about/results/"/>
+    <loc>https://albion-consult.com/about/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/o-kompanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/about/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/apply/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/apply/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/anketa/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/apply/"/>
+    <loc>https://albion-consult.com/about/mission/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/about/mission/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/o-kompanii/missiya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/about/mission/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/assessment/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/assessment/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/akademicheskaya-otsenka/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/assessment/"/>
+    <loc>https://albion-consult.com/about/results/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/about/results/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/o-kompanii/rezultaty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/about/results/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/assessment/apt/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/assessment/apt/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/akademicheskaya-otsenka/apt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/assessment/apt/"/>
+    <loc>https://albion-consult.com/apply/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/apply/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/anketa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/apply/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/"/>
+    <loc>https://albion-consult.com/assessment/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/assessment/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/akademicheskaya-otsenka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/assessment/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/blog/11-plus-exam/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/11-plus-exam/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/ekzamen-11-plus/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/11-plus-exam/"/>
+    <loc>https://albion-consult.com/assessment/apt/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/assessment/apt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/akademicheskaya-otsenka/apt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/assessment/apt/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/blog/a-level-or-ib/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/a-level-or-ib/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/a-level-ili-ib/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/a-level-or-ib/"/>
+    <loc>https://albion-consult.com/blog/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/blog/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/blog/cost-of-british-education/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/cost-of-british-education/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/stoimost-obrazovaniya-v-britanii/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/cost-of-british-education/"/>
+    <loc>https://albion-consult.com/blog/11-plus-exam/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/blog/11-plus-exam/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/blog/ekzamen-11-plus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/blog/11-plus-exam/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/blog/oxford-acceptance-rate/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/oxford-acceptance-rate/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/skolko-postupaet-v-oksford/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/oxford-acceptance-rate/"/>
+    <loc>https://albion-consult.com/blog/a-level-or-ib/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/blog/a-level-or-ib/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/blog/a-level-ili-ib/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/blog/a-level-or-ib/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/career-guidance/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/career-guidance/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/karernoe-orientirovanie/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/career-guidance/"/>
+    <loc>https://albion-consult.com/blog/cost-of-british-education/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/blog/cost-of-british-education/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/blog/stoimost-obrazovaniya-v-britanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/blog/cost-of-british-education/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/cases/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/cases/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/kejsy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/cases/"/>
+    <loc>https://albion-consult.com/blog/oxford-acceptance-rate/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/blog/oxford-acceptance-rate/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/blog/skolko-postupaet-v-oksford/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/blog/oxford-acceptance-rate/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/contact/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/contact/"/>
+    <loc>https://albion-consult.com/career-guidance/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/career-guidance/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/karernoe-orientirovanie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/career-guidance/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/events/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/events/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/sobytiya/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/events/"/>
+    <loc>https://albion-consult.com/cases/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/kejsy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/cases/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/events/open-day/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/events/open-day/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/sobytiya/den-otkrytyh-dverey/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/events/open-day/"/>
+    <loc>https://albion-consult.com/contact/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/contact/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/executive-education/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/executive-education/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/executive-obrazovanie/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/executive-education/"/>
+    <loc>https://albion-consult.com/events/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/events/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/sobytiya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/events/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/executive-education/management-programmes/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/executive-education/management-programmes/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/executive-obrazovanie/upravlencheskie-programmy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/executive-education/management-programmes/"/>
+    <loc>https://albion-consult.com/events/open-day/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/events/open-day/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/sobytiya/den-otkrytyh-dverey/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/events/open-day/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/executive-education/mba/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/executive-education/mba/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/executive-obrazovanie/mba/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/executive-education/mba/"/>
+    <loc>https://albion-consult.com/executive-education/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/executive-education/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/executive-obrazovanie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/executive-education/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/executive-education/mba/oxford-executive-mba/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/executive-education/mba/oxford-executive-mba/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/executive-obrazovanie/mba/oksford-emba/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/executive-education/mba/oxford-executive-mba/"/>
+    <loc>https://albion-consult.com/executive-education/management-programmes/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/executive-education/management-programmes/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/executive-obrazovanie/upravlencheskie-programmy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/executive-education/management-programmes/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/executive-education/mba/oxford-said/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/executive-education/mba/oxford-said/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/executive-obrazovanie/mba/oksford-said/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/executive-education/mba/oxford-said/"/>
+    <loc>https://albion-consult.com/executive-education/mba/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/executive-education/mba/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/executive-obrazovanie/mba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/executive-education/mba/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/language-preparation/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/language-preparation/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/yazykovaya-podgotovka/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/language-preparation/"/>
+    <loc>https://albion-consult.com/executive-education/mba/oxford-executive-mba/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/executive-education/mba/oxford-executive-mba/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/executive-obrazovanie/mba/oksford-emba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/executive-education/mba/oxford-executive-mba/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/privacy/"/>
+    <loc>https://albion-consult.com/executive-education/mba/oxford-said/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/executive-education/mba/oxford-said/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/executive-obrazovanie/mba/oksford-said/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/executive-education/mba/oxford-said/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/private-schools/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/private-schools/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/chastnye-shkoly/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/private-schools/"/>
+    <loc>https://albion-consult.com/language-preparation/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/language-preparation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/yazykovaya-podgotovka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/language-preparation/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/private-schools/boarding/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/private-schools/boarding/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/chastnye-shkoly/pansiony/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/private-schools/boarding/"/>
+    <loc>https://albion-consult.com/privacy/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/privacy/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/private-schools/day-schools/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/private-schools/day-schools/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/chastnye-shkoly/dnevnye-shkoly/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/private-schools/day-schools/"/>
+    <loc>https://albion-consult.com/private-schools/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/private-schools/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/chastnye-shkoly/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/private-schools/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/private-schools/entrance-exams/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/private-schools/entrance-exams/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/chastnye-shkoly/vstupitelnye-ekzameny/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/private-schools/entrance-exams/"/>
+    <loc>https://albion-consult.com/private-schools/boarding/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/private-schools/boarding/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/chastnye-shkoly/pansiony/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/private-schools/boarding/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/private-schools/guardianship/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/private-schools/guardianship/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/chastnye-shkoly/opeka/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/private-schools/guardianship/"/>
+    <loc>https://albion-consult.com/private-schools/day-schools/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/private-schools/day-schools/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/chastnye-shkoly/dnevnye-shkoly/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/private-schools/day-schools/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/resources/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/resources/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/resursy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/resources/"/>
+    <loc>https://albion-consult.com/private-schools/entrance-exams/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/private-schools/entrance-exams/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/chastnye-shkoly/vstupitelnye-ekzameny/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/private-schools/entrance-exams/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/resources/entrance-tests-guide/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/resources/entrance-tests-guide/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/resursy/gid-po-testam/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/resources/entrance-tests-guide/"/>
+    <loc>https://albion-consult.com/private-schools/guardianship/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/private-schools/guardianship/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/chastnye-shkoly/opeka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/private-schools/guardianship/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/resources/interview-guide/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/resources/interview-guide/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/resursy/gid-po-intervyu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/resources/interview-guide/"/>
+    <loc>https://albion-consult.com/resources/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/resources/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/resursy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/resources/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/resources/parents-guide/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/resources/parents-guide/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/resursy/gid-dlya-roditeley/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/resources/parents-guide/"/>
+    <loc>https://albion-consult.com/resources/entrance-tests-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/resources/entrance-tests-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/resursy/gid-po-testam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/resources/entrance-tests-guide/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/reviews/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/reviews/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/otzyvy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/reviews/"/>
+    <loc>https://albion-consult.com/resources/interview-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/resources/interview-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/resursy/gid-po-intervyu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/resources/interview-guide/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/akademicheskaya-otsenka/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/akademicheskaya-otsenka/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/assessment/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/assessment/"/>
+    <loc>https://albion-consult.com/resources/parents-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/resources/parents-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/resursy/gid-dlya-roditeley/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/resources/parents-guide/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/akademicheskaya-otsenka/apt/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/akademicheskaya-otsenka/apt/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/assessment/apt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/assessment/apt/"/>
+    <loc>https://albion-consult.com/reviews/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/otzyvy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/reviews/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/anketa/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/anketa/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/apply/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/apply/"/>
+    <loc>https://albion-consult.com/ru/akademicheskaya-otsenka/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/akademicheskaya-otsenka/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/assessment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/assessment/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/"/>
+    <loc>https://albion-consult.com/ru/akademicheskaya-otsenka/apt/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/akademicheskaya-otsenka/apt/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/assessment/apt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/assessment/apt/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/blog/a-level-ili-ib/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/a-level-ili-ib/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/a-level-or-ib/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/a-level-or-ib/"/>
+    <loc>https://albion-consult.com/ru/anketa/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/anketa/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/apply/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/apply/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/blog/ekzamen-11-plus/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/ekzamen-11-plus/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/11-plus-exam/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/11-plus-exam/"/>
+    <loc>https://albion-consult.com/ru/blog/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/blog/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/blog/skolko-postupaet-v-oksford/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/skolko-postupaet-v-oksford/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/oxford-acceptance-rate/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/oxford-acceptance-rate/"/>
+    <loc>https://albion-consult.com/ru/blog/a-level-ili-ib/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/blog/a-level-ili-ib/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/blog/a-level-or-ib/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/blog/a-level-or-ib/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/blog/stoimost-obrazovaniya-v-britanii/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/blog/stoimost-obrazovaniya-v-britanii/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/blog/cost-of-british-education/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/blog/cost-of-british-education/"/>
+    <loc>https://albion-consult.com/ru/blog/ekzamen-11-plus/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/blog/ekzamen-11-plus/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/blog/11-plus-exam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/blog/11-plus-exam/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/chastnye-shkoly/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/chastnye-shkoly/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/private-schools/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/private-schools/"/>
+    <loc>https://albion-consult.com/ru/blog/skolko-postupaet-v-oksford/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/blog/skolko-postupaet-v-oksford/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/blog/oxford-acceptance-rate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/blog/oxford-acceptance-rate/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/chastnye-shkoly/dnevnye-shkoly/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/chastnye-shkoly/dnevnye-shkoly/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/private-schools/day-schools/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/private-schools/day-schools/"/>
+    <loc>https://albion-consult.com/ru/blog/stoimost-obrazovaniya-v-britanii/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/blog/stoimost-obrazovaniya-v-britanii/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/blog/cost-of-british-education/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/blog/cost-of-british-education/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/chastnye-shkoly/opeka/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/chastnye-shkoly/opeka/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/private-schools/guardianship/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/private-schools/guardianship/"/>
+    <loc>https://albion-consult.com/ru/chastnye-shkoly/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/chastnye-shkoly/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/private-schools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/private-schools/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/chastnye-shkoly/pansiony/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/chastnye-shkoly/pansiony/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/private-schools/boarding/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/private-schools/boarding/"/>
+    <loc>https://albion-consult.com/ru/chastnye-shkoly/dnevnye-shkoly/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/chastnye-shkoly/dnevnye-shkoly/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/private-schools/day-schools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/private-schools/day-schools/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/chastnye-shkoly/vstupitelnye-ekzameny/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/chastnye-shkoly/vstupitelnye-ekzameny/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/private-schools/entrance-exams/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/private-schools/entrance-exams/"/>
+    <loc>https://albion-consult.com/ru/chastnye-shkoly/opeka/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/chastnye-shkoly/opeka/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/private-schools/guardianship/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/private-schools/guardianship/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/domashnee-obuchenie/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/domashnee-obuchenie/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/homeschooling/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/homeschooling/"/>
+    <loc>https://albion-consult.com/ru/chastnye-shkoly/pansiony/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/chastnye-shkoly/pansiony/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/private-schools/boarding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/private-schools/boarding/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/executive-obrazovanie/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/executive-obrazovanie/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/executive-education/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/executive-education/"/>
+    <loc>https://albion-consult.com/ru/chastnye-shkoly/vstupitelnye-ekzameny/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/chastnye-shkoly/vstupitelnye-ekzameny/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/private-schools/entrance-exams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/private-schools/entrance-exams/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/executive-obrazovanie/mba/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/executive-obrazovanie/mba/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/executive-education/mba/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/executive-education/mba/"/>
+    <loc>https://albion-consult.com/ru/domashnee-obuchenie/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/domashnee-obuchenie/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/homeschooling/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/homeschooling/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/executive-obrazovanie/mba/oksford-emba/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/executive-obrazovanie/mba/oksford-emba/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/executive-education/mba/oxford-executive-mba/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/executive-education/mba/oxford-executive-mba/"/>
+    <loc>https://albion-consult.com/ru/executive-obrazovanie/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/executive-obrazovanie/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/executive-education/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/executive-education/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/executive-obrazovanie/mba/oksford-said/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/executive-obrazovanie/mba/oksford-said/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/executive-education/mba/oxford-said/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/executive-education/mba/oxford-said/"/>
+    <loc>https://albion-consult.com/ru/executive-obrazovanie/mba/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/executive-obrazovanie/mba/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/executive-education/mba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/executive-education/mba/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/executive-obrazovanie/upravlencheskie-programmy/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/executive-obrazovanie/upravlencheskie-programmy/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/executive-education/management-programmes/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/executive-education/management-programmes/"/>
+    <loc>https://albion-consult.com/ru/executive-obrazovanie/mba/oksford-emba/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/executive-obrazovanie/mba/oksford-emba/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/executive-education/mba/oxford-executive-mba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/executive-education/mba/oxford-executive-mba/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/karernoe-orientirovanie/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/karernoe-orientirovanie/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/career-guidance/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/career-guidance/"/>
+    <loc>https://albion-consult.com/ru/executive-obrazovanie/mba/oksford-said/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/executive-obrazovanie/mba/oksford-said/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/executive-education/mba/oxford-said/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/executive-education/mba/oxford-said/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/kejsy/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/kejsy/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/cases/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/cases/"/>
+    <loc>https://albion-consult.com/ru/executive-obrazovanie/upravlencheskie-programmy/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/executive-obrazovanie/upravlencheskie-programmy/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/executive-education/management-programmes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/executive-education/management-programmes/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/komanda/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/komanda/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/team/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/team/"/>
+    <loc>https://albion-consult.com/ru/karernoe-orientirovanie/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/karernoe-orientirovanie/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/career-guidance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/career-guidance/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/kontakty/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/contact/"/>
+    <loc>https://albion-consult.com/ru/kejsy/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/kejsy/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/cases/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/letnie-shkoly/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/letnie-shkoly/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/summer-schools/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/summer-schools/"/>
+    <loc>https://albion-consult.com/ru/komanda/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/komanda/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/team/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/letnie-shkoly/oksford/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/letnie-shkoly/oksford/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/summer-schools/oxford/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/summer-schools/oxford/"/>
+    <loc>https://albion-consult.com/ru/kontakty/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/contact/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/o-kompanii/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/o-kompanii/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/about/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/about/"/>
+    <loc>https://albion-consult.com/ru/letnie-shkoly/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/letnie-shkoly/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/summer-schools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/summer-schools/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/o-kompanii/missiya/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/o-kompanii/missiya/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/about/mission/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/about/mission/"/>
+    <loc>https://albion-consult.com/ru/letnie-shkoly/oksford/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/letnie-shkoly/oksford/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/summer-schools/oxford/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/summer-schools/oxford/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/o-kompanii/rezultaty/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/o-kompanii/rezultaty/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/about/results/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/about/results/"/>
+    <loc>https://albion-consult.com/ru/o-kompanii/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/o-kompanii/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/about/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/otzyvy/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/otzyvy/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/reviews/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/reviews/"/>
+    <loc>https://albion-consult.com/ru/o-kompanii/missiya/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/o-kompanii/missiya/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/about/mission/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/about/mission/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/postuplenie-v-universitety/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/"/>
+    <loc>https://albion-consult.com/ru/o-kompanii/rezultaty/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/o-kompanii/rezultaty/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/about/results/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/about/results/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/postuplenie-v-universitety/doktorantura/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/doktorantura/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/phd/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/phd/"/>
+    <loc>https://albion-consult.com/ru/otzyvy/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/otzyvy/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/reviews/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/postuplenie-v-universitety/ekzameny/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/ekzameny/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/admissions-tests/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/admissions-tests/"/>
+    <loc>https://albion-consult.com/ru/postuplenie-v-universitety/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/postuplenie-v-universitety/evropa/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/evropa/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/europe/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/europe/"/>
+    <loc>https://albion-consult.com/ru/postuplenie-v-universitety/doktorantura/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/doktorantura/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/phd/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/phd/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/postuplenie-v-universitety/magistratura/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/magistratura/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/masters/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/masters/"/>
+    <loc>https://albion-consult.com/ru/postuplenie-v-universitety/ekzameny/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/ekzameny/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/admissions-tests/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/admissions-tests/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/postuplenie-v-universitety/motivatsionnoe-pismo/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/motivatsionnoe-pismo/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/personal-statement/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/personal-statement/"/>
+    <loc>https://albion-consult.com/ru/postuplenie-v-universitety/evropa/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/evropa/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/europe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/europe/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/postuplenie-v-universitety/oksbridzh/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/oksbridzh/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/oxbridge/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/oxbridge/"/>
+    <loc>https://albion-consult.com/ru/postuplenie-v-universitety/magistratura/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/magistratura/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/masters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/masters/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/postuplenie-v-universitety/ssha/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/ssha/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/usa/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/usa/"/>
+    <loc>https://albion-consult.com/ru/postuplenie-v-universitety/motivatsionnoe-pismo/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/motivatsionnoe-pismo/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/personal-statement/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/personal-statement/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/postuplenie-v-universitety/ucas/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/ucas/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/ucas/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/ucas/"/>
+    <loc>https://albion-consult.com/ru/postuplenie-v-universitety/oksbridzh/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/oksbridzh/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/oxbridge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/oxbridge/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/privacy/"/>
+    <loc>https://albion-consult.com/ru/postuplenie-v-universitety/ssha/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/ssha/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/usa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/usa/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/repetitory/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/"/>
+    <loc>https://albion-consult.com/ru/postuplenie-v-universitety/ucas/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/ucas/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/ucas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/ucas/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/repetitory/a-level/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/a-level/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/a-level/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/a-level/"/>
+    <loc>https://albion-consult.com/ru/privacy/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/privacy/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/repetitory/gcse/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/gcse/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/gcse/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/gcse/"/>
+    <loc>https://albion-consult.com/ru/repetitory/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/repetitory/ib/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/ib/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/ib/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/ib/"/>
+    <loc>https://albion-consult.com/ru/repetitory/a-level/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/a-level/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/a-level/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/a-level/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/repetitory/intensivy/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/intensivy/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/revision-courses/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/revision-courses/"/>
+    <loc>https://albion-consult.com/ru/repetitory/gcse/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/gcse/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/gcse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/gcse/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/repetitory/intensivy/paskha/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/intensivy/paskha/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/revision-courses/easter/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/revision-courses/easter/"/>
+    <loc>https://albion-consult.com/ru/repetitory/ib/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/ib/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/ib/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/ib/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/resursy/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/resursy/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/resources/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/resources/"/>
+    <loc>https://albion-consult.com/ru/repetitory/intensivy/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/intensivy/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/revision-courses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/revision-courses/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/resursy/gid-dlya-roditeley/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/resursy/gid-dlya-roditeley/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/resources/parents-guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/resources/parents-guide/"/>
+    <loc>https://albion-consult.com/ru/repetitory/intensivy/paskha/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/intensivy/paskha/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/revision-courses/easter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/revision-courses/easter/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/resursy/gid-po-intervyu/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/resursy/gid-po-intervyu/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/resources/interview-guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/resources/interview-guide/"/>
+    <loc>https://albion-consult.com/ru/resursy/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/resursy/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/resources/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/resources/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/resursy/gid-po-testam/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/resursy/gid-po-testam/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/resources/entrance-tests-guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/resources/entrance-tests-guide/"/>
+    <loc>https://albion-consult.com/ru/resursy/gid-dlya-roditeley/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/resursy/gid-dlya-roditeley/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/resources/parents-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/resources/parents-guide/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/sobytiya/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/sobytiya/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/events/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/events/"/>
+    <loc>https://albion-consult.com/ru/resursy/gid-po-intervyu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/resursy/gid-po-intervyu/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/resources/interview-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/resources/interview-guide/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/sobytiya/den-otkrytyh-dverey/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/sobytiya/den-otkrytyh-dverey/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/events/open-day/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/events/open-day/"/>
+    <loc>https://albion-consult.com/ru/resursy/gid-po-testam/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/resursy/gid-po-testam/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/resources/entrance-tests-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/resources/entrance-tests-guide/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/ru/yazykovaya-podgotovka/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/yazykovaya-podgotovka/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/language-preparation/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/language-preparation/"/>
+    <loc>https://albion-consult.com/ru/sobytiya/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/sobytiya/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/events/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/events/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/summer-schools/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/summer-schools/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/letnie-shkoly/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/summer-schools/"/>
+    <loc>https://albion-consult.com/ru/sobytiya/den-otkrytyh-dverey/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/sobytiya/den-otkrytyh-dverey/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/events/open-day/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/events/open-day/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/summer-schools/oxford/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/summer-schools/oxford/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/letnie-shkoly/oksford/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/summer-schools/oxford/"/>
+    <loc>https://albion-consult.com/ru/yazykovaya-podgotovka/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/yazykovaya-podgotovka/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/language-preparation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/language-preparation/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/team/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/team/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/komanda/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/team/"/>
+    <loc>https://albion-consult.com/summer-schools/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/summer-schools/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/letnie-shkoly/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/summer-schools/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/tutors/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/"/>
+    <loc>https://albion-consult.com/summer-schools/oxford/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/summer-schools/oxford/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/letnie-shkoly/oksford/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/summer-schools/oxford/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/tutors/a-level/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/a-level/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/a-level/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/a-level/"/>
+    <loc>https://albion-consult.com/team/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/team/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/komanda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/team/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/tutors/gcse/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/gcse/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/gcse/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/gcse/"/>
+    <loc>https://albion-consult.com/tutors/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/tutors/homeschooling/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/homeschooling/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/domashnee-obuchenie/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/homeschooling/"/>
+    <loc>https://albion-consult.com/tutors/a-level/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/a-level/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/a-level/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/a-level/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/tutors/ib/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/ib/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/ib/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/ib/"/>
+    <loc>https://albion-consult.com/tutors/gcse/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/gcse/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/gcse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/gcse/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/tutors/revision-courses/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/revision-courses/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/intensivy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/revision-courses/"/>
+    <loc>https://albion-consult.com/tutors/homeschooling/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/homeschooling/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/domashnee-obuchenie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/homeschooling/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/tutors/revision-courses/easter/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/tutors/revision-courses/easter/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/repetitory/intensivy/paskha/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/tutors/revision-courses/easter/"/>
+    <loc>https://albion-consult.com/tutors/ib/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/ib/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/ib/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/ib/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/university-admissions/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/"/>
+    <loc>https://albion-consult.com/tutors/revision-courses/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/revision-courses/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/intensivy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/revision-courses/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/university-admissions/admissions-tests/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/admissions-tests/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/ekzameny/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/admissions-tests/"/>
+    <loc>https://albion-consult.com/tutors/revision-courses/easter/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/tutors/revision-courses/easter/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/repetitory/intensivy/paskha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/tutors/revision-courses/easter/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/university-admissions/europe/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/europe/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/evropa/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/europe/"/>
+    <loc>https://albion-consult.com/university-admissions/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/university-admissions/masters/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/masters/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/magistratura/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/masters/"/>
+    <loc>https://albion-consult.com/university-admissions/admissions-tests/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/admissions-tests/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/ekzameny/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/admissions-tests/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/university-admissions/oxbridge/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/oxbridge/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/oksbridzh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/oxbridge/"/>
+    <loc>https://albion-consult.com/university-admissions/europe/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/europe/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/evropa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/europe/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/university-admissions/personal-statement/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/personal-statement/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/motivatsionnoe-pismo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/personal-statement/"/>
+    <loc>https://albion-consult.com/university-admissions/masters/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/masters/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/magistratura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/masters/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/university-admissions/phd/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/phd/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/doktorantura/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/phd/"/>
+    <loc>https://albion-consult.com/university-admissions/oxbridge/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/oxbridge/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/oksbridzh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/oxbridge/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/university-admissions/ucas/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/ucas/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/ucas/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/ucas/"/>
+    <loc>https://albion-consult.com/university-admissions/personal-statement/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/personal-statement/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/motivatsionnoe-pismo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/personal-statement/"/>
   </url>
   <url>
-    <loc>https://dev.albion-consult.com/university-admissions/usa/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://dev.albion-consult.com/university-admissions/usa/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dev.albion-consult.com/ru/postuplenie-v-universitety/ssha/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev.albion-consult.com/university-admissions/usa/"/>
+    <loc>https://albion-consult.com/university-admissions/phd/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/phd/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/doktorantura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/phd/"/>
+  </url>
+  <url>
+    <loc>https://albion-consult.com/university-admissions/ucas/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/ucas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/ucas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/ucas/"/>
+  </url>
+  <url>
+    <loc>https://albion-consult.com/university-admissions/usa/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://albion-consult.com/university-admissions/usa/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://albion-consult.com/ru/postuplenie-v-universitety/ssha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albion-consult.com/university-admissions/usa/"/>
   </url>
 </urlset>

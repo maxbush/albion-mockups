@@ -302,7 +302,7 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
                 return (
                   <li key={section.id} className={styles.mItem}>
                     <Link href={section.href} className={styles.mButton} onClick={closeAll}>
-                      <span>{section.label}</span>
+                      <span>{section.short ?? section.label}</span>
                     </Link>
                   </li>
                 );
@@ -316,7 +316,7 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
                     aria-controls={`m-panel-${section.id}`}
                     onClick={() => setMobileSection(expanded ? null : section.id)}
                   >
-                    <span>{section.label}</span>
+                    <span>{section.short ?? section.label}</span>
                     <span className={styles.mPlus} aria-hidden="true" />
                   </button>
                   <div id={`m-panel-${section.id}`} className={styles.mPanel} hidden={!expanded}>
