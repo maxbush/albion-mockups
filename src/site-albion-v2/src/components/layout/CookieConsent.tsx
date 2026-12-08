@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { getDictionary, type Locale } from "@/lib/i18n";
 
 /* Согласие на аналитические cookie (UK PECR/GDPR): opt-in, выбор хранится в localStorage.
@@ -42,19 +43,28 @@ function startAnalytics() {
     gtag("config", GA4_ID, { anonymize_ip: true });
   }
   if (YM_ID) {
-    window.ym =
-      window.ym ||
-      function (...args: unknown[]) {
-        ((window.ym as unknown as { a?: unknown[] }).a =
-          (window.ym as unknown as { a?: unknown[] }).a || []).push(args);
+    const w = window as unknown as { ym?: (...args: unknown[]) => void };
+    if (!w.ym) {
+      const queue = (...args: unknown[]) => {
+        ((queue as unknown as { a?: unknown[] }).a =
+          (queue as unknown as { a?: unknown[] }).a || []).push(args);
       };
-    window.ym(Number(YM_ID), "init", {
-      clickmap: true,
-      trackLinks: true,
-      accurateTrackBounce: true,
+      (queue as unknown as { l?: number }).l = Date.now();
+      w.ym = queue;
+    }
+    const tagSrc = `https://mc.yandex.ru/metrika/tag.js?id=${encodeURIComponent(YM_ID)}`;
+    const alreadyLoaded = Array.from(document.scripts).some((sc) => sc.src === tagSrc);
+    if (!alreadyLoaded) injectScript(tagSrc);
+    window.ym!(Number(YM_ID), "init", {
+      ssr: true,
       webvisor: true,
+      clickmap: true,
+      ecommerce: "dataLayer",
+      referrer: document.referrer,
+      url: window.location.href,
+      accurateTrackBounce: true,
+      trackLinks: true,
     });
-    injectScript("https://mc.yandex.ru/metrika/tag.js");
   }
 }
 
@@ -92,6 +102,23 @@ export default function CookieConsent({ lang }: { lang: Locale }) {
     document.addEventListener("click", onClick);
     return () => document.removeEventListener("click", onClick);
   }, []);
+
+  // SPA-переходы: отправляем hit на каждую смену маршрута.
+  // Первый просмотр не шлём — его отправляет сам tag.js при init.
+  const pathname = usePathname();
+  const firstPathRef = useRef(true);
+  useEffect(() => {
+    if (firstPathRef.current) {
+      firstPathRef.current = false;
+      return;
+    }
+    if (!YM_ID || readConsent() !== "accepted" || typeof window.ym !== "function") return;
+    const url = window.location.href;
+    window.ym(Number(YM_ID), "hit", url, {
+      referer: document.referrer,
+      title: document.title,
+    });
+  }, [pathname]);
 
   const decide = useCallback((next: Choice) => {
     try {
