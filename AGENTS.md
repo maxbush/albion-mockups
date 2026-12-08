@@ -32,3 +32,16 @@ Current known crawler noise: intentional `TBC` text in the home crests block. In
 ## Enquiry form endpoint
 
 `EnquiryForm` posts JSON to `NEXT_PUBLIC_ENQUIRY_ENDPOINT` when that public env var is set at build time. Because the deploy artifact is static, there is no server-side fallback: without the endpoint the form opens a pre-filled email to `info@albionconsult.co.uk` and honestly labels it as an email handoff rather than a submitted enquiry.
+
+## Production build env vars
+
+Production builds (manual deploy to albion-consult.com) use:
+
+```
+SITE_BASE_PATH="" SITE_ORIGIN="https://albion-consult.com" SITE_INDEXABLE="1"
+NEXT_PUBLIC_ENQUIRY_ENDPOINT="https://api.albion-consult.com/enquiry"
+NEXT_PUBLIC_YM_ID="112940153"
+NEXT_PUBLIC_GA4_ID="G-7LFYNETEV9"
+```
+
+CI (dev stand) deliberately builds without the analytics IDs so dev traffic does not pollute production analytics. GA4 loads with consent mode v2 (analytics_storage denied until cookie accept); Yandex Metrika loads fully only after consent. GA4 conversion event: generate_lead fires only on successful endpoint submission.

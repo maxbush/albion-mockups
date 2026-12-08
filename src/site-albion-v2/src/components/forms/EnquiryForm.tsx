@@ -287,6 +287,20 @@ export default function EnquiryForm({
           }),
         });
         if (!response.ok) throw new Error(`Enquiry endpoint returned ${response.status}`);
+        // GA4 conversion — только реально успешная отправка (не honeypot, не mailto-handoff).
+        // Никаких персональных данных полей: только имя формы и локаль страницы.
+        try {
+          const consented = localStorage.getItem("albion-consent") === "accepted";
+          const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+          if (consented && typeof gtag === "function") {
+            gtag("event", "generate_lead", {
+              form_name: kind === "open_day" ? "open_day" : "consultation",
+              page_locale: lang,
+            });
+          }
+        } catch {
+          /* аналитика не должна влиять на форму */
+        }
         finish("done");
         return;
       }

@@ -19,6 +19,7 @@ declare global {
   interface Window {
     dataLayer?: unknown[];
     ym?: (...args: unknown[]) => void;
+    gtag?: (...args: unknown[]) => void;
   }
 }
 
@@ -29,19 +30,48 @@ function injectScript(src: string, async_ = true) {
   document.head.appendChild(el);
 }
 
+// GA4 consent mode v2: тег грузится сразу, но с analytics_storage=denied —
+// ни cookies, ни персональных данных до согласия, только обезличенные пинги.
+// После accept шлём consent update, и GA начинает полноценный сбор.
+let ga4Started = false;
+function initGA4() {
+  if (ga4Started || !GA4_ID) return;
+  ga4Started = true;
+  window.dataLayer = window.dataLayer || [];
+  // ВАЖНО: gtag.js исполняет только записи-arguments, не массивы —
+  // поэтому стрелочную функцию с rest-args использовать нельзя.
+  if (typeof window.gtag !== "function") {
+    window.gtag = function gtag() {
+      // eslint-disable-next-line prefer-rest-params
+      window.dataLayer!.push(arguments);
+    } as unknown as (...args: unknown[]) => void;
+  }
+  window.gtag("consent", "default", {
+    analytics_storage: "denied",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    functionality_storage: "granted",
+    security_storage: "granted",
+    wait_for_update: 500,
+  });
+  window.gtag("js", new Date());
+  window.gtag("config", GA4_ID, { anonymize_ip: true });
+  injectScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA4_ID)}`);
+}
+
+function grantGA4Consent() {
+  if (!GA4_ID || typeof window.gtag !== "function") return;
+  window.gtag("consent", "update", {
+    analytics_storage: "granted",
+  });
+}
+
 let analyticsStarted = false;
 function startAnalytics() {
   if (analyticsStarted) return;
   analyticsStarted = true;
-  if (GA4_ID) {
-    injectScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA4_ID)}`);
-    window.dataLayer = window.dataLayer || [];
-    const gtag = (...args: unknown[]) => {
-      window.dataLayer!.push(args);
-    };
-    gtag("js", new Date());
-    gtag("config", GA4_ID, { anonymize_ip: true });
-  }
+  grantGA4Consent();
   if (YM_ID) {
     const w = window as unknown as { ym?: (...args: unknown[]) => void };
     if (!w.ym) {
@@ -82,6 +112,7 @@ export default function CookieConsent({ lang }: { lang: Locale }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
+    initGA4();
     const existing = readConsent();
     if (existing === "accepted") startAnalytics();
     if (!existing) {
@@ -112,8 +143,18 @@ export default function CookieConsent({ lang }: { lang: Locale }) {
       firstPathRef.current = false;
       return;
     }
-    if (!YM_ID || readConsent() !== "accepted" || typeof window.ym !== "function") return;
     const url = window.location.href;
+    // GA4: enhanced measurement не ловит наши soft-переходы (проверено боем) —
+    // шлём page_view вручную. Первый просмотр не дублируем: его отправил config.
+    // Consent mode сам решает, полное ли это событие или обезличенный пинг.
+    if (GA4_ID && typeof window.gtag === "function") {
+      window.gtag("event", "page_view", {
+        page_location: url,
+        page_title: document.title,
+        page_path: window.location.pathname,
+      });
+    }
+    if (!YM_ID || readConsent() !== "accepted" || typeof window.ym !== "function") return;
     window.ym(Number(YM_ID), "hit", url, {
       referer: document.referrer,
       title: document.title,
