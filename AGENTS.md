@@ -45,3 +45,13 @@ NEXT_PUBLIC_GA4_ID="G-7LFYNETEV9"
 ```
 
 CI (dev stand) deliberately builds without the analytics IDs so dev traffic does not pollute production analytics. GA4 loads with consent mode v2 (analytics_storage denied until cookie accept); Yandex Metrika loads fully only after consent. GA4 conversion event: generate_lead fires only on successful endpoint submission.
+
+## IndexNow
+
+After content deploys to production, ping Bing/Yandex (incl. the index behind ChatGPT search) so new/updated URLs are discovered same-day instead of weeks:
+
+```bash
+cd src/site-albion-v2 && node scripts/indexnow.mjs
+```
+
+The key file `public/528a3b72637fb1a902313399352a6a094c1fbbb7.txt` must stay at the site root (protocol requirement). Google does not support IndexNow — for Google use sitemap + GSC as before.
