@@ -17,7 +17,7 @@ public_folder: /images/uploads
 locale: ru
 collections:
 - name: ru-group0
-  label: RU · Главная и разделы
+  label: RU · Главная и контакты
   delete: false
   create: false
   files:
@@ -26,6 +26,7 @@ collections:
     file: src/site-albion-v2/content/ru/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -60,6 +61,7 @@ collections:
     file: src/site-albion-v2/content/ru/kontakty/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/kontakty/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -94,6 +96,7 @@ collections:
     file: src/site-albion-v2/content/ru/anketa/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/anketa/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -133,6 +136,7 @@ collections:
     file: src/site-albion-v2/content/ru/o-kompanii/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/o-kompanii/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -167,6 +171,7 @@ collections:
     file: src/site-albion-v2/content/ru/o-kompanii/missiya/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/o-kompanii/missiya/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -201,6 +206,7 @@ collections:
     file: src/site-albion-v2/content/ru/o-kompanii/rezultaty/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/o-kompanii/rezultaty/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -235,6 +241,7 @@ collections:
     file: src/site-albion-v2/content/ru/komanda/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/komanda/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -269,6 +276,7 @@ collections:
     file: src/site-albion-v2/content/ru/kejsy/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/kejsy/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -303,6 +311,7 @@ collections:
     file: src/site-albion-v2/content/ru/otzyvy/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/otzyvy/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -342,6 +351,7 @@ collections:
     file: src/site-albion-v2/content/ru/chastnye-shkoly/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/chastnye-shkoly/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -376,6 +386,7 @@ collections:
     file: src/site-albion-v2/content/ru/chastnye-shkoly/pansiony/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/chastnye-shkoly/pansiony/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -410,6 +421,7 @@ collections:
     file: src/site-albion-v2/content/ru/chastnye-shkoly/dnevnye-shkoly/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/chastnye-shkoly/dnevnye-shkoly/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -444,6 +456,7 @@ collections:
     file: src/site-albion-v2/content/ru/chastnye-shkoly/opeka/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/chastnye-shkoly/opeka/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -478,6 +491,7 @@ collections:
     file: src/site-albion-v2/content/ru/akademicheskaya-otsenka/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/akademicheskaya-otsenka/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -512,6 +526,7 @@ collections:
     file: src/site-albion-v2/content/ru/akademicheskaya-otsenka/apt/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/akademicheskaya-otsenka/apt/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -546,6 +561,7 @@ collections:
     file: src/site-albion-v2/content/ru/karernoe-orientirovanie/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/karernoe-orientirovanie/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -580,40 +596,7 @@ collections:
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/index.md
     format: yaml-frontmatter
     extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: postuplenie-v-universitety-oksbridzh
-    label: Как поступить в Оксфорд и Кембридж
-    file: src/site-albion-v2/content/ru/postuplenie-v-universitety/oksbridzh/index.md
-    format: yaml-frontmatter
-    extension: md
+    preview_path: /ru/postuplenie-v-universitety/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -648,6 +631,7 @@ collections:
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/ucas/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/postuplenie-v-universitety/ucas/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -682,6 +666,7 @@ collections:
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/evropa/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/postuplenie-v-universitety/evropa/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -716,6 +701,42 @@ collections:
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/ssha/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/postuplenie-v-universitety/ssha/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: postuplenie-v-universitety-oksbridzh
+    label: Как поступить в Оксфорд и Кембридж
+    file: src/site-albion-v2/content/ru/postuplenie-v-universitety/oksbridzh/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/postuplenie-v-universitety/oksbridzh/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -750,6 +771,7 @@ collections:
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/motivatsionnoe-pismo/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/postuplenie-v-universitety/motivatsionnoe-pismo/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -789,142 +811,7 @@ collections:
     file: src/site-albion-v2/content/ru/executive-obrazovanie/index.md
     format: yaml-frontmatter
     extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: executive-obrazovanie-mba
-    label: 'Executive MBA и MBA в Великобритании: формат, отбор и страте'
-    file: src/site-albion-v2/content/ru/executive-obrazovanie/mba/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: executive-obrazovanie-mba-oksford-said
-    label: Поступление на MBA Saïd Business School Оксфорда
-    file: src/site-albion-v2/content/ru/executive-obrazovanie/mba/oksford-said/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: executive-obrazovanie-mba-oksford-emba
-    label: 'Oxford Executive MBA: поступление для действующих руководите'
-    file: src/site-albion-v2/content/ru/executive-obrazovanie/mba/oksford-emba/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: executive-obrazovanie-upravlencheskie-programmy
-    label: Управленческие программы для руководителей
-    file: src/site-albion-v2/content/ru/executive-obrazovanie/upravlencheskie-programmy/index.md
-    format: yaml-frontmatter
-    extension: md
+    preview_path: /ru/executive-obrazovanie/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -959,6 +846,7 @@ collections:
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/magistratura/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/postuplenie-v-universitety/magistratura/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -993,6 +881,147 @@ collections:
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/doktorantura/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/postuplenie-v-universitety/doktorantura/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: executive-obrazovanie-upravlencheskie-programmy
+    label: Управленческие программы для руководителей
+    file: src/site-albion-v2/content/ru/executive-obrazovanie/upravlencheskie-programmy/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/executive-obrazovanie/upravlencheskie-programmy/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: executive-obrazovanie-mba
+    label: 'Executive MBA и MBA в Великобритании: формат, отбор и страте'
+    file: src/site-albion-v2/content/ru/executive-obrazovanie/mba/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/executive-obrazovanie/mba/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: executive-obrazovanie-mba-oksford-said
+    label: Поступление на MBA Saïd Business School Оксфорда
+    file: src/site-albion-v2/content/ru/executive-obrazovanie/mba/oksford-said/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/executive-obrazovanie/mba/oksford-said/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: executive-obrazovanie-mba-oksford-emba
+    label: 'Oxford Executive MBA: поступление для действующих руководите'
+    file: src/site-albion-v2/content/ru/executive-obrazovanie/mba/oksford-emba/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/executive-obrazovanie/mba/oksford-emba/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1032,210 +1061,7 @@ collections:
     file: src/site-albion-v2/content/ru/repetitory/index.md
     format: yaml-frontmatter
     extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: repetitory-gcse
-    label: 'Тьюторы GCSE и IGCSE: подготовка по предметам и exam boards'
-    file: src/site-albion-v2/content/ru/repetitory/gcse/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: repetitory-a-level
-    label: 'Тьюторы A-Level: выбор предметов, predicted grades и подгото'
-    file: src/site-albion-v2/content/ru/repetitory/a-level/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: repetitory-ib
-    label: 'Тьюторы IB: подготовка к Diploma Programme'
-    file: src/site-albion-v2/content/ru/repetitory/ib/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: repetitory-intensivy
-    label: Интенсивные курсы подготовки к GCSE, A-Level и IB
-    file: src/site-albion-v2/content/ru/repetitory/intensivy/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: repetitory-intensivy-paskha
-    label: 'Пасхальные интенсивы A-Level и GCSE: экзаменационная техника'
-    file: src/site-albion-v2/content/ru/repetitory/intensivy/paskha/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: domashnee-obuchenie
-    label: Домашнее обучение с тьюторами ALBION
-    file: src/site-albion-v2/content/ru/domashnee-obuchenie/index.md
-    format: yaml-frontmatter
-    extension: md
+    preview_path: /ru/repetitory/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1270,6 +1096,7 @@ collections:
     file: src/site-albion-v2/content/ru/chastnye-shkoly/vstupitelnye-ekzameny/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/chastnye-shkoly/vstupitelnye-ekzameny/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1304,6 +1131,217 @@ collections:
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/ekzameny/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/postuplenie-v-universitety/ekzameny/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: repetitory-gcse
+    label: 'Тьюторы GCSE и IGCSE: подготовка по предметам и exam boards'
+    file: src/site-albion-v2/content/ru/repetitory/gcse/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/repetitory/gcse/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: repetitory-a-level
+    label: 'Тьюторы A-Level: выбор предметов, predicted grades и подгото'
+    file: src/site-albion-v2/content/ru/repetitory/a-level/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/repetitory/a-level/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: repetitory-ib
+    label: 'Тьюторы IB: подготовка к Diploma Programme'
+    file: src/site-albion-v2/content/ru/repetitory/ib/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/repetitory/ib/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: domashnee-obuchenie
+    label: Домашнее обучение с тьюторами ALBION
+    file: src/site-albion-v2/content/ru/domashnee-obuchenie/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/domashnee-obuchenie/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: repetitory-intensivy
+    label: Интенсивные курсы подготовки к GCSE, A-Level и IB
+    file: src/site-albion-v2/content/ru/repetitory/intensivy/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/repetitory/intensivy/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: repetitory-intensivy-paskha
+    label: 'Пасхальные интенсивы A-Level и GCSE: экзаменационная техника'
+    file: src/site-albion-v2/content/ru/repetitory/intensivy/paskha/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/repetitory/intensivy/paskha/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1343,6 +1381,7 @@ collections:
     file: src/site-albion-v2/content/ru/letnie-shkoly/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/letnie-shkoly/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1377,6 +1416,7 @@ collections:
     file: src/site-albion-v2/content/ru/letnie-shkoly/oksford/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/letnie-shkoly/oksford/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1411,6 +1451,7 @@ collections:
     file: src/site-albion-v2/content/ru/yazykovaya-podgotovka/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/yazykovaya-podgotovka/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1441,83 +1482,16 @@ collections:
       widget: hidden
       required: false
 - name: ru-group6
-  label: RU · Гиды и прочее
+  label: RU · Ресурсы
   delete: false
   create: false
   files:
-  - name: blog
-    label: Блог ALBION о британском образовании
-    file: src/site-albion-v2/content/ru/blog/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: sobytiya
-    label: Вебинары и события ALBION
-    file: src/site-albion-v2/content/ru/sobytiya/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
   - name: resursy
     label: Ресурсы для семей
     file: src/site-albion-v2/content/ru/resursy/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/resursy/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1552,40 +1526,7 @@ collections:
     file: src/site-albion-v2/content/ru/resursy/gid-dlya-roditeley/index.md
     format: yaml-frontmatter
     extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: resursy-gid-po-intervyu
-    label: Гид по вступительному интервью
-    file: src/site-albion-v2/content/ru/resursy/gid-po-intervyu/index.md
-    format: yaml-frontmatter
-    extension: md
+    preview_path: /ru/resursy/gid-dlya-roditeley/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1620,6 +1561,187 @@ collections:
     file: src/site-albion-v2/content/ru/resursy/gid-po-testam/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/resursy/gid-po-testam/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: resursy-gid-po-intervyu
+    label: Гид по вступительному интервью
+    file: src/site-albion-v2/content/ru/resursy/gid-po-intervyu/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/resursy/gid-po-intervyu/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: gidy
+    label: PDF-гайды ALBION для родителей и абитуриентов
+    file: src/site-albion-v2/content/ru/gidy/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/gidy/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+- name: ru-group7
+  label: RU · Служебное
+  delete: false
+  create: false
+  files:
+  - name: blog
+    label: Блог ALBION о британском образовании
+    file: src/site-albion-v2/content/ru/blog/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/blog/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: sobytiya
+    label: Вебинары и события ALBION
+    file: src/site-albion-v2/content/ru/sobytiya/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/sobytiya/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: media
+    label: Материалы для прессы
+    file: src/site-albion-v2/content/ru/media/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /ru/media/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1654,6 +1776,7 @@ collections:
     file: src/site-albion-v2/content/ru/privacy/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /ru/privacy/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1852,7 +1975,7 @@ collections:
     widget: hidden
     required: false
 - name: en-group20
-  label: EN · Home & sections
+  label: EN · Home & contact
   delete: false
   create: false
   files:
@@ -1861,6 +1984,7 @@ collections:
     file: src/site-albion-v2/content/en/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1895,6 +2019,7 @@ collections:
     file: src/site-albion-v2/content/en/contact/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /contact/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1929,6 +2054,7 @@ collections:
     file: src/site-albion-v2/content/en/apply/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /apply/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1968,6 +2094,7 @@ collections:
     file: src/site-albion-v2/content/en/about/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /about/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2002,6 +2129,7 @@ collections:
     file: src/site-albion-v2/content/en/about/mission/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /about/mission/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2036,6 +2164,7 @@ collections:
     file: src/site-albion-v2/content/en/about/results/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /about/results/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2070,6 +2199,7 @@ collections:
     file: src/site-albion-v2/content/en/team/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /team/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2104,6 +2234,7 @@ collections:
     file: src/site-albion-v2/content/en/cases/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /cases/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2138,6 +2269,7 @@ collections:
     file: src/site-albion-v2/content/en/reviews/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /reviews/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2177,6 +2309,7 @@ collections:
     file: src/site-albion-v2/content/en/private-schools/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /private-schools/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2211,6 +2344,7 @@ collections:
     file: src/site-albion-v2/content/en/private-schools/boarding/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /private-schools/boarding/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2245,6 +2379,7 @@ collections:
     file: src/site-albion-v2/content/en/private-schools/day-schools/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /private-schools/day-schools/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2279,6 +2414,7 @@ collections:
     file: src/site-albion-v2/content/en/private-schools/guardianship/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /private-schools/guardianship/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2313,6 +2449,7 @@ collections:
     file: src/site-albion-v2/content/en/assessment/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /assessment/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2347,6 +2484,7 @@ collections:
     file: src/site-albion-v2/content/en/assessment/apt/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /assessment/apt/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2381,6 +2519,7 @@ collections:
     file: src/site-albion-v2/content/en/career-guidance/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /career-guidance/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2415,40 +2554,7 @@ collections:
     file: src/site-albion-v2/content/en/university-admissions/index.md
     format: yaml-frontmatter
     extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-university-admissions-oxbridge
-    label: Oxbridge Admissions Support
-    file: src/site-albion-v2/content/en/university-admissions/oxbridge/index.md
-    format: yaml-frontmatter
-    extension: md
+    preview_path: /university-admissions/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2483,6 +2589,7 @@ collections:
     file: src/site-albion-v2/content/en/university-admissions/ucas/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /university-admissions/ucas/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2517,6 +2624,7 @@ collections:
     file: src/site-albion-v2/content/en/university-admissions/europe/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /university-admissions/europe/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2551,6 +2659,42 @@ collections:
     file: src/site-albion-v2/content/en/university-admissions/usa/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /university-admissions/usa/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-university-admissions-oxbridge
+    label: Oxbridge Admissions Support
+    file: src/site-albion-v2/content/en/university-admissions/oxbridge/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /university-admissions/oxbridge/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2585,6 +2729,7 @@ collections:
     file: src/site-albion-v2/content/en/university-admissions/personal-statement/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /university-admissions/personal-statement/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2624,142 +2769,7 @@ collections:
     file: src/site-albion-v2/content/en/executive-education/index.md
     format: yaml-frontmatter
     extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-executive-education-mba
-    label: 'MBA Admissions Consulting: Format, Selection and Strategy'
-    file: src/site-albion-v2/content/en/executive-education/mba/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-executive-education-mba-oxford-said
-    label: 'MBA Oxford: Applying to the Oxford Saïd MBA'
-    file: src/site-albion-v2/content/en/executive-education/mba/oxford-said/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-executive-education-mba-oxford-executive-mba
-    label: 'Oxford Executive MBA: Applying While You Keep Your Post'
-    file: src/site-albion-v2/content/en/executive-education/mba/oxford-executive-mba/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-executive-education-management-programmes
-    label: Executive and Management Programmes
-    file: src/site-albion-v2/content/en/executive-education/management-programmes/index.md
-    format: yaml-frontmatter
-    extension: md
+    preview_path: /executive-education/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2794,6 +2804,7 @@ collections:
     file: src/site-albion-v2/content/en/university-admissions/masters/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /university-admissions/masters/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2828,6 +2839,147 @@ collections:
     file: src/site-albion-v2/content/en/university-admissions/phd/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /university-admissions/phd/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-executive-education-management-programmes
+    label: Executive and Management Programmes
+    file: src/site-albion-v2/content/en/executive-education/management-programmes/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /executive-education/management-programmes/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-executive-education-mba
+    label: 'MBA Admissions Consulting: Format, Selection and Strategy'
+    file: src/site-albion-v2/content/en/executive-education/mba/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /executive-education/mba/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-executive-education-mba-oxford-said
+    label: 'MBA Oxford: Applying to the Oxford Saïd MBA'
+    file: src/site-albion-v2/content/en/executive-education/mba/oxford-said/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /executive-education/mba/oxford-said/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-executive-education-mba-oxford-executive-mba
+    label: 'Oxford Executive MBA: Applying While You Keep Your Post'
+    file: src/site-albion-v2/content/en/executive-education/mba/oxford-executive-mba/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /executive-education/mba/oxford-executive-mba/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -2858,7 +3010,7 @@ collections:
       widget: hidden
       required: false
 - name: en-group24
-  label: EN · Tutoring
+  label: EN · Tuition
   delete: false
   create: false
   files:
@@ -2867,210 +3019,7 @@ collections:
     file: src/site-albion-v2/content/en/tutors/index.md
     format: yaml-frontmatter
     extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-tutors-gcse
-    label: GCSE and IGCSE tutors for maths, English, sciences and more
-    file: src/site-albion-v2/content/en/tutors/gcse/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-tutors-a-level
-    label: 'A-Level tutors: maths, sciences and the grades universities '
-    file: src/site-albion-v2/content/en/tutors/a-level/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-tutors-ib
-    label: IB Tutors for the Diploma Programme
-    file: src/site-albion-v2/content/en/tutors/ib/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-tutors-revision-courses
-    label: Revision Courses for GCSE, A-Level and IB
-    file: src/site-albion-v2/content/en/tutors/revision-courses/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-tutors-revision-courses-easter
-    label: Easter Revision Courses for A-Level and GCSE
-    file: src/site-albion-v2/content/en/tutors/revision-courses/easter/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-tutors-homeschooling
-    label: Homeschooling with our tutors
-    file: src/site-albion-v2/content/en/tutors/homeschooling/index.md
-    format: yaml-frontmatter
-    extension: md
+    preview_path: /tutors/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3105,6 +3054,7 @@ collections:
     file: src/site-albion-v2/content/en/private-schools/entrance-exams/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /private-schools/entrance-exams/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3139,6 +3089,217 @@ collections:
     file: src/site-albion-v2/content/en/university-admissions/admissions-tests/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /university-admissions/admissions-tests/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-tutors-gcse
+    label: GCSE and IGCSE tutors for maths, English, sciences and more
+    file: src/site-albion-v2/content/en/tutors/gcse/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /tutors/gcse/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-tutors-a-level
+    label: 'A-Level tutors: maths, sciences and the grades universities '
+    file: src/site-albion-v2/content/en/tutors/a-level/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /tutors/a-level/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-tutors-ib
+    label: IB Tutors for the Diploma Programme
+    file: src/site-albion-v2/content/en/tutors/ib/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /tutors/ib/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-tutors-homeschooling
+    label: Homeschooling with our tutors
+    file: src/site-albion-v2/content/en/tutors/homeschooling/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /tutors/homeschooling/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-tutors-revision-courses
+    label: Revision Courses for GCSE, A-Level and IB
+    file: src/site-albion-v2/content/en/tutors/revision-courses/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /tutors/revision-courses/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-tutors-revision-courses-easter
+    label: Easter Revision Courses for A-Level and GCSE
+    file: src/site-albion-v2/content/en/tutors/revision-courses/easter/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /tutors/revision-courses/easter/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3178,6 +3339,7 @@ collections:
     file: src/site-albion-v2/content/en/summer-schools/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /summer-schools/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3212,6 +3374,7 @@ collections:
     file: src/site-albion-v2/content/en/summer-schools/oxford/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /summer-schools/oxford/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3246,6 +3409,7 @@ collections:
     file: src/site-albion-v2/content/en/language-preparation/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /language-preparation/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3276,83 +3440,16 @@ collections:
       widget: hidden
       required: false
 - name: en-group26
-  label: EN · Guides & misc
+  label: EN · Resources
   delete: false
   create: false
   files:
-  - name: en-blog
-    label: The ALBION blog
-    file: src/site-albion-v2/content/en/blog/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-events
-    label: Events and webinars
-    file: src/site-albion-v2/content/en/events/index.md
-    format: yaml-frontmatter
-    extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
   - name: en-resources
     label: Resources
     file: src/site-albion-v2/content/en/resources/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /resources/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3387,40 +3484,7 @@ collections:
     file: src/site-albion-v2/content/en/resources/parents-guide/index.md
     format: yaml-frontmatter
     extension: md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-resources-interview-guide
-    label: Guide to the Admissions Interview
-    file: src/site-albion-v2/content/en/resources/interview-guide/index.md
-    format: yaml-frontmatter
-    extension: md
+    preview_path: /resources/parents-guide/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3455,6 +3519,187 @@ collections:
     file: src/site-albion-v2/content/en/resources/entrance-tests-guide/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /resources/entrance-tests-guide/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-resources-interview-guide
+    label: Guide to the Admissions Interview
+    file: src/site-albion-v2/content/en/resources/interview-guide/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /resources/interview-guide/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-guides
+    label: PDF guides from ALBION
+    file: src/site-albion-v2/content/en/guides/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /guides/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+- name: en-group27
+  label: EN · Utility
+  delete: false
+  create: false
+  files:
+  - name: en-blog
+    label: The ALBION blog
+    file: src/site-albion-v2/content/en/blog/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /blog/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-events
+    label: Events and webinars
+    file: src/site-albion-v2/content/en/events/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /events/
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-media
+    label: Press and Media
+    file: src/site-albion-v2/content/en/media/index.md
+    format: yaml-frontmatter
+    extension: md
+    preview_path: /media/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3489,6 +3734,7 @@ collections:
     file: src/site-albion-v2/content/en/privacy/index.md
     format: yaml-frontmatter
     extension: md
+    preview_path: /privacy/
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title

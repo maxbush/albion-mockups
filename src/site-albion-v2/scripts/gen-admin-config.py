@@ -71,52 +71,53 @@ def folder_coll(name, label, folder):
 
 
 RU_GROUPS = {
-    # Порядок и состав повторяют меню сайта (site.ts NAV):
-    # О нас -> Школьникам -> Взрослым -> Обучение -> Лагеря и язык -> контент.
-    # Файлы можно группировать независимо от папок — коллекция ссылается на конкретные файлы.
-    "RU · Главная и разделы": ["", "kontakty", "anketa"],
+    # Структура повторяет меню сайта (site.ts NAV) покрывает ВСЕ контентные страницы.
+    # Служебные лендинги (блог/события) и черновики — в отдельной группе внизу.
+    "RU · Главная и контакты": ["", "kontakty", "anketa"],
     "RU · О нас": ["o-kompanii", "o-kompanii/missiya", "o-kompanii/rezultaty", "komanda", "kejsy", "otzyvy"],
     "RU · Школьникам": [
         "chastnye-shkoly", "chastnye-shkoly/pansiony", "chastnye-shkoly/dnevnye-shkoly", "chastnye-shkoly/opeka",
         "akademicheskaya-otsenka", "akademicheskaya-otsenka/apt", "karernoe-orientirovanie",
-        "postuplenie-v-universitety", "postuplenie-v-universitety/oksbridzh", "postuplenie-v-universitety/ucas",
-        "postuplenie-v-universitety/evropa", "postuplenie-v-universitety/ssha", "postuplenie-v-universitety/motivatsionnoe-pismo",
+        "postuplenie-v-universitety", "postuplenie-v-universitety/ucas", "postuplenie-v-universitety/evropa",
+        "postuplenie-v-universitety/ssha", "postuplenie-v-universitety/oksbridzh", "postuplenie-v-universitety/motivatsionnoe-pismo",
     ],
     "RU · Взрослым": [
-        "executive-obrazovanie", "executive-obrazovanie/mba", "executive-obrazovanie/mba/oksford-said",
-        "executive-obrazovanie/mba/oksford-emba", "executive-obrazovanie/upravlencheskie-programmy",
-        "postuplenie-v-universitety/magistratura", "postuplenie-v-universitety/doktorantura",
+        "executive-obrazovanie", "postuplenie-v-universitety/magistratura", "postuplenie-v-universitety/doktorantura",
+        "executive-obrazovanie/upravlencheskie-programmy", "executive-obrazovanie/mba",
+        "executive-obrazovanie/mba/oksford-said", "executive-obrazovanie/mba/oksford-emba",
     ],
     "RU · Обучение": [
-        "repetitory", "repetitory/gcse", "repetitory/a-level", "repetitory/ib",
-        "repetitory/intensivy", "repetitory/intensivy/paskha", "domashnee-obuchenie",
-        "chastnye-shkoly/vstupitelnye-ekzameny", "postuplenie-v-universitety/ekzameny",
+        "repetitory", "chastnye-shkoly/vstupitelnye-ekzameny", "postuplenie-v-universitety/ekzameny",
+        "repetitory/gcse", "repetitory/a-level", "repetitory/ib", "domashnee-obuchenie",
+        "repetitory/intensivy", "repetitory/intensivy/paskha",
     ],
     "RU · Лагеря и язык": ["letnie-shkoly", "letnie-shkoly/oksford", "yazykovaya-podgotovka"],
-    "RU · Гиды и прочее": ["blog", "sobytiya", "resursy", "resursy/gid-dlya-roditeley", "resursy/gid-po-intervyu", "resursy/gid-po-testam", "privacy"],
+    "RU · Ресурсы": ["resursy", "resursy/gid-dlya-roditeley", "resursy/gid-po-testam", "resursy/gid-po-intervyu", "gidy"],
+    "RU · Служебное": ["blog", "sobytiya", "media", "privacy"],
 }
 
 EN_GROUPS = {
-    "EN · Home & sections": ["", "contact", "apply"],
+    "EN · Home & contact": ["", "contact", "apply"],
     "EN · About us": ["about", "about/mission", "about/results", "team", "cases", "reviews"],
     "EN · Students": [
         "private-schools", "private-schools/boarding", "private-schools/day-schools", "private-schools/guardianship",
         "assessment", "assessment/apt", "career-guidance",
-        "university-admissions", "university-admissions/oxbridge", "university-admissions/ucas",
-        "university-admissions/europe", "university-admissions/usa", "university-admissions/personal-statement",
+        "university-admissions", "university-admissions/ucas", "university-admissions/europe",
+        "university-admissions/usa", "university-admissions/oxbridge", "university-admissions/personal-statement",
     ],
     "EN · Adults": [
-        "executive-education", "executive-education/mba", "executive-education/mba/oxford-said",
-        "executive-education/mba/oxford-executive-mba", "executive-education/management-programmes",
-        "university-admissions/masters", "university-admissions/phd",
+        "executive-education", "university-admissions/masters", "university-admissions/phd",
+        "executive-education/management-programmes", "executive-education/mba",
+        "executive-education/mba/oxford-said", "executive-education/mba/oxford-executive-mba",
     ],
-    "EN · Tutoring": [
-        "tutors", "tutors/gcse", "tutors/a-level", "tutors/ib",
-        "tutors/revision-courses", "tutors/revision-courses/easter", "tutors/homeschooling",
-        "private-schools/entrance-exams", "university-admissions/admissions-tests",
+    "EN · Tuition": [
+        "tutors", "private-schools/entrance-exams", "university-admissions/admissions-tests",
+        "tutors/gcse", "tutors/a-level", "tutors/ib", "tutors/homeschooling",
+        "tutors/revision-courses", "tutors/revision-courses/easter",
     ],
     "EN · Camps & language": ["summer-schools", "summer-schools/oxford", "language-preparation"],
-    "EN · Guides & misc": ["blog", "events", "resources", "resources/parents-guide", "resources/interview-guide", "resources/entrance-tests-guide", "privacy"],
+    "EN · Resources": ["resources", "resources/parents-guide", "resources/entrance-tests-guide", "resources/interview-guide", "guides"],
+    "EN · Utility": ["blog", "events", "media", "privacy"],
 }
 
 def files_collection(lang, gi, label, dirs):
@@ -129,12 +130,14 @@ def files_collection(lang, gi, label, dirs):
             continue
         rel = f"src/site-albion-v2/content/{lang}/{d + '/' if d else ''}index.md"
         prefix = "en-" if lang == "en" else ""
+        url = ("/ru/" if lang == "ru" else "/") + (d + "/" if d else "")
         files.append({
             "name": prefix + (d or "home").replace("/", "-"),
             "label": h1_of(p),
             "file": rel,
             "format": "yaml-frontmatter",
             "extension": "md",
+            "preview_path": url,
             "fields": [dict(f) for f in PAGE_FIELDS],
         })
     if not files:
