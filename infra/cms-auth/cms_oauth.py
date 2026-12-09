@@ -48,15 +48,29 @@ a{color:#1e4fd8}
 <li>Подождали 2–3 минуты, проверили на <a href="https://dev.albion-consult.com/ru/">превью-стенде</a></li>
 <li>Если всё хорошо — нажмите кнопку ниже</li>
 </ol>
+<div id="pending" style="margin:14px 0;font-size:14px">Проверяю, что уедет в прод…</div>
 <button id="pub" onclick="publish()">Опубликовать на боевом сайте</button>
 <div id="status"></div>
 </div>
 <p style="color:#666;font-size:14px">После нажатия правки появятся на <a href="https://albion-consult.com/">albion-consult.com</a> через 2–5 минут. Если что-то пойдёт не так — напишите Максу, откат занимает минуту.</p>
 <script>
+var KEY=new URLSearchParams(location.search).get('key')||'';
+fetch('/publish/pending?key='+encodeURIComponent(KEY))
+ .then(function(r){return r.json()})
+ .then(function(d){
+   var el=document.getElementById('pending');
+   if(d.error){el.innerHTML='<span style="color:#b00020">Не смог проверить список изменений — перед публикацией уточните у Макса.</span>';return;}
+   if(!d.commits.length){el.innerHTML='<span class="ok">Нет неопубликованных изменений — прод и превью совпадают.</span>';document.getElementById('pub').disabled=true;return;}
+   var h='<b>В прод уедут эти правки ('+d.commits.length+')</b> — проверьте, что здесь только то, что нужно:<ul style="margin:8px 0;padding-left:18px">';
+   d.commits.slice().reverse().forEach(function(c){h+='<li style="margin:4px 0">'+c.date+' — '+c.message.replace(/</g,'&lt;')+'</li>';});
+   h+='</ul>';
+   el.innerHTML=h;
+ })
+ .catch(function(){document.getElementById('pending').textContent='';});
 function publish(){
   var b=document.getElementById('pub'),s=document.getElementById('status');
   b.disabled=true;s.textContent='Запускаю публикацию…';s.className='';
-  fetch('/publish/do?key='+encodeURIComponent(new URLSearchParams(location.search).get('key')||''),{method:'POST'})
+  fetch('/publish/do?key='+encodeURIComponent(KEY),{method:'POST'})
     .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})})
     .then(function(x){
       if(x.ok){s.textContent='Публикация запущена! Через 2–5 минут проверяйте albion-consult.com';s.className='ok';}
@@ -84,6 +98,38 @@ SUCCESS_PAGE = """<!doctype html><html><body><script>
 </script>Авторизация завершена, это окно можно закрыть.</body></html>"""
 
 ERROR_PAGE = """<!doctype html><html><body><p>Ошибка авторизации: %s</p></body></html>"""
+
+
+def fetch_json(url, timeout=12):
+    req = urllib.request.Request(url, headers={"User-Agent": "albion-publish-button", "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read().decode())
+
+
+def pending_commits():
+    """Какие коммиты ветки dev ещё не в проде — то, что уедет при публикации."""
+    try:
+        ver = fetch_json("https://albion-consult.com/version.json")
+        prod_sha = ver.get("commit", "")
+    except Exception:
+        return {"error": "no-version", "commits": []}
+    try:
+        cmp_data = fetch_json(f"https://api.github.com/repos/{REPO}/compare/{prod_sha}...dev")
+    except Exception as exc:  # noqa: BLE001
+        return {"error": f"github: {exc}", "commits": []}
+    commits = []
+    for c in cmp_data.get("commits", []):
+        msg = c.get("commit", {}).get("message", "").splitlines()[0]
+        if msg.startswith("chore: trigger") or msg.startswith("chore: retry"):
+            continue
+        files = len(c.get("files", []) or [])
+        commits.append({
+            "sha": c.get("sha", "")[:7],
+            "message": msg,
+            "date": c.get("commit", {}).get("author", {}).get("date", "")[:16].replace("T", " "),
+            "files": files,
+        })
+    return {"commits": commits, "ahead": cmp_data.get("ahead_by", 0), "prod_built_at": ver.get("built_at", "")}
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -156,6 +202,13 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(403, "forbidden", "text/plain")
                 return
             self._send(200, PUBLISH_PAGE)
+            return
+
+        if path == "/publish/pending":
+            if not PUBLISH_KEY or (qs.get("key") or [""])[0] != PUBLISH_KEY:
+                self._send(403, json.dumps({"error": "неверный ключ"}), "application/json")
+                return
+            self._send(200, json.dumps(pending_commits(), ensure_ascii=False), "application/json")
             return
 
         self._send(404, "not found", "text/plain")

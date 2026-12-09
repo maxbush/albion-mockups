@@ -42,6 +42,10 @@ jobs:
           npm ci
           npm run build
 
+      - name: Write version marker
+        run: |
+          echo "{\"commit\": \"$GITHUB_SHA\", \"built_at\": \"$(date -u +%Y-%m-%dT%H:%M:%SZ)\"}" > src/site-albion-v2/out/version.json
+
       - name: Deploy to dev stand
         env:
           DEPLOY_KEY: ${{ secrets.DEPLOY_KEY_DEV }}
