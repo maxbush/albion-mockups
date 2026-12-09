@@ -1,0 +1,14 @@
+[Unit]
+Description=ALBION CMS GitHub OAuth broker
+After=network.target
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/albion/cms-oauth.env
+ExecStart=/usr/bin/python3 /opt/albion/cms-oauth/cms_oauth.py
+Restart=always
+RestartSec=3
+User=www-data
+
+[Install]
+WantedBy=multi-user.target

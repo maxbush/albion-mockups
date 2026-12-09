@@ -1,0 +1,540 @@
+# Sveltia CMS configuration for ALBION site.
+# Docs: https://github.com/sveltia/sveltia-cms
+# Auth: GitHub OAuth via broker (see docs/ADMIN-SETUP.md). Users log in with their GitHub accounts.
+backend:
+  name: github
+  repo: maxbush/albion-mockups
+  branch: dev
+  base_url: https://auth.albion-consult.com
+  auth_endpoint: /auth
+
+publish_mode: simple
+site_url: https://dev.albion-consult.com
+logo_url: https://albion-consult.com/apple-icon.png
+display_url: https://dev.albion-consult.com
+
+media_folder: src/site-albion-v2/public/images/uploads
+public_folder: /images/uploads
+
+locale: ru
+
+collections:
+  # ---- Creatable collections (new entries allowed) ----
+
+  - name: "blog"
+    label: "Блог — статьи"
+    label_singular: "Блог — статьи"
+    folder: "src/site-albion-v2/content/ru/blog"
+    path: "{{slug}}/index"
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    slug:
+      encoding: ascii
+      sanitize_replacement: "-"
+    summary: "{{title}}"
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Дата публикации", name: datePublished, widget: datetime, required: false, date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Дата обновления", name: dateModified, widget: datetime, required: false, date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Текст статьи", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+  - name: "events"
+    label: "События"
+    label_singular: "События"
+    folder: "src/site-albion-v2/content/ru/sobytiya"
+    path: "{{slug}}/index"
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    slug:
+      encoding: ascii
+      sanitize_replacement: "-"
+    summary: "{{title}}"
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Дата публикации", name: datePublished, widget: datetime, required: false, date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Дата обновления", name: dateModified, widget: datetime, required: false, date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Текст статьи", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+  - name: "group0"
+    label: "Главная и разделы"
+    delete: false
+    create: false
+    files:
+
+      - name: "home"
+        label: "Британское образование для семьи: от выбора школы до MBA"
+        file: "src/site-albion-v2/content/ru/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "blog"
+        label: "Блог ALBION о британском образовании"
+        file: "src/site-albion-v2/content/ru/blog/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "resursy"
+        label: "Ресурсы для семей"
+        file: "src/site-albion-v2/content/ru/resursy/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "resursy-gid-dlya-roditeley"
+        label: "Гид для родителей: британские школы"
+        file: "src/site-albion-v2/content/ru/resursy/gid-dlya-roditeley/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "resursy-gid-po-intervyu"
+        label: "Гид по вступительному интервью"
+        file: "src/site-albion-v2/content/ru/resursy/gid-po-intervyu/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "resursy-gid-po-testam"
+        label: "Гид по вступительным тестам"
+        file: "src/site-albion-v2/content/ru/resursy/gid-po-testam/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "sobytiya"
+        label: "Вебинары и события ALBION"
+        file: "src/site-albion-v2/content/ru/sobytiya/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "kontakty"
+        label: "Связаться с ALBION"
+        file: "src/site-albion-v2/content/ru/kontakty/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "anketa"
+        label: "Анкета: расскажите о цели и сроках поступления"
+        file: "src/site-albion-v2/content/ru/anketa/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+  - name: "group1"
+    label: "Частные школы"
+    delete: false
+    create: false
+    files:
+
+      - name: "chastnye-shkoly"
+        label: "Частные школы Великобритании: система, выбор, поступление"
+        file: "src/site-albion-v2/content/ru/chastnye-shkoly/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "chastnye-shkoly-pansiony"
+        label: "Поступление в школы-пансионы Англии: от подбора школ до опек"
+        file: "src/site-albion-v2/content/ru/chastnye-shkoly/pansiony/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "chastnye-shkoly-dnevnye-shkoly"
+        label: "Частные дневные школы Лондона и Великобритании: как выбрать "
+        file: "src/site-albion-v2/content/ru/chastnye-shkoly/dnevnye-shkoly/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "chastnye-shkoly-vstupitelnye-ekzameny"
+        label: "Вступительные экзамены в частные школы Англии: 11+, 13+, 16+"
+        file: "src/site-albion-v2/content/ru/chastnye-shkoly/vstupitelnye-ekzameny/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "chastnye-shkoly-opeka"
+        label: "Опекун в Англии для школьника: опека и сопровождение"
+        file: "src/site-albion-v2/content/ru/chastnye-shkoly/opeka/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+  - name: "group2"
+    label: "Поступление в вузы"
+    delete: false
+    create: false
+    files:
+
+      - name: "postuplenie-v-universitety"
+        label: "Поступление в университеты Англии и Великобритании"
+        file: "src/site-albion-v2/content/ru/postuplenie-v-universitety/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "postuplenie-v-universitety-oksbridzh"
+        label: "Как поступить в Оксфорд и Кембридж"
+        file: "src/site-albion-v2/content/ru/postuplenie-v-universitety/oksbridzh/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "postuplenie-v-universitety-ucas"
+        label: "Подача заявки через UCAS: как это устроено и где нужна помощ"
+        file: "src/site-albion-v2/content/ru/postuplenie-v-universitety/ucas/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "postuplenie-v-universitety-ekzameny"
+        label: "Подготовка к вступительным тестам британских вузов"
+        file: "src/site-albion-v2/content/ru/postuplenie-v-universitety/ekzameny/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "postuplenie-v-universitety-magistratura"
+        label: "Поступление в магистратуру в Великобритании и США"
+        file: "src/site-albion-v2/content/ru/postuplenie-v-universitety/magistratura/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "postuplenie-v-universitety-doktorantura"
+        label: "Поступление в докторантуру в Великобритании и США"
+        file: "src/site-albion-v2/content/ru/postuplenie-v-universitety/doktorantura/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "postuplenie-v-universitety-motivatsionnoe-pismo"
+        label: "Мотивационное письмо в британский университет: personal stat"
+        file: "src/site-albion-v2/content/ru/postuplenie-v-universitety/motivatsionnoe-pismo/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "postuplenie-v-universitety-evropa"
+        label: "Поступление в европейские университеты"
+        file: "src/site-albion-v2/content/ru/postuplenie-v-universitety/evropa/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "postuplenie-v-universitety-ssha"
+        label: "Поступление в американские университеты"
+        file: "src/site-albion-v2/content/ru/postuplenie-v-universitety/ssha/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+  - name: "group3"
+    label: "Репетиторы"
+    delete: false
+    create: false
+    files:
+
+      - name: "repetitory"
+        label: "Тьюторы ALBION: предметная подготовка к GCSE, A-Level, IB и "
+        file: "src/site-albion-v2/content/ru/repetitory/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "repetitory-a-level"
+        label: "Тьюторы A-Level: выбор предметов, predicted grades и подгото"
+        file: "src/site-albion-v2/content/ru/repetitory/a-level/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "repetitory-gcse"
+        label: "Тьюторы GCSE и IGCSE: подготовка по предметам и exam boards"
+        file: "src/site-albion-v2/content/ru/repetitory/gcse/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "repetitory-ib"
+        label: "Тьюторы IB: подготовка к Diploma Programme"
+        file: "src/site-albion-v2/content/ru/repetitory/ib/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "repetitory-intensivy"
+        label: "Интенсивные курсы подготовки к GCSE, A-Level и IB"
+        file: "src/site-albion-v2/content/ru/repetitory/intensivy/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "repetitory-intensivy-paskha"
+        label: "Пасхальные интенсивы A-Level и GCSE: экзаменационная техника"
+        file: "src/site-albion-v2/content/ru/repetitory/intensivy/paskha/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+  - name: "group4"
+    label: "Летние школы и язык"
+    delete: false
+    create: false
+    files:
+
+      - name: "letnie-shkoly"
+        label: "Лагерь в Англии на лето: летние школы и программы для детей "
+        file: "src/site-albion-v2/content/ru/letnie-shkoly/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "letnie-shkoly-oksford"
+        label: "Летние школы в Оксфорде: что есть для детей и подростков"
+        file: "src/site-albion-v2/content/ru/letnie-shkoly/oksford/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "yazykovaya-podgotovka"
+        label: "Языковая подготовка: английский и другие языки для школьнико"
+        file: "src/site-albion-v2/content/ru/yazykovaya-podgotovka/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "domashnee-obuchenie"
+        label: "Домашнее обучение с тьюторами ALBION"
+        file: "src/site-albion-v2/content/ru/domashnee-obuchenie/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+  - name: "group5"
+    label: "Взрослым и executive"
+    delete: false
+    create: false
+    files:
+
+      - name: "executive-obrazovanie"
+        label: "Программы для руководителей: MBA, EMBA и краткосрочные курсы"
+        file: "src/site-albion-v2/content/ru/executive-obrazovanie/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "executive-obrazovanie-mba"
+        label: "Executive MBA и MBA в Великобритании: формат, отбор и страте"
+        file: "src/site-albion-v2/content/ru/executive-obrazovanie/mba/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "executive-obrazovanie-mba-oksford-said"
+        label: "Поступление на MBA Saïd Business School Оксфорда"
+        file: "src/site-albion-v2/content/ru/executive-obrazovanie/mba/oksford-said/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "executive-obrazovanie-mba-oksford-emba"
+        label: "Oxford Executive MBA: поступление для действующих руководите"
+        file: "src/site-albion-v2/content/ru/executive-obrazovanie/mba/oksford-emba/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "executive-obrazovanie-upravlencheskie-programmy"
+        label: "Управленческие программы для руководителей"
+        file: "src/site-albion-v2/content/ru/executive-obrazovanie/upravlencheskie-programmy/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "karernoe-orientirovanie"
+        label: "Карьерное ориентирование: от предметов к профессии"
+        file: "src/site-albion-v2/content/ru/karernoe-orientirovanie/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+  - name: "group6"
+    label: "О компании"
+    delete: false
+    create: false
+    files:
+
+      - name: "o-kompanii"
+        label: "О компании ALBION"
+        file: "src/site-albion-v2/content/ru/o-kompanii/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "o-kompanii-missiya"
+        label: "Лучшие двери открыты для Вашего ребёнка"
+        file: "src/site-albion-v2/content/ru/o-kompanii/missiya/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "o-kompanii-rezultaty"
+        label: "Цифры и результаты ALBION"
+        file: "src/site-albion-v2/content/ru/o-kompanii/rezultaty/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "komanda"
+        label: "Команда ALBION"
+        file: "src/site-albion-v2/content/ru/komanda/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "kejsy"
+        label: "Кейсы: истории наших студентов"
+        file: "src/site-albion-v2/content/ru/kejsy/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "otzyvy"
+        label: "Отзывы семей и студентов ALBION"
+        file: "src/site-albion-v2/content/ru/otzyvy/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+  - name: "group7"
+    label: "Оценка и прочее"
+    delete: false
+    create: false
+    files:
+
+      - name: "akademicheskaya-otsenka"
+        label: "Академическая оценка: объективная картина ученика"
+        file: "src/site-albion-v2/content/ru/akademicheskaya-otsenka/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "akademicheskaya-otsenka-apt"
+        label: "APT (Academic Profiling Test): что измеряет и как читать рез"
+        file: "src/site-albion-v2/content/ru/akademicheskaya-otsenka/apt/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
+
+      - name: "privacy"
+        label: "Политика конфиденциальности"
+        file: "src/site-albion-v2/content/ru/privacy/index.md"
+
+    fields:
+      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
+      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
+      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }

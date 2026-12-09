@@ -182,7 +182,11 @@ for (const lang of RU_ONLY ? ["ru"] : ["ru", "en"]) {
   for (const file of collect(dir)) {
     const raw = readFileSync(file, "utf8");
     const { fm, body } = frontmatter(raw);
-    const url = fm.url ? norm(fm.url) : null;
+    // CMS-created entries may omit technical frontmatter: the URL is derived from the file path,
+    // which reproduces the existing convention exactly (content/ru/<path>/index.md -> /ru/<path>/).
+    const relPath = file.slice(dir.length + 1).replace(/\\/g, "/").replace(/\/index\.md$/i, "");
+    const derived = relPath ? (lang === "ru" ? `/ru/${relPath}/` : `/${relPath}/`) : lang === "ru" ? "/ru/" : "/";
+    const url = fm.url ? norm(fm.url) : norm(derived);
     if (!url) { warnings.push(`no url: ${file}`); continue; }
     if (EXCLUDE.has(url)) continue;
     const blocks = parseBlocks(body);
