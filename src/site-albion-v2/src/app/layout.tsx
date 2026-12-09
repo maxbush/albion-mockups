@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter_Tight } from "next/font/google";
 import type { ReactNode } from "react";
+import DevPublishBar from "@/components/layout/DevPublishBar";
 import RevealObserver from "@/components/layout/RevealObserver";
 import { getDictionary } from "@/lib/i18n";
 import { INDEXABLE, metadataBase, social } from "@/lib/seo";
@@ -74,6 +75,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </p>
         )}
         <RevealObserver />
+        <DevPublishBar />
       </body>
     </html>
   );
