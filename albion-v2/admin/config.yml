@@ -17,8 +17,8 @@ public_folder: /images/uploads
 locale: ru
 collections:
 - name: blog
-  label: Блог — статьи
-  label_singular: Блог — статьи
+  label: RU · Блог — статьи
+  label_singular: RU · Блог — статьи
   folder: src/site-albion-v2/content/ru/blog
   path: '{{slug}}/index'
   extension: md
@@ -73,8 +73,8 @@ collections:
     widget: hidden
     required: false
 - name: events
-  label: События
-  label_singular: События
+  label: RU · События
+  label_singular: RU · События
   folder: src/site-albion-v2/content/ru/sobytiya
   path: '{{slug}}/index'
   extension: md
@@ -129,8 +129,8 @@ collections:
     widget: hidden
     required: false
 - name: guides
-  label: Гиды — новые
-  label_singular: Гиды — новые
+  label: RU · Гиды — новые
+  label_singular: RU · Гиды — новые
   folder: src/site-albion-v2/content/ru/resursy
   path: '{{slug}}/index'
   extension: md
@@ -184,176 +184,8 @@ collections:
   - name: page_type
     widget: hidden
     required: false
-- name: en-blog
-  label: EN · Blog posts
-  label_singular: EN · Blog posts
-  folder: src/site-albion-v2/content/en/blog
-  path: '{{slug}}/index'
-  extension: md
-  format: yaml-frontmatter
-  create: true
-  slug:
-    encoding: ascii
-    sanitize_replacement: '-'
-  summary: '{{title}}'
-  preview_path: /blog/{{slug}}/
-  fields:
-  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
-    name: publish
-    widget: boolean
-    default: true
-    required: false
-  - label: Заголовок страницы (title, до ~60 знаков)
-    name: title
-    widget: string
-    required: true
-  - label: Описание (description, до ~160 знаков)
-    name: description
-    widget: text
-    required: true
-  - label: Дата публикации
-    name: datePublished
-    widget: datetime
-    required: false
-    date_format: YYYY-MM-DD
-    time_format: false
-  - label: Дата обновления
-    name: dateModified
-    widget: datetime
-    required: false
-    date_format: YYYY-MM-DD
-    time_format: false
-  - label: Текст статьи
-    name: body
-    widget: markdown
-    required: true
-    hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-  - name: url
-    widget: hidden
-    required: false
-  - name: url_pair
-    widget: hidden
-    required: false
-  - name: lang
-    widget: hidden
-    required: false
-  - name: page_type
-    widget: hidden
-    required: false
-- name: en-events
-  label: EN · Events
-  label_singular: EN · Events
-  folder: src/site-albion-v2/content/en/events
-  path: '{{slug}}/index'
-  extension: md
-  format: yaml-frontmatter
-  create: true
-  slug:
-    encoding: ascii
-    sanitize_replacement: '-'
-  summary: '{{title}}'
-  preview_path: /events/{{slug}}/
-  fields:
-  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
-    name: publish
-    widget: boolean
-    default: true
-    required: false
-  - label: Заголовок страницы (title, до ~60 знаков)
-    name: title
-    widget: string
-    required: true
-  - label: Описание (description, до ~160 знаков)
-    name: description
-    widget: text
-    required: true
-  - label: Дата публикации
-    name: datePublished
-    widget: datetime
-    required: false
-    date_format: YYYY-MM-DD
-    time_format: false
-  - label: Дата обновления
-    name: dateModified
-    widget: datetime
-    required: false
-    date_format: YYYY-MM-DD
-    time_format: false
-  - label: Текст статьи
-    name: body
-    widget: markdown
-    required: true
-    hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-  - name: url
-    widget: hidden
-    required: false
-  - name: url_pair
-    widget: hidden
-    required: false
-  - name: lang
-    widget: hidden
-    required: false
-  - name: page_type
-    widget: hidden
-    required: false
-- name: en-guides
-  label: EN · Guides — new
-  label_singular: EN · Guides — new
-  folder: src/site-albion-v2/content/en/resources
-  path: '{{slug}}/index'
-  extension: md
-  format: yaml-frontmatter
-  create: true
-  slug:
-    encoding: ascii
-    sanitize_replacement: '-'
-  summary: '{{title}}'
-  preview_path: /resources/{{slug}}/
-  fields:
-  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
-    name: publish
-    widget: boolean
-    default: true
-    required: false
-  - label: Заголовок страницы (title, до ~60 знаков)
-    name: title
-    widget: string
-    required: true
-  - label: Описание (description, до ~160 знаков)
-    name: description
-    widget: text
-    required: true
-  - label: Дата публикации
-    name: datePublished
-    widget: datetime
-    required: false
-    date_format: YYYY-MM-DD
-    time_format: false
-  - label: Дата обновления
-    name: dateModified
-    widget: datetime
-    required: false
-    date_format: YYYY-MM-DD
-    time_format: false
-  - label: Текст статьи
-    name: body
-    widget: markdown
-    required: true
-    hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-  - name: url
-    widget: hidden
-    required: false
-  - name: url_pair
-    widget: hidden
-    required: false
-  - name: lang
-    widget: hidden
-    required: false
-  - name: page_type
-    widget: hidden
-    required: false
 - name: ru-group0
-  label: Главная и разделы
+  label: RU · Главная и разделы
   delete: false
   create: false
   files:
@@ -550,108 +382,7 @@ collections:
       widget: hidden
       required: false
 - name: ru-group1
-  label: Гиды (ресурсы)
-  delete: false
-  create: false
-  files:
-  - name: resursy-gid-dlya-roditeley
-    label: 'Гид для родителей: британские школы'
-    file: src/site-albion-v2/content/ru/resursy/gid-dlya-roditeley/index.md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: resursy-gid-po-intervyu
-    label: Гид по вступительному интервью
-    file: src/site-albion-v2/content/ru/resursy/gid-po-intervyu/index.md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: resursy-gid-po-testam
-    label: Гид по вступительным тестам
-    file: src/site-albion-v2/content/ru/resursy/gid-po-testam/index.md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-- name: ru-group2
-  label: Частные школы
+  label: RU · Частные школы
   delete: false
   create: false
   files:
@@ -815,8 +546,109 @@ collections:
     - name: publish
       widget: hidden
       required: false
+- name: ru-group2
+  label: RU · Академическая оценка
+  delete: false
+  create: false
+  files:
+  - name: akademicheskaya-otsenka
+    label: 'Академическая оценка: объективная картина ученика'
+    file: src/site-albion-v2/content/ru/akademicheskaya-otsenka/index.md
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: akademicheskaya-otsenka-apt
+    label: 'APT (Academic Profiling Test): что измеряет и как читать рез'
+    file: src/site-albion-v2/content/ru/akademicheskaya-otsenka/apt/index.md
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: karernoe-orientirovanie
+    label: 'Карьерное ориентирование: от предметов к профессии'
+    file: src/site-albion-v2/content/ru/karernoe-orientirovanie/index.md
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: ru-group3
-  label: Поступление в вузы
+  label: RU · Поступление в вузы
   delete: false
   create: false
   files:
@@ -1109,7 +941,7 @@ collections:
       widget: hidden
       required: false
 - name: ru-group4
-  label: Репетиторы
+  label: RU · Репетиторы
   delete: false
   create: false
   files:
@@ -1306,7 +1138,7 @@ collections:
       widget: hidden
       required: false
 - name: ru-group5
-  label: Летние школы и язык
+  label: RU · Летние школы и язык
   delete: false
   create: false
   files:
@@ -1439,7 +1271,7 @@ collections:
       widget: hidden
       required: false
 - name: ru-group6
-  label: Взрослым и executive
+  label: RU · Взрослым и executive
   delete: false
   create: false
   files:
@@ -1603,40 +1435,8 @@ collections:
     - name: publish
       widget: hidden
       required: false
-  - name: karernoe-orientirovanie
-    label: 'Карьерное ориентирование: от предметов к профессии'
-    file: src/site-albion-v2/content/ru/karernoe-orientirovanie/index.md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
 - name: ru-group7
-  label: О компании
+  label: RU · О компании
   delete: false
   create: false
   files:
@@ -1833,13 +1633,13 @@ collections:
       widget: hidden
       required: false
 - name: ru-group8
-  label: Оценка и прочее
+  label: RU · Гиды и прочее
   delete: false
   create: false
   files:
-  - name: akademicheskaya-otsenka
-    label: 'Академическая оценка: объективная картина ученика'
-    file: src/site-albion-v2/content/ru/akademicheskaya-otsenka/index.md
+  - name: resursy-gid-dlya-roditeley
+    label: 'Гид для родителей: британские школы'
+    file: src/site-albion-v2/content/ru/resursy/gid-dlya-roditeley/index.md
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1869,9 +1669,41 @@ collections:
     - name: publish
       widget: hidden
       required: false
-  - name: akademicheskaya-otsenka-apt
-    label: 'APT (Academic Profiling Test): что измеряет и как читать рез'
-    file: src/site-albion-v2/content/ru/akademicheskaya-otsenka/apt/index.md
+  - name: resursy-gid-po-intervyu
+    label: Гид по вступительному интервью
+    file: src/site-albion-v2/content/ru/resursy/gid-po-intervyu/index.md
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: resursy-gid-po-testam
+    label: Гид по вступительным тестам
+    file: src/site-albion-v2/content/ru/resursy/gid-po-testam/index.md
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -1933,6 +1765,174 @@ collections:
     - name: publish
       widget: hidden
       required: false
+- name: en-blog
+  label: EN · Blog posts
+  label_singular: EN · Blog posts
+  folder: src/site-albion-v2/content/en/blog
+  path: '{{slug}}/index'
+  extension: md
+  format: yaml-frontmatter
+  create: true
+  slug:
+    encoding: ascii
+    sanitize_replacement: '-'
+  summary: '{{title}}'
+  preview_path: /blog/{{slug}}/
+  fields:
+  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
+    name: publish
+    widget: boolean
+    default: true
+    required: false
+  - label: Заголовок страницы (title, до ~60 знаков)
+    name: title
+    widget: string
+    required: true
+  - label: Описание (description, до ~160 знаков)
+    name: description
+    widget: text
+    required: true
+  - label: Дата публикации
+    name: datePublished
+    widget: datetime
+    required: false
+    date_format: YYYY-MM-DD
+    time_format: false
+  - label: Дата обновления
+    name: dateModified
+    widget: datetime
+    required: false
+    date_format: YYYY-MM-DD
+    time_format: false
+  - label: Текст статьи
+    name: body
+    widget: markdown
+    required: true
+    hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+  - name: url
+    widget: hidden
+    required: false
+  - name: url_pair
+    widget: hidden
+    required: false
+  - name: lang
+    widget: hidden
+    required: false
+  - name: page_type
+    widget: hidden
+    required: false
+- name: en-events
+  label: EN · Events
+  label_singular: EN · Events
+  folder: src/site-albion-v2/content/en/events
+  path: '{{slug}}/index'
+  extension: md
+  format: yaml-frontmatter
+  create: true
+  slug:
+    encoding: ascii
+    sanitize_replacement: '-'
+  summary: '{{title}}'
+  preview_path: /events/{{slug}}/
+  fields:
+  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
+    name: publish
+    widget: boolean
+    default: true
+    required: false
+  - label: Заголовок страницы (title, до ~60 знаков)
+    name: title
+    widget: string
+    required: true
+  - label: Описание (description, до ~160 знаков)
+    name: description
+    widget: text
+    required: true
+  - label: Дата публикации
+    name: datePublished
+    widget: datetime
+    required: false
+    date_format: YYYY-MM-DD
+    time_format: false
+  - label: Дата обновления
+    name: dateModified
+    widget: datetime
+    required: false
+    date_format: YYYY-MM-DD
+    time_format: false
+  - label: Текст статьи
+    name: body
+    widget: markdown
+    required: true
+    hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+  - name: url
+    widget: hidden
+    required: false
+  - name: url_pair
+    widget: hidden
+    required: false
+  - name: lang
+    widget: hidden
+    required: false
+  - name: page_type
+    widget: hidden
+    required: false
+- name: en-guides
+  label: EN · Guides — new
+  label_singular: EN · Guides — new
+  folder: src/site-albion-v2/content/en/resources
+  path: '{{slug}}/index'
+  extension: md
+  format: yaml-frontmatter
+  create: true
+  slug:
+    encoding: ascii
+    sanitize_replacement: '-'
+  summary: '{{title}}'
+  preview_path: /resources/{{slug}}/
+  fields:
+  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
+    name: publish
+    widget: boolean
+    default: true
+    required: false
+  - label: Заголовок страницы (title, до ~60 знаков)
+    name: title
+    widget: string
+    required: true
+  - label: Описание (description, до ~160 знаков)
+    name: description
+    widget: text
+    required: true
+  - label: Дата публикации
+    name: datePublished
+    widget: datetime
+    required: false
+    date_format: YYYY-MM-DD
+    time_format: false
+  - label: Дата обновления
+    name: dateModified
+    widget: datetime
+    required: false
+    date_format: YYYY-MM-DD
+    time_format: false
+  - label: Текст статьи
+    name: body
+    widget: markdown
+    required: true
+    hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+  - name: url
+    widget: hidden
+    required: false
+  - name: url_pair
+    widget: hidden
+    required: false
+  - name: lang
+    widget: hidden
+    required: false
+  - name: page_type
+    widget: hidden
+    required: false
 - name: en-group20
   label: EN · Home & sections
   delete: false
@@ -2131,107 +2131,6 @@ collections:
       widget: hidden
       required: false
 - name: en-group21
-  label: EN · Guides
-  delete: false
-  create: false
-  files:
-  - name: en-resources-parents-guide
-    label: Parents' Guide to British Schools
-    file: src/site-albion-v2/content/en/resources/parents-guide/index.md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-resources-interview-guide
-    label: Guide to the Admissions Interview
-    file: src/site-albion-v2/content/en/resources/interview-guide/index.md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-  - name: en-resources-entrance-tests-guide
-    label: Guide to Entrance Tests for UK Schools and Universities
-    file: src/site-albion-v2/content/en/resources/entrance-tests-guide/index.md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
-- name: en-group22
   label: EN · Private schools
   delete: false
   create: false
@@ -2367,6 +2266,107 @@ collections:
   - name: en-private-schools-guardianship
     label: Educational guardianship for pupils at UK schools
     file: src/site-albion-v2/content/en/private-schools/guardianship/index.md
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+- name: en-group22
+  label: EN · Assessment
+  delete: false
+  create: false
+  files:
+  - name: en-assessment
+    label: 'Academic assessment: an honest picture of where your child s'
+    file: src/site-albion-v2/content/en/assessment/index.md
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-assessment-apt
+    label: 'APT (Academic Profiling Test): what it measures and how to r'
+    file: src/site-albion-v2/content/en/assessment/apt/index.md
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-career-guidance
+    label: Career guidance for school students
+    file: src/site-albion-v2/content/en/career-guidance/index.md
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3184,38 +3184,6 @@ collections:
     - name: publish
       widget: hidden
       required: false
-  - name: en-career-guidance
-    label: Career guidance for school students
-    file: src/site-albion-v2/content/en/career-guidance/index.md
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-      required: false
-    - name: url_pair
-      widget: hidden
-      required: false
-    - name: lang
-      widget: hidden
-      required: false
-    - name: page_type
-      widget: hidden
-      required: false
-    - name: publish
-      widget: hidden
-      required: false
 - name: en-group27
   label: EN · Company
   delete: false
@@ -3414,13 +3382,13 @@ collections:
       widget: hidden
       required: false
 - name: en-group28
-  label: EN · Assessment & misc
+  label: EN · Guides & misc
   delete: false
   create: false
   files:
-  - name: en-assessment
-    label: 'Academic assessment: an honest picture of where your child s'
-    file: src/site-albion-v2/content/en/assessment/index.md
+  - name: en-resources-parents-guide
+    label: Parents' Guide to British Schools
+    file: src/site-albion-v2/content/en/resources/parents-guide/index.md
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title
@@ -3450,9 +3418,41 @@ collections:
     - name: publish
       widget: hidden
       required: false
-  - name: en-assessment-apt
-    label: 'APT (Academic Profiling Test): what it measures and how to r'
-    file: src/site-albion-v2/content/en/assessment/apt/index.md
+  - name: en-resources-interview-guide
+    label: Guide to the Admissions Interview
+    file: src/site-albion-v2/content/en/resources/interview-guide/index.md
+    fields:
+    - label: Заголовок страницы (title, до ~60 знаков)
+      name: title
+      widget: string
+      required: true
+    - label: Описание (description, до ~160 знаков)
+      name: description
+      widget: text
+      required: true
+    - label: Текст страницы
+      name: body
+      widget: markdown
+      required: true
+      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
+  - name: en-resources-entrance-tests-guide
+    label: Guide to Entrance Tests for UK Schools and Universities
+    file: src/site-albion-v2/content/en/resources/entrance-tests-guide/index.md
     fields:
     - label: Заголовок страницы (title, до ~60 знаков)
       name: title

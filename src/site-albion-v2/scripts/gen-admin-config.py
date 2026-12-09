@@ -71,27 +71,29 @@ def folder_coll(name, label, folder):
 
 
 RU_GROUPS = {
-    "Главная и разделы": ["", "blog", "resursy", "sobytiya", "kontakty", "anketa"],
-    "Гиды (ресурсы)": ["resursy/gid-dlya-roditeley", "resursy/gid-po-intervyu", "resursy/gid-po-testam"],
-    "Частные школы": ["chastnye-shkoly", "chastnye-shkoly/pansiony", "chastnye-shkoly/dnevnye-shkoly", "chastnye-shkoly/vstupitelnye-ekzameny", "chastnye-shkoly/opeka"],
-    "Поступление в вузы": ["postuplenie-v-universitety", "postuplenie-v-universitety/oksbridzh", "postuplenie-v-universitety/ucas", "postuplenie-v-universitety/ekzameny", "postuplenie-v-universitety/magistratura", "postuplenie-v-universitety/doktorantura", "postuplenie-v-universitety/motivatsionnoe-pismo", "postuplenie-v-universitety/evropa", "postuplenie-v-universitety/ssha"],
-    "Репетиторы": ["repetitory", "repetitory/a-level", "repetitory/gcse", "repetitory/ib", "repetitory/intensivy", "repetitory/intensivy/paskha"],
-    "Летние школы и язык": ["letnie-shkoly", "letnie-shkoly/oksford", "yazykovaya-podgotovka", "domashnee-obuchenie"],
-    "Взрослым и executive": ["executive-obrazovanie", "executive-obrazovanie/mba", "executive-obrazovanie/mba/oksford-said", "executive-obrazovanie/mba/oksford-emba", "executive-obrazovanie/upravlencheskie-programmy", "karernoe-orientirovanie"],
-    "О компании": ["o-kompanii", "o-kompanii/missiya", "o-kompanii/rezultaty", "komanda", "kejsy", "otzyvy"],
-    "Оценка и прочее": ["akademicheskaya-otsenka", "akademicheskaya-otsenka/apt", "privacy"],
+    # Порядок повторяет меню сайта: главная -> школьникам (школы+оценка) -> вузы ->
+    # репетиторы -> лето/язык -> взрослым -> о компании -> прочее. Так редактор ищет интуитивно.
+    "RU · Главная и разделы": ["", "blog", "resursy", "sobytiya", "kontakty", "anketa"],
+    "RU · Частные школы": ["chastnye-shkoly", "chastnye-shkoly/pansiony", "chastnye-shkoly/dnevnye-shkoly", "chastnye-shkoly/vstupitelnye-ekzameny", "chastnye-shkoly/opeka"],
+    "RU · Академическая оценка": ["akademicheskaya-otsenka", "akademicheskaya-otsenka/apt", "karernoe-orientirovanie"],
+    "RU · Поступление в вузы": ["postuplenie-v-universitety", "postuplenie-v-universitety/oksbridzh", "postuplenie-v-universitety/ucas", "postuplenie-v-universitety/ekzameny", "postuplenie-v-universitety/magistratura", "postuplenie-v-universitety/doktorantura", "postuplenie-v-universitety/motivatsionnoe-pismo", "postuplenie-v-universitety/evropa", "postuplenie-v-universitety/ssha"],
+    "RU · Репетиторы": ["repetitory", "repetitory/a-level", "repetitory/gcse", "repetitory/ib", "repetitory/intensivy", "repetitory/intensivy/paskha"],
+    "RU · Летние школы и язык": ["letnie-shkoly", "letnie-shkoly/oksford", "yazykovaya-podgotovka", "domashnee-obuchenie"],
+    "RU · Взрослым и executive": ["executive-obrazovanie", "executive-obrazovanie/mba", "executive-obrazovanie/mba/oksford-said", "executive-obrazovanie/mba/oksford-emba", "executive-obrazovanie/upravlencheskie-programmy"],
+    "RU · О компании": ["o-kompanii", "o-kompanii/missiya", "o-kompanii/rezultaty", "komanda", "kejsy", "otzyvy"],
+    "RU · Гиды и прочее": ["resursy/gid-dlya-roditeley", "resursy/gid-po-intervyu", "resursy/gid-po-testam", "privacy"],
 }
 
 EN_GROUPS = {
     "EN · Home & sections": ["", "blog", "resources", "events", "contact", "apply"],
-    "EN · Guides": ["resources/parents-guide", "resources/interview-guide", "resources/entrance-tests-guide"],
     "EN · Private schools": ["private-schools", "private-schools/boarding", "private-schools/day-schools", "private-schools/entrance-exams", "private-schools/guardianship"],
+    "EN · Assessment": ["assessment", "assessment/apt", "career-guidance"],
     "EN · University admissions": ["university-admissions", "university-admissions/oxbridge", "university-admissions/ucas", "university-admissions/admissions-tests", "university-admissions/masters", "university-admissions/phd", "university-admissions/personal-statement", "university-admissions/europe", "university-admissions/usa"],
     "EN · Tutors": ["tutors", "tutors/a-level", "tutors/gcse", "tutors/ib", "tutors/revision-courses", "tutors/revision-courses/easter", "tutors/homeschooling"],
     "EN · Summer & language": ["summer-schools", "summer-schools/oxford", "language-preparation"],
-    "EN · Adults & executive": ["executive-education", "executive-education/mba", "executive-education/mba/oxford-said", "executive-education/mba/oxford-executive-mba", "executive-education/management-programmes", "career-guidance"],
+    "EN · Adults & executive": ["executive-education", "executive-education/mba", "executive-education/mba/oxford-said", "executive-education/mba/oxford-executive-mba", "executive-education/management-programmes"],
     "EN · Company": ["about", "about/mission", "about/results", "team", "cases", "reviews"],
-    "EN · Assessment & misc": ["assessment", "assessment/apt", "privacy"],
+    "EN · Guides & misc": ["resources/parents-guide", "resources/interview-guide", "resources/entrance-tests-guide", "privacy"],
 }
 
 
@@ -134,19 +136,18 @@ config = {
     "collections": [],
 }
 
-# RU creatable
-config["collections"].append(folder_coll("blog", "Блог — статьи", "src/site-albion-v2/content/ru/blog"))
-config["collections"].append(folder_coll("events", "События", "src/site-albion-v2/content/ru/sobytiya"))
-config["collections"].append(folder_coll("guides", "Гиды — новые", "src/site-albion-v2/content/ru/resursy"))
-# EN creatable
-config["collections"].append(folder_coll("en-blog", "EN · Blog posts", "src/site-albion-v2/content/en/blog"))
-config["collections"].append(folder_coll("en-events", "EN · Events", "src/site-albion-v2/content/en/events"))
-config["collections"].append(folder_coll("en-guides", "EN · Guides — new", "src/site-albion-v2/content/en/resources"))
-# fixed pages
+# Сначала всё RU (создаваемое, затем страницы по порядку меню), потом всё EN — блоки не перемешаны.
+config["collections"].append(folder_coll("blog", "RU · Блог — статьи", "src/site-albion-v2/content/ru/blog"))
+config["collections"].append(folder_coll("events", "RU · События", "src/site-albion-v2/content/ru/sobytiya"))
+config["collections"].append(folder_coll("guides", "RU · Гиды — новые", "src/site-albion-v2/content/ru/resursy"))
 for gi, (label, dirs) in enumerate(RU_GROUPS.items()):
     c = files_collection("ru", gi, label, dirs)
     if c:
         config["collections"].append(c)
+# EN creatable
+config["collections"].append(folder_coll("en-blog", "EN · Blog posts", "src/site-albion-v2/content/en/blog"))
+config["collections"].append(folder_coll("en-events", "EN · Events", "src/site-albion-v2/content/en/events"))
+config["collections"].append(folder_coll("en-guides", "EN · Guides — new", "src/site-albion-v2/content/en/resources"))
 for gi, (label, dirs) in enumerate(EN_GROUPS.items()):
     c = files_collection("en", gi + 20, label, dirs)
     if c:
