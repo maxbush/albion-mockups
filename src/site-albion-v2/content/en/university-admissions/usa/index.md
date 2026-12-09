@@ -3,8 +3,8 @@ url: /university-admissions/usa/
 url_pair: /ru/postuplenie-v-universitety/ssha/
 lang: en
 page_type: service
-title: Ivy League and US University Admissions | ALBION Oxford
-description: Applying to the Ivy League and other US universities: choosing where to apply, strategy, essays, and SAT, GMAT or GRE tutoring. Start with a short enquiry.
+title: "Ivy League and US University Admissions | ALBION Oxford"
+description: "Applying to the Ivy League and other US universities: choosing where to apply, strategy, essays, and SAT, GMAT or GRE tutoring. Start with a short enquiry."
 publish: true
 ---
 

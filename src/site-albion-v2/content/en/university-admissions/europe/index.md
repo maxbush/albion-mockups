@@ -3,8 +3,8 @@ url: /university-admissions/europe/
 url_pair: /ru/postuplenie-v-universitety/evropa/
 lang: en
 page_type: service
-title: European University Admissions Support | ALBION Oxford
-description: Undergraduate, master's, doctoral and business-school applications across Europe, from the Sorbonne to Bocconi and INSEAD. Strategy, papers and tutors in one team.
+title: "European University Admissions Support | ALBION Oxford"
+description: "Undergraduate, master's, doctoral and business-school applications across Europe, from the Sorbonne to Bocconi and INSEAD. Strategy, papers and tutors in one team."
 publish: true
 ---
 

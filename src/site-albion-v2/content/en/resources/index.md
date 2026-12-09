@@ -3,8 +3,8 @@ url: /resources/
 url_pair: /ru/resursy/
 lang: en
 page_type: hub
-title: Resources: UK School and Admissions Guides | ALBION Oxford
-description: Three readable guides from ALBION on British schools, entrance tests and admissions interviews, written for families who are choosing a route and a schedule.
+title: "Resources: UK School and Admissions Guides | ALBION Oxford"
+description: "Three readable guides from ALBION on British schools, entrance tests and admissions interviews, written for families who are choosing a route and a schedule."
 publish: true
 ---
 

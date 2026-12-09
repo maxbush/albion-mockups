@@ -3,8 +3,8 @@ url: /private-schools/
 url_pair: /ru/chastnye-shkoly/
 lang: en
 page_type: pillar
-title: Private Schools in the UK: Choosing & Entry | ALBION Oxford
-description: How private schools in the UK work: entry points at 7+, 11+, 13+ and 16+, day or boarding, termly fees. 96% of ALBION students secure a place at their chosen school.
+title: "Private Schools in the UK: Choosing & Entry | ALBION Oxford"
+description: "How private schools in the UK work: entry points at 7+, 11+, 13+ and 16+, day or boarding, termly fees. 96% of ALBION students secure a place at their chosen school."
 publish: true
 ---
 

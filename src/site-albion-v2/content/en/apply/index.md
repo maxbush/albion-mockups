@@ -3,8 +3,8 @@ url: /apply/
 url_pair: /ru/anketa/
 lang: en
 page_type: funnel
-title: Start Your Application: Initial Consultation | ALBION Oxford
-description: A short form about your goal, the applicant's age, timing and budget. A consultant reviews your answers and invites you to an initial consultation.
+title: "Start Your Application: Initial Consultation | ALBION Oxford"
+description: "A short form about your goal, the applicant's age, timing and budget. A consultant reviews your answers and invites you to an initial consultation."
 publish: true
 ---
 

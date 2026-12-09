@@ -3,8 +3,8 @@ url: /ru/repetitory/intensivy/paskha/
 url_pair: /tutors/revision-courses/easter/
 lang: ru
 page_type: money
-title: Пасхальные интенсивы A-Level и GCSE — ALBION Oxford
-description: Пасхальные интенсивы с тьюторами ALBION перед майской сессией: экзаменационная техника, past papers, разбор ошибок. Даты наборов публикуем после подтверждения.
+title: "Пасхальные интенсивы A-Level и GCSE — ALBION Oxford"
+description: "Пасхальные интенсивы с тьюторами ALBION перед майской сессией: экзаменационная техника, past papers, разбор ошибок. Даты наборов публикуем после подтверждения."
 publish: true
 ---
 

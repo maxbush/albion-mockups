@@ -3,8 +3,8 @@ url: /blog/oxford-acceptance-rate/
 url_pair: /ru/blog/skolko-postupaet-v-oksford/
 lang: en
 page_type: article
-title: Oxford Acceptance Rate: Statistics and What They Mean | ALBION Oxford
-description: How many people apply to Oxford and Cambridge, how many receive offers and places, why the figures differ by course and by country, and how to read them.
+title: "Oxford Acceptance Rate: Statistics and What They Mean | ALBION Oxford"
+description: "How many people apply to Oxford and Cambridge, how many receive offers and places, why the figures differ by course and by country, and how to read them."
 publish: true
 datePublished: 2026-10-15
 dateModified: 2026-12-05

@@ -3,8 +3,8 @@ url: /career-guidance/
 url_pair: /ru/karernoe-orientirovanie/
 lang: en
 page_type: service
-title: Career Guidance for School Students | ALBION Oxford
-description: Career guidance that links subject choices and university courses to a student's future profession. See how ALBION works and send an enquiry.
+title: "Career Guidance for School Students | ALBION Oxford"
+description: "Career guidance that links subject choices and university courses to a student's future profession. See how ALBION works and send an enquiry."
 publish: true
 ---
 

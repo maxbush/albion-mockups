@@ -3,8 +3,8 @@ url: /private-schools/day-schools/
 url_pair: /ru/chastnye-shkoly/dnevnye-shkoly/
 lang: en
 page_type: money
-title: Private Day Schools in London & the UK | ALBION Oxford
-description: Private day schools in London and the UK: prep school, 11+, catchment and grammar explained. One ALBION team manages admission, no commission from schools.
+title: "Private Day Schools in London & the UK | ALBION Oxford"
+description: "Private day schools in London and the UK: prep school, 11+, catchment and grammar explained. One ALBION team manages admission, no commission from schools."
 publish: true
 ---
 

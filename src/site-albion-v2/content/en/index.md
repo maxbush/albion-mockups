@@ -3,8 +3,8 @@ url: /
 url_pair: /ru/
 lang: en
 page_type: home
-title: British Education Consultancy in Oxford | ALBION Oxford
-description: Oxford consultancy for UK school and university admissions, Oxbridge, tutoring, MBA and executive study. In British education since 2010. Start with a short form.
+title: "British Education Consultancy in Oxford | ALBION Oxford"
+description: "Oxford consultancy for UK school and university admissions, Oxbridge, tutoring, MBA and executive study. In British education since 2010. Start with a short form."
 publish: true
 ---
 

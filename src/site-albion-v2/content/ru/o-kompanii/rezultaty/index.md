@@ -3,8 +3,8 @@ url: /ru/o-kompanii/rezultaty/
 url_pair: /about/results/
 lang: ru
 page_type: trust
-title: Цифры и результаты ALBION: что они значат — ALBION Oxford
-description: Результаты ALBION: 96% учеников получают место в выбранной школе, 100% клиентов — оффер Russell Group, трое из четырёх в Оксфорд — интервью.
+title: "Цифры и результаты ALBION: что они значат — ALBION Oxford"
+description: "Результаты ALBION: 96% учеников получают место в выбранной школе, 100% клиентов — оффер Russell Group, трое из четырёх в Оксфорд — интервью."
 publish: true
 ---
 

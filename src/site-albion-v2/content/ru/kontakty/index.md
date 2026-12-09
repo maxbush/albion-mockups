@@ -3,8 +3,8 @@ url: /ru/kontakty/
 url_pair: /contact/
 lang: ru
 page_type: service
-title: Контакты: адрес, телефон и email в Оксфорде — ALBION Oxford
-description: Адрес офиса в Оксфорде, телефон и электронная почта ALBION. Что указать в запросе, чтобы консультант ответил по существу.
+title: "Контакты: адрес, телефон и email в Оксфорде — ALBION Oxford"
+description: "Адрес офиса в Оксфорде, телефон и электронная почта ALBION. Что указать в запросе, чтобы консультант ответил по существу."
 publish: true
 ---
 

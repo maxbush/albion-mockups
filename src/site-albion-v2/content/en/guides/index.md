@@ -3,8 +3,8 @@ url: /guides/
 url_pair: /ru/gidy/
 lang: en
 page_type: funnel
-title: UK Schools, UKiset and Oxbridge Guides | ALBION Oxford
-description: ALBION is writing PDF guides on UK schools, school entrance exams such as UKiset, and Oxbridge. Leave your email and we will send each one when it is out.
+title: "UK Schools, UKiset and Oxbridge Guides | ALBION Oxford"
+description: "ALBION is writing PDF guides on UK schools, school entrance exams such as UKiset, and Oxbridge. Leave your email and we will send each one when it is out."
 publish: true
 ---
 

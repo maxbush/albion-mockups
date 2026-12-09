@@ -3,8 +3,8 @@ url: /language-preparation/
 url_pair: /ru/yazykovaya-podgotovka/
 lang: en
 page_type: service
-title: English Language Preparation in the UK | ALBION Oxford
-description: Language school places in Oxford and London for children and adults, and one-to-one preparation for IELTS, DELF and Goethe-Zertifikat. Start with an enquiry.
+title: "English Language Preparation in the UK | ALBION Oxford"
+description: "Language school places in Oxford and London for children and adults, and one-to-one preparation for IELTS, DELF and Goethe-Zertifikat. Start with an enquiry."
 publish: true
 ---
 

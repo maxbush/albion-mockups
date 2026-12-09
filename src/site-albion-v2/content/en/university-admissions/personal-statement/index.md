@@ -3,8 +3,8 @@ url: /university-admissions/personal-statement/
 url_pair: /ru/postuplenie-v-universitety/motivatsionnoe-pismo/
 lang: en
 page_type: money
-title: What Is a Personal Statement? UCAS Guide | ALBION Oxford
-description: What a personal statement is and how to write one for UCAS, with notes for law and medicine. ALBION adds faculty positioning and several revision rounds.
+title: "What Is a Personal Statement? UCAS Guide | ALBION Oxford"
+description: "What a personal statement is and how to write one for UCAS, with notes for law and medicine. ALBION adds faculty positioning and several revision rounds."
 publish: true
 ---
 

@@ -3,8 +3,8 @@ url: /executive-education/mba/
 url_pair: /ru/executive-obrazovanie/mba/
 lang: en
 page_type: pillar
-title: MBA Admissions Consulting, Oxford Saïd | ALBION Oxford
-description: How ALBION helps you choose between full-time, accelerated and Executive MBA, and assesses fit between your profile and a programme. Start with the application form.
+title: "MBA Admissions Consulting, Oxford Saïd | ALBION Oxford"
+description: "How ALBION helps you choose between full-time, accelerated and Executive MBA, and assesses fit between your profile and a programme. Start with the application form."
 publish: true
 ---
 

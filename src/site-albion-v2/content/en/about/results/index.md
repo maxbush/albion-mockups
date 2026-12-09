@@ -3,8 +3,8 @@ url: /about/results/
 url_pair: /ru/o-kompanii/rezultaty/
 lang: en
 page_type: trust
-title: ALBION Results and Figures | ALBION Oxford
-description: ALBION results: 96% of students placed at their chosen school, 100% of clients with a Russell Group offer, and three of four Oxford candidates invited to interview.
+title: "ALBION Results and Figures | ALBION Oxford"
+description: "ALBION results: 96% of students placed at their chosen school, 100% of clients with a Russell Group offer, and three of four Oxford candidates invited to interview."
 publish: true
 ---
 

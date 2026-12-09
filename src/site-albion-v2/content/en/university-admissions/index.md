@@ -3,8 +3,8 @@ url: /university-admissions/
 url_pair: /ru/postuplenie-v-universitety/
 lang: en
 page_type: pillar
-title: UK University Admissions and UCAS Support | ALBION Oxford
-description: Help with UK university applications: course choice, UCAS, personal statement, tests and interviews. Full programme £6,000; consultation with written report £350.
+title: "UK University Admissions and UCAS Support | ALBION Oxford"
+description: "Help with UK university applications: course choice, UCAS, personal statement, tests and interviews. Full programme £6,000; consultation with written report £350."
 publish: true
 ---
 

@@ -3,8 +3,8 @@ url: /executive-education/management-programmes/
 url_pair: /ru/executive-obrazovanie/upravlencheskie-programmy/
 lang: en
 page_type: service
-title: Executive & Management Programmes in Oxford | ALBION Oxford
-description: Masters, MBA, EMBA, Executive Diploma and short executive programmes: how ALBION chooses the format and prepares CV, essays, references and interview.
+title: "Executive & Management Programmes in Oxford | ALBION Oxford"
+description: "Masters, MBA, EMBA, Executive Diploma and short executive programmes: how ALBION chooses the format and prepares CV, essays, references and interview."
 publish: true
 ---
 

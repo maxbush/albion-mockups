@@ -3,8 +3,8 @@ url: /resources/interview-guide/
 url_pair: /ru/resursy/gid-po-intervyu/
 lang: en
 page_type: guide
-title: Guide to the Admissions Interview | ALBION Oxford
-description: What school and Oxbridge interviewers listen for, how to talk about your personal statement aloud, how mock sessions work and the habits that weaken an interview.
+title: "Guide to the Admissions Interview | ALBION Oxford"
+description: "What school and Oxbridge interviewers listen for, how to talk about your personal statement aloud, how mock sessions work and the habits that weaken an interview."
 publish: true
 ---
 

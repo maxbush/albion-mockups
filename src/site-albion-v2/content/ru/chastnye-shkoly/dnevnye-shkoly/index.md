@@ -4,7 +4,7 @@ url_pair: /private-schools/day-schools/
 lang: ru
 page_type: money
 title: "Частные дневные школы Лондона и UK — ALBION Oxford"
-description: Дневные школы Лондона и Великобритании: prep и senior school, вход в 7+, 8+, 11+, география и стоимость. Подбор и подготовка одной командой.
+description: "Дневные школы Лондона и Великобритании: prep и senior school, вход в 7+, 8+, 11+, география и стоимость. Подбор и подготовка одной командой."
 publish: true
 ---
 

@@ -3,8 +3,8 @@ url: /private-schools/guardianship/
 url_pair: /ru/chastnye-shkoly/opeka/
 lang: en
 page_type: service
-title: Educational Guardianship Services in the UK | ALBION Oxford
-description: What a guardian does at a UK school and how ALBION guardianship works: a consultant who has known the child since admission, practical and academic support.
+title: "Educational Guardianship Services in the UK | ALBION Oxford"
+description: "What a guardian does at a UK school and how ALBION guardianship works: a consultant who has known the child since admission, practical and academic support."
 publish: true
 ---
 

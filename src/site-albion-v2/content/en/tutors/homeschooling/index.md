@@ -3,8 +3,8 @@ url: /tutors/homeschooling/
 url_pair: /ru/domashnee-obuchenie/
 lang: en
 page_type: service
-title: Homeschooling with Oxford Tutors | ALBION Oxford
-description: Home education tutors for UK and international families: in person or abroad, in term or the holidays, academic lessons from £65 an hour. Start with a questionnaire.
+title: "Homeschooling with Oxford Tutors | ALBION Oxford"
+description: "Home education tutors for UK and international families: in person or abroad, in term or the holidays, academic lessons from £65 an hour. Start with a questionnaire."
 publish: true
 ---
 

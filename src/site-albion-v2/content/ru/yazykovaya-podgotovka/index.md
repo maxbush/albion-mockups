@@ -3,8 +3,8 @@ url: /ru/yazykovaya-podgotovka/
 url_pair: /language-preparation/
 lang: ru
 page_type: service
-title: Языковая подготовка в Великобритании — ALBION Oxford
-description: Подбираем языковые школы в Оксфорде и Лондоне для детей и взрослых и индивидуально готовим к IELTS, DELF и Goethe-Zertifikat. Начните с анкеты.
+title: "Языковая подготовка в Великобритании — ALBION Oxford"
+description: "Подбираем языковые школы в Оксфорде и Лондоне для детей и взрослых и индивидуально готовим к IELTS, DELF и Goethe-Zertifikat. Начните с анкеты."
 publish: true
 ---
 

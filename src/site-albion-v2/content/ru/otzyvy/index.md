@@ -3,8 +3,8 @@ url: /ru/otzyvy/
 url_pair: /reviews/
 lang: ru
 page_type: trust
-title: Отзывы семей и студентов ALBION — ALBION Oxford
-description: Отзывы клиентов ALBION: оценка 5.0 на Google. Как мы информируем родителей о ходе работы: регулярные отчёты и письменные заключения.
+title: "Отзывы семей и студентов ALBION — ALBION Oxford"
+description: "Отзывы клиентов ALBION: оценка 5.0 на Google. Как мы информируем родителей о ходе работы: регулярные отчёты и письменные заключения."
 publish: true
 ---
 

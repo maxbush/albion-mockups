@@ -3,7 +3,7 @@ url: /ru/postuplenie-v-universitety/motivatsionnoe-pismo/
 url_pair: /university-admissions/personal-statement/
 lang: ru
 page_type: money
-title: Personal statement для UCAS | ALBION Oxford
+title: "Personal statement для UCAS | ALBION Oxford"
 description: "Личное заявление в британский университет: позиционирование под факультет, несколько циклов доработки, текст пишет сам ученик. Отдельно для права и медицины."
 publish: true
 ---

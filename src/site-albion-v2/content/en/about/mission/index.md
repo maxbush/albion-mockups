@@ -3,8 +3,8 @@ url: /about/mission/
 url_pair: /ru/o-kompanii/missiya/
 lang: en
 page_type: trust
-title: Mission: The Best Doors Open for Your Child | ALBION Oxford
-description: ALBION's mission: at every decisive moment, the best doors are open to your child. A long-term view, honesty about chances, the child's interests at the centre.
+title: "Mission: The Best Doors Open for Your Child | ALBION Oxford"
+description: "ALBION's mission: at every decisive moment, the best doors are open to your child. A long-term view, honesty about chances, the child's interests at the centre."
 publish: true
 ---
 

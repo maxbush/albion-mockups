@@ -3,8 +3,8 @@ url: /events/
 url_pair: /ru/sobytiya/
 lang: en
 page_type: hub
-title: Events and Webinars for UK Admissions | ALBION Oxford
-description: Webinars by ALBION for parents and applicants on admission to UK schools and universities. Dates and topics will be posted on this page.
+title: "Events and Webinars for UK Admissions | ALBION Oxford"
+description: "Webinars by ALBION for parents and applicants on admission to UK schools and universities. Dates and topics will be posted on this page."
 publish: true
 ---
 

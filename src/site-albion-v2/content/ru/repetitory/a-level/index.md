@@ -3,8 +3,8 @@ url: /ru/repetitory/a-level/
 url_pair: /tutors/a-level/
 lang: ru
 page_type: money
-title: Тьюторы A-Level: предметы и predicted grades — ALBION Oxford
-description: Подготовка к A-Level с тьюторами ALBION: выбор предметов с учётом университета, predicted grades, past papers, UCAS и Oxbridge. Онлайн и очно, от £65 в час.
+title: "Тьюторы A-Level: предметы и predicted grades — ALBION Oxford"
+description: "Подготовка к A-Level с тьюторами ALBION: выбор предметов с учётом университета, predicted grades, past papers, UCAS и Oxbridge. Онлайн и очно, от £65 в час."
 publish: true
 ---
 

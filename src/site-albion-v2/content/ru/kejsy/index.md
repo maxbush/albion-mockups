@@ -3,8 +3,8 @@ url: /ru/kejsy/
 url_pair: /cases/
 lang: ru
 page_type: trust
-title: Кейсы поступления в британские школы и вузы — ALBION Oxford
-description: Истории клиентов ALBION без имён: поступление в школы, университеты и Оксбридж, MBA и executive-программы, опека. Как мы решали сложные ситуации.
+title: "Кейсы поступления в британские школы и вузы — ALBION Oxford"
+description: "Истории клиентов ALBION без имён: поступление в школы, университеты и Оксбридж, MBA и executive-программы, опека. Как мы решали сложные ситуации."
 publish: true
 ---
 

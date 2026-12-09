@@ -44,7 +44,7 @@ NEXT_PUBLIC_YM_ID="112940153"
 NEXT_PUBLIC_GA4_ID="G-7LFYNETEV9"
 ```
 
-CI (dev stand) deliberately builds without the analytics IDs so dev traffic does not pollute production analytics. GA4 loads with consent mode v2 (analytics_storage denied until cookie accept); Yandex Metrika loads fully only after consent. GA4 conversion event: generate_lead fires only on successful endpoint submission.
+DEPLOY MODEL (since 2026-12): push to `dev` builds ONCE with production env and deploys to BOTH the dev stand and production simultaneously — there is no manual prod promotion step. CMS (Sveltia at /admin/) saves commit straight to `dev`, so client edits go live automatically in ~10-15 min. Rollback = git revert + push. GA4 loads with consent mode v2 (analytics_storage denied until cookie accept); Yandex Metrika loads fully only after consent. GA4 conversion event: generate_lead fires only on successful endpoint submission.
 
 ## IndexNow
 
@@ -55,3 +55,11 @@ cd src/site-albion-v2 && node scripts/indexnow.mjs
 ```
 
 The key file `public/528a3b72637fb1a902313399352a6a094c1fbbb7.txt` must stay at the site root (protocol requirement). Google does not support IndexNow — for Google use sitemap + GSC as before.
+
+## Deploy model (since 2026-12, changed)
+
+Push to `dev` builds ONCE with production env vars and deploys to BOTH the dev stand and production simultaneously — there is no manual prod-promotion step anymore. Sveltia CMS (`/admin/`) saves commit straight to `dev`, so client edits go live automatically in ~10-15 minutes. Rollback = `git revert` + push. Treat every push to `dev` as a production release: never push untested builds.
+
+## CMS content constraint
+
+Frontmatter scalar values (title/description) MUST be YAML-valid — wrap in double quotes when they contain colons. The custom build parser tolerates unquoted colons, but Sveltia CMS uses strict YAML and silently drops entries that fail to parse.

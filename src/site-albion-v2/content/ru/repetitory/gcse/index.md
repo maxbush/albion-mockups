@@ -3,8 +3,8 @@ url: /ru/repetitory/gcse/
 url_pair: /tutors/gcse/
 lang: ru
 page_type: money
-title: Тьюторы GCSE и IGCSE: предметы и exam boards — ALBION Oxford
-description: Подготовка к GCSE и IGCSE с тьюторами ALBION: диагностика, план работы с пробелами, past papers. Онлайн и очно в Оксфорде, ставки от £65 в час.
+title: "Тьюторы GCSE и IGCSE: предметы и exam boards — ALBION Oxford"
+description: "Подготовка к GCSE и IGCSE с тьюторами ALBION: диагностика, план работы с пробелами, past papers. Онлайн и очно в Оксфорде, ставки от £65 в час."
 publish: true
 ---
 

@@ -3,8 +3,8 @@ url: /ru/gidy/
 url_pair: /guides/
 lang: ru
 page_type: funnel
-title: PDF-гайды: школы UK, UKiset и Оксбридж — ALBION Oxford
-description: ALBION готовит PDF-гайды по школам Великобритании, экзаменам при поступлении в школы и Оксбриджу. Оставьте email, и мы пришлём гайд, когда он выйдет.
+title: "PDF-гайды: школы UK, UKiset и Оксбридж — ALBION Oxford"
+description: "ALBION готовит PDF-гайды по школам Великобритании, экзаменам при поступлении в школы и Оксбриджу. Оставьте email, и мы пришлём гайд, когда он выйдет."
 publish: true
 ---
 

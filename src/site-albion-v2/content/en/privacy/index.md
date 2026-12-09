@@ -3,8 +3,8 @@ url: /privacy/
 url_pair: /ru/privacy/
 lang: en
 page_type: service
-title: Privacy Policy | ALBION Oxford
-description: How ALBION collects, uses and protects personal data from this website: enquiry forms, correspondence and analytics cookies, and your rights under UK law.
+title: "Privacy Policy | ALBION Oxford"
+description: "How ALBION collects, uses and protects personal data from this website: enquiry forms, correspondence and analytics cookies, and your rights under UK law."
 publish: true
 ---
 

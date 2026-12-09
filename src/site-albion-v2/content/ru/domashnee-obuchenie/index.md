@@ -3,8 +3,8 @@ url: /ru/domashnee-obuchenie/
 url_pair: /tutors/homeschooling/
 lang: ru
 page_type: service
-title: Домашнее обучение по британской программе — ALBION Oxford
-description: Домашнее и выездное обучение с тьюторами ALBION по британской программе: в любой точке мира, в каникулы или в учебный период, от £65 в час.
+title: "Домашнее обучение по британской программе — ALBION Oxford"
+description: "Домашнее и выездное обучение с тьюторами ALBION по британской программе: в любой точке мира, в каникулы или в учебный период, от £65 в час."
 publish: true
 ---
 

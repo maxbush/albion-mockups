@@ -3,8 +3,8 @@ url: /summer-schools/oxford/
 url_pair: /ru/letnie-shkoly/oksford/
 lang: en
 page_type: money
-title: Oxford Summer Schools for Children and Teens | ALBION Oxford
-description: Oxford summer programmes: day camps for ages 6–12 and residential academic courses in Oxford colleges for ages 13–18. Matched through the application form.
+title: "Oxford Summer Schools for Children and Teens | ALBION Oxford"
+description: "Oxford summer programmes: day camps for ages 6–12 and residential academic courses in Oxford colleges for ages 13–18. Matched through the application form."
 publish: true
 ---
 

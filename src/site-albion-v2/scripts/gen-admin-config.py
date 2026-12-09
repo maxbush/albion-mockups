@@ -16,14 +16,14 @@ OUT = ROOT / "public" / "admin" / "config.yml"
 # Технические поля — hidden: не редактируются, но гарантированно round-trip'ятся
 # при сохранении (страховка от потери url/hreflang-пары при правках в CMS).
 TECH_HIDDEN = [
-    {"name": "url", "widget": "hidden", "required": False},
-    {"name": "url_pair", "widget": "hidden", "required": False},
-    {"name": "lang", "widget": "hidden", "required": False},
-    {"name": "page_type", "widget": "hidden", "required": False},
+    {"name": "url", "widget": "hidden"},
+    {"name": "url_pair", "widget": "hidden"},
+    {"name": "lang", "widget": "hidden"},
+    {"name": "page_type", "widget": "hidden"},
 ]
 
 PUBLISH_TOGGLE = {"label": "Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)", "name": "publish", "widget": "boolean", "default": True, "required": False}
-PUBLISH_HIDDEN = {"name": "publish", "widget": "hidden", "required": False}
+PUBLISH_HIDDEN = {"name": "publish", "widget": "hidden"}
 
 BODY_HINT = "Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###."
 
@@ -63,7 +63,6 @@ def folder_coll(name, label, folder):
         "extension": "md",
         "format": "yaml-frontmatter",
         "create": True,
-        "slug": {"encoding": "ascii", "sanitize_replacement": "-"},
         "summary": "{{title}}",
         "preview_path": base + "{{slug}}/",
         "fields": [dict(f) for f in ARTICLE_FIELDS],
@@ -136,13 +135,12 @@ def files_collection(lang, gi, label, dirs):
             "label": h1_of(p),
             "file": rel,
             "format": "yaml-frontmatter",
-            "extension": "md",
             "preview_path": url,
             "fields": [dict(f) for f in PAGE_FIELDS],
         })
     if not files:
         return None
-    return {"name": f"{lang}-group{gi}", "label": label, "delete": False, "create": False, "files": files}
+    return {"name": f"{lang}-group{gi}", "label": label, "files": files}
 
 
 config = {
@@ -154,12 +152,11 @@ config = {
         "auth_endpoint": "/auth",
     },
     "publish_mode": "simple",
-    "site_url": "https://dev.albion-consult.com",
+    "site_url": "https://albion-consult.com",
     "logo_url": "https://albion-consult.com/apple-icon.png",
-    "display_url": "https://dev.albion-consult.com",
+    "display_url": "https://albion-consult.com",
     "media_folder": "src/site-albion-v2/public/images/uploads",
     "public_folder": "/images/uploads",
-    "locale": "ru",
     "collections": [],
 }
 

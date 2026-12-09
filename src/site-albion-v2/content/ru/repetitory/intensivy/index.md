@@ -3,8 +3,8 @@ url: /ru/repetitory/intensivy/
 url_pair: /tutors/revision-courses/
 lang: ru
 page_type: pillar
-title: Интенсивные курсы GCSE, A-Level и IB — ALBION Oxford
-description: Revision-курсы с тьюторами ALBION перед экзаменами GCSE, A-Level и IB: диагностика, past papers, разбор ошибок. Онлайн и очно в Оксфорде по согласованию.
+title: "Интенсивные курсы GCSE, A-Level и IB — ALBION Oxford"
+description: "Revision-курсы с тьюторами ALBION перед экзаменами GCSE, A-Level и IB: диагностика, past papers, разбор ошибок. Онлайн и очно в Оксфорде по согласованию."
 publish: true
 ---
 

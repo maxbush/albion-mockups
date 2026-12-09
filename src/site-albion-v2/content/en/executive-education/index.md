@@ -3,8 +3,8 @@ url: /executive-education/
 url_pair: /ru/executive-obrazovanie/
 lang: en
 page_type: pillar
-title: Executive Education Admissions in Oxford | ALBION Oxford
-description: Turnkey application support for Executive MBA, MBA, management master's and short leadership programmes: profile review, essays, references, interview.
+title: "Executive Education Admissions in Oxford | ALBION Oxford"
+description: "Turnkey application support for Executive MBA, MBA, management master's and short leadership programmes: profile review, essays, references, interview."
 publish: true
 ---
 

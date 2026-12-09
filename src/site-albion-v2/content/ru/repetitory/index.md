@@ -3,8 +3,8 @@ url: /ru/repetitory/
 url_pair: /tutors/
 lang: ru
 page_type: pillar
-title: Тьюторы GCSE, A-Level и IB: Оксфорд и онлайн — ALBION Oxford
-description: Более 150 тьюторов в разных часовых поясах и более 3000 часов занятий в год: GCSE, A-Level, IB, вступительные экзамены в школы и университеты. Ставки от £65 в час.
+title: "Тьюторы GCSE, A-Level и IB: Оксфорд и онлайн — ALBION Oxford"
+description: "Более 150 тьюторов в разных часовых поясах и более 3000 часов занятий в год: GCSE, A-Level, IB, вступительные экзамены в школы и университеты. Ставки от £65 в час."
 publish: true
 ---
 

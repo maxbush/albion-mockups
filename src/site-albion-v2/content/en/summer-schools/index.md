@@ -3,8 +3,8 @@ url: /summer-schools/
 url_pair: /ru/letnie-shkoly/
 lang: en
 page_type: pillar
-title: UK Summer Schools and Camps for Ages 6–18 | ALBION Oxford
-description: How ALBION matches a child to a UK summer school or camp: day camps from £595 a week (2024 rates), residential courses from £3,495 (2026) and career courses.
+title: "UK Summer Schools and Camps for Ages 6–18 | ALBION Oxford"
+description: "How ALBION matches a child to a UK summer school or camp: day camps from £595 a week (2024 rates), residential courses from £3,495 (2026) and career courses."
 publish: true
 ---
 

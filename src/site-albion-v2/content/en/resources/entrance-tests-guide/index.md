@@ -3,8 +3,8 @@ url: /resources/entrance-tests-guide/
 url_pair: /ru/resursy/gid-po-testam/
 lang: en
 page_type: guide
-title: Guide to UK School and University Tests | ALBION Oxford
-description: Guide to UK entrance tests: what ISEB Pre-Test, CAT4, UKiset and Common Entrance measure, which university tests belong to which course, and how to prepare sensibly.
+title: "Guide to UK School and University Tests | ALBION Oxford"
+description: "Guide to UK entrance tests: what ISEB Pre-Test, CAT4, UKiset and Common Entrance measure, which university tests belong to which course, and how to prepare sensibly."
 publish: true
 ---
 

@@ -3,8 +3,8 @@ url: /ru/executive-obrazovanie/mba/
 url_pair: /executive-education/mba/
 lang: ru
 page_type: pillar
-title: Executive MBA: поступление и выбор формата — ALBION Oxford
-description: Full-time, accelerated или Executive MBA: как выбрать формат, что оценивает приёмная комиссия и как ALBION сопоставляет профиль кандидата с программой.
+title: "Executive MBA: поступление и выбор формата — ALBION Oxford"
+description: "Full-time, accelerated или Executive MBA: как выбрать формат, что оценивает приёмная комиссия и как ALBION сопоставляет профиль кандидата с программой."
 publish: true
 ---
 

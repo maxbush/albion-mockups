@@ -3,8 +3,8 @@ url: /ru/repetitory/ib/
 url_pair: /tutors/ib/
 lang: ru
 page_type: money
-title: Тьюторы IB: предметы, EE, TOK, CAS — ALBION Oxford
-description: Подготовка к IB Diploma с тьюторами ALBION: предметы HL и SL, Extended Essay, TOK, CAS, internal assessments. Онлайн, от £65 в час.
+title: "Тьюторы IB: предметы, EE, TOK, CAS — ALBION Oxford"
+description: "Подготовка к IB Diploma с тьюторами ALBION: предметы HL и SL, Extended Essay, TOK, CAS, internal assessments. Онлайн, от £65 в час."
 publish: true
 ---
 

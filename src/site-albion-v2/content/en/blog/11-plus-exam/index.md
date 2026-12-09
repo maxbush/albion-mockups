@@ -3,8 +3,8 @@ url: /blog/11-plus-exam/
 url_pair: /ru/blog/ekzamen-11-plus/
 lang: en
 page_type: article
-title: 11+ Exam: Independent and Grammar Schools | ALBION Oxford
-description: What the 11+ means for state grammar schools and for independent schools, how the two differ and how to prepare, including for children from overseas.
+title: "11+ Exam: Independent and Grammar Schools | ALBION Oxford"
+description: "What the 11+ means for state grammar schools and for independent schools, how the two differ and how to prepare, including for children from overseas."
 publish: true
 datePublished: 2026-10-15
 dateModified: 2026-12-05

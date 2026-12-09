@@ -3,8 +3,8 @@ url: /university-admissions/ucas/
 url_pair: /ru/postuplenie-v-universitety/ucas/
 lang: en
 page_type: money
-title: UCAS Deadline 2027: Dates, Reference, Offers | ALBION Oxford
-description: UCAS deadline for 2027 entry, reference, personal statement questions and how to accept an offer. ALBION advises on UCAS applications; consultation £350.
+title: "UCAS Deadline 2027: Dates, Reference, Offers | ALBION Oxford"
+description: "UCAS deadline for 2027 entry, reference, personal statement questions and how to accept an offer. ALBION advises on UCAS applications; consultation £350."
 publish: true
 ---
 

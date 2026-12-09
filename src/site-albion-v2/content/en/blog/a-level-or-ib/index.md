@@ -3,8 +3,8 @@ url: /blog/a-level-or-ib/
 url_pair: /ru/blog/a-level-ili-ib/
 lang: en
 page_type: article
-title: A-Level or IB: Which Fits Your University | ALBION Oxford
-description: How A-Levels and the IB Diploma differ, what Oxford and Cambridge ask for, and how to choose the qualification that fits the course, the school and the student.
+title: "A-Level or IB: Which Fits Your University | ALBION Oxford"
+description: "How A-Levels and the IB Diploma differ, what Oxford and Cambridge ask for, and how to choose the qualification that fits the course, the school and the student."
 publish: true
 datePublished: 2026-10-15
 dateModified: 2026-12-05
