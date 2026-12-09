@@ -9,9 +9,9 @@ backend:
   base_url: https://auth.albion-consult.com
   auth_endpoint: /auth
 publish_mode: simple
-site_url: https://albion-consult.com
+site_url: https://dev.albion-consult.com
 logo_url: https://albion-consult.com/apple-icon.png
-display_url: https://albion-consult.com
+display_url: https://dev.albion-consult.com
 media_folder: src/site-albion-v2/public/images/uploads
 public_folder: /images/uploads
 collections:

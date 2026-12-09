@@ -22,6 +22,51 @@ CLIENT_ID = os.environ.get("GITHUB_CLIENT_ID", "")
 CLIENT_SECRET = os.environ.get("GITHUB_CLIENT_SECRET", "")
 PORT = int(os.environ.get("PORT", "8611"))
 HOST = os.environ.get("HOST", "127.0.0.1")
+# Публикация в прод: PAT с правом actions:write на репозиторий + секретный ключ страницы
+GITHUB_PAT = os.environ.get("GITHUB_PAT", "")
+PUBLISH_KEY = os.environ.get("PUBLISH_KEY", "")
+REPO = os.environ.get("GITHUB_REPO", "maxbush/albion-mockups")
+
+PUBLISH_PAGE = """<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Публикация сайта ALBION</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:560px;margin:8vh auto;padding:0 20px;color:#1a1a1a}
+h1{font-size:22px}
+.card{border:1px solid #ddd;border-radius:12px;padding:24px;margin:16px 0}
+button{background:#1e4fd8;color:#fff;border:0;border-radius:8px;padding:16px 28px;font-size:18px;cursor:pointer;width:100%%}
+button:disabled{background:#999;cursor:default}
+ol{padding-left:20px;line-height:1.7}
+#status{margin-top:14px;font-size:15px;min-height:22px}
+.ok{color:#0a7a30}.err{color:#b00020}
+a{color:#1e4fd8}
+</style></head><body>
+<h1>Публикация сайта ALBION</h1>
+<div class="card">
+<ol>
+<li>Сохранили правки в <a href="https://albion-consult.com/admin/">админке</a></li>
+<li>Подождали 2–3 минуты, проверили на <a href="https://dev.albion-consult.com/ru/">превью-стенде</a></li>
+<li>Если всё хорошо — нажмите кнопку ниже</li>
+</ol>
+<button id="pub" onclick="publish()">Опубликовать на боевом сайте</button>
+<div id="status"></div>
+</div>
+<p style="color:#666;font-size:14px">После нажатия правки появятся на <a href="https://albion-consult.com/">albion-consult.com</a> через 2–5 минут. Если что-то пойдёт не так — напишите Максу, откат занимает минуту.</p>
+<script>
+function publish(){
+  var b=document.getElementById('pub'),s=document.getElementById('status');
+  b.disabled=true;s.textContent='Запускаю публикацию…';s.className='';
+  fetch('/publish/do?key='+encodeURIComponent(new URLSearchParams(location.search).get('key')||''),{method:'POST'})
+    .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})})
+    .then(function(x){
+      if(x.ok){s.textContent='Публикация запущена! Через 2–5 минут проверяйте albion-consult.com';s.className='ok';}
+      else{s.textContent='Ошибка: '+(x.d.error||'неизвестная')+'. Напишите Максу.';s.className='err';}
+    })
+    .catch(function(){s.textContent='Сервер не ответил. Напишите Максу.';s.className='err';});
+}
+</script>
+</body></html>"""
+
 
 SUCCESS_PAGE = """<!doctype html><html><body><script>
 (function () {
@@ -104,6 +149,51 @@ class Handler(BaseHTTPRequestHandler):
 
         if path == "/health":
             self._send(200, "ok", "text/plain")
+            return
+
+        if path == "/publish":
+            if not PUBLISH_KEY or (qs.get("key") or [""])[0] != PUBLISH_KEY:
+                self._send(403, "forbidden", "text/plain")
+                return
+            self._send(200, PUBLISH_PAGE)
+            return
+
+        self._send(404, "not found", "text/plain")
+
+    def do_POST(self):
+        parsed = urllib.parse.urlparse(self.path)
+        path = parsed.path.rstrip("/") or "/"
+        qs = urllib.parse.parse_qs(parsed.query)
+
+        if path == "/publish/do":
+            if not PUBLISH_KEY or (qs.get("key") or [""])[0] != PUBLISH_KEY:
+                self._send(403, json.dumps({"error": "неверный ключ"}), "application/json")
+                return
+            if not GITHUB_PAT:
+                self._send(500, json.dumps({"error": "сервер не настроен (нет токена)"}), "application/json")
+                return
+            req = urllib.request.Request(
+                f"https://api.github.com/repos/{REPO}/actions/workflows/deploy.yml/dispatches",
+                data=json.dumps({"ref": "dev"}).encode(),
+                headers={
+                    "Accept": "application/vnd.github+json",
+                    "Authorization": f"Bearer {GITHUB_PAT}",
+                    "User-Agent": "albion-publish-button",
+                    "Content-Type": "application/json",
+                },
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=15) as resp:
+                    if resp.status in (204, 201):
+                        self._send(200, json.dumps({"ok": True}), "application/json")
+                        return
+                    self._send(502, json.dumps({"error": f"GitHub ответил {resp.status}"}), "application/json")
+            except urllib.error.HTTPError as exc:
+                detail = exc.read().decode()[:200]
+                self._send(502, json.dumps({"error": f"GitHub: {exc.code} {detail}"}), "application/json")
+            except Exception as exc:  # noqa: BLE001
+                self._send(502, json.dumps({"error": str(exc)}), "application/json")
             return
 
         self._send(404, "not found", "text/plain")
