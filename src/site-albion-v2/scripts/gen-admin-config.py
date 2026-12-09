@@ -1,52 +1,59 @@
 # -*- coding: utf-8 -*-
-"""Generate Sveltia CMS config.yml from the actual content tree."""
+"""Generate Sveltia CMS config.yml from the actual content tree (RU + EN).
+
+Regenerate after structural changes (new/renamed page folders):
+    python scripts/gen-admin-config.py
+"""
 import re
 from pathlib import Path
 
-ROOT = Path("C:/Users/Max/Desktop/Albion-site/albion-mockups/src/site-albion-v2")
-CONTENT = ROOT / "content" / "ru"
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "admin" / "config.yml"
+
+BODY_HINT = "Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###."
+
+ARTICLE_FIELDS = [
+    {"label": "Заголовок страницы (title, до ~60 знаков)", "name": "title", "widget": "string", "required": True},
+    {"label": "Описание (description, до ~160 знаков)", "name": "description", "widget": "text", "required": True},
+    {"label": "Дата публикации", "name": "datePublished", "widget": "datetime", "required": False, "date_format": "YYYY-MM-DD", "time_format": False},
+    {"label": "Дата обновления", "name": "dateModified", "widget": "datetime", "required": False, "date_format": "YYYY-MM-DD", "time_format": False},
+    {"label": "Текст статьи", "name": "body", "widget": "markdown", "required": True, "hint": BODY_HINT},
+]
+
+PAGE_FIELDS = [
+    {"label": "Заголовок страницы (title, до ~60 знаков)", "name": "title", "widget": "string", "required": True},
+    {"label": "Описание (description, до ~160 знаков)", "name": "description", "widget": "text", "required": True},
+    {"label": "Текст страницы", "name": "body", "widget": "markdown", "required": True, "hint": BODY_HINT},
+]
+
 
 def h1_of(p):
     txt = p.read_text(encoding="utf-8")
     m = re.search(r"^#\s+(.+)$", txt, re.M)
     return m.group(1).strip()[:60] if m else p.parent.name
 
-def yq(s):
-    return '"' + s.replace('"', '\\"') + '"'
 
-# folder collections that allow creation
-FOLDER_COLLS = []
-def folder_coll(name, label, folder, extra_fields=""):
-    return f"""  - name: {yq(name)}
-    label: {yq(label)}
-    label_singular: {yq(label)}
-    folder: {yq(folder)}
-    path: "{{{{slug}}}}/index"
-    extension: md
-    format: yaml-frontmatter
-    create: true
-    slug:
-      encoding: ascii
-      sanitize_replacement: "-"
-    summary: "{{{{title}}}}"
-    fields:
-      - {{ label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }}
-      - {{ label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }}
-      - {{ label: "Дата публикации", name: datePublished, widget: datetime, required: false, date_format: "YYYY-MM-DD", time_format: false }}
-      - {{ label: "Дата обновления", name: dateModified, widget: datetime, required: false, date_format: "YYYY-MM-DD", time_format: false }}
-      - {{ label: "Текст статьи", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###." }}
-"""
+def folder_coll(name, label, folder):
+    return {
+        "name": name,
+        "label": label,
+        "label_singular": label,
+        "folder": folder,
+        "path": "{{slug}}/index",
+        "extension": "md",
+        "format": "yaml-frontmatter",
+        "create": True,
+        "slug": {"encoding": "ascii", "sanitize_replacement": "-"},
+        "summary": "{{title}}",
+        "fields": [dict(f) for f in ARTICLE_FIELDS],
+    }
 
-PAGE_FIELDS = """    fields:
-      - { label: "Заголовок страницы (title, до ~60 знаков)", name: title, widget: string, required: true }
-      - { label: "Описание (description, до ~160 знаков)", name: description, widget: text, required: true }
-      - { label: "Текст страницы", name: body, widget: markdown, required: true, hint: "Картинка: перетащите файл в редактор. Заголовки разделов — ##, вопросы FAQ — ###." }
-"""
 
-# groups: label -> list of content-relative dirs (in nesting order, index.md implied)
-groups = {
-    "Главная и разделы": ["", "blog", "resursy", "resursy/gid-dlya-roditeley", "resursy/gid-po-intervyu", "resursy/gid-po-testam", "sobytiya", "kontakty", "anketa"],
+RU_GROUPS = {
+    "Главная и разделы": ["", "blog", "resursy", "sobytiya", "kontakty", "anketa"],
+    "Гиды (ресурсы)": ["resursy/gid-dlya-roditeley", "resursy/gid-po-intervyu", "resursy/gid-po-testam"],
     "Частные школы": ["chastnye-shkoly", "chastnye-shkoly/pansiony", "chastnye-shkoly/dnevnye-shkoly", "chastnye-shkoly/vstupitelnye-ekzameny", "chastnye-shkoly/opeka"],
     "Поступление в вузы": ["postuplenie-v-universitety", "postuplenie-v-universitety/oksbridzh", "postuplenie-v-universitety/ucas", "postuplenie-v-universitety/ekzameny", "postuplenie-v-universitety/magistratura", "postuplenie-v-universitety/doktorantura", "postuplenie-v-universitety/motivatsionnoe-pismo", "postuplenie-v-universitety/evropa", "postuplenie-v-universitety/ssha"],
     "Репетиторы": ["repetitory", "repetitory/a-level", "repetitory/gcse", "repetitory/ib", "repetitory/intensivy", "repetitory/intensivy/paskha"],
@@ -56,67 +63,81 @@ groups = {
     "Оценка и прочее": ["akademicheskaya-otsenka", "akademicheskaya-otsenka/apt", "privacy"],
 }
 
-out = []
-out.append("""# Sveltia CMS configuration for ALBION site.
-# Docs: https://github.com/sveltia/sveltia-cms
-# Auth: GitHub OAuth via broker (see docs/ADMIN-SETUP.md). Users log in with their GitHub accounts.
-backend:
-  name: github
-  repo: maxbush/albion-mockups
-  branch: dev
-  base_url: https://auth.albion-consult.com
-  auth_endpoint: /auth
+EN_GROUPS = {
+    "EN · Home & sections": ["", "blog", "resources", "events", "contact", "apply"],
+    "EN · Guides": ["resources/parents-guide", "resources/interview-guide", "resources/entrance-tests-guide"],
+    "EN · Private schools": ["private-schools", "private-schools/boarding", "private-schools/day-schools", "private-schools/entrance-exams", "private-schools/guardianship"],
+    "EN · University admissions": ["university-admissions", "university-admissions/oxbridge", "university-admissions/ucas", "university-admissions/admissions-tests", "university-admissions/masters", "university-admissions/phd", "university-admissions/personal-statement", "university-admissions/europe", "university-admissions/usa"],
+    "EN · Tutors": ["tutors", "tutors/a-level", "tutors/gcse", "tutors/ib", "tutors/revision-courses", "tutors/revision-courses/easter", "tutors/homeschooling"],
+    "EN · Summer & language": ["summer-schools", "summer-schools/oxford", "language-preparation"],
+    "EN · Adults & executive": ["executive-education", "executive-education/mba", "executive-education/mba/oxford-said", "executive-education/mba/oxford-executive-mba", "executive-education/management-programmes", "career-guidance"],
+    "EN · Company": ["about", "about/mission", "about/results", "team", "cases", "reviews"],
+    "EN · Assessment & misc": ["assessment", "assessment/apt", "privacy"],
+}
 
-publish_mode: simple
-site_url: https://dev.albion-consult.com
-logo_url: https://albion-consult.com/apple-icon.png
-display_url: https://dev.albion-consult.com
 
-media_folder: src/site-albion-v2/public/images/uploads
-public_folder: /images/uploads
-
-locale: ru
-
-collections:
-  # ---- Creatable collections (new entries allowed) ----
-""")
-out.append(folder_coll("blog", "Блог — статьи", "src/site-albion-v2/content/ru/blog"))
-out.append(folder_coll("events", "События", "src/site-albion-v2/content/ru/sobytiya"))
-
-# files collections per group
-for gi, (label, dirs) in enumerate(groups.items()):
+def files_collection(lang, gi, label, dirs):
+    base = ROOT / "content" / lang
     files = []
     for d in dirs:
-        p = CONTENT / d / "index.md" if d else CONTENT / "index.md"
+        p = base / d / "index.md" if d else base / "index.md"
         if not p.exists():
+            print(f"  skip missing: {lang}/{d or '(root)'}")
             continue
-        rel = f"src/site-albion-v2/content/ru/{d + '/' if d else ''}index.md"
-        title = h1_of(p)
-        name = (d or "home").replace("/", "-")
-        files.append((name, title, rel))
+        rel = f"src/site-albion-v2/content/{lang}/{d + '/' if d else ''}index.md"
+        prefix = "en-" if lang == "en" else ""
+        files.append({
+            "name": prefix + (d or "home").replace("/", "-"),
+            "label": h1_of(p),
+            "file": rel,
+            "fields": [dict(f) for f in PAGE_FIELDS],
+        })
     if not files:
-        continue
-    out.append(f"""  - name: {yq('group' + str(gi))}
-    label: {yq(label)}
-    delete: false
-    create: false
-    files:
-""")
-    for name, title, rel in files:
-        out.append(f"""      - name: {yq(name)}
-        label: {yq(title)}
-        file: {yq(rel)}
-""")
-        out.append(PAGE_FIELDS)
+        return None
+    return {"name": f"{lang}-group{gi}", "label": label, "delete": False, "create": False, "files": files}
 
-OUT.write_text("\n".join(out), encoding="utf-8", newline="\n")
+
+config = {
+    "backend": {
+        "name": "github",
+        "repo": "maxbush/albion-mockups",
+        "branch": "dev",
+        "base_url": "https://auth.albion-consult.com",
+        "auth_endpoint": "/auth",
+    },
+    "publish_mode": "simple",
+    "site_url": "https://dev.albion-consult.com",
+    "logo_url": "https://albion-consult.com/apple-icon.png",
+    "display_url": "https://dev.albion-consult.com",
+    "media_folder": "src/site-albion-v2/public/images/uploads",
+    "public_folder": "/images/uploads",
+    "locale": "ru",
+    "collections": [],
+}
+
+# RU creatable
+config["collections"].append(folder_coll("blog", "Блог — статьи", "src/site-albion-v2/content/ru/blog"))
+config["collections"].append(folder_coll("events", "События", "src/site-albion-v2/content/ru/sobytiya"))
+config["collections"].append(folder_coll("guides", "Гиды — новые", "src/site-albion-v2/content/ru/resursy"))
+# EN creatable
+config["collections"].append(folder_coll("en-blog", "EN · Blog posts", "src/site-albion-v2/content/en/blog"))
+config["collections"].append(folder_coll("en-events", "EN · Events", "src/site-albion-v2/content/en/events"))
+config["collections"].append(folder_coll("en-guides", "EN · Guides — new", "src/site-albion-v2/content/en/resources"))
+# fixed pages
+for gi, (label, dirs) in enumerate(RU_GROUPS.items()):
+    c = files_collection("ru", gi, label, dirs)
+    if c:
+        config["collections"].append(c)
+for gi, (label, dirs) in enumerate(EN_GROUPS.items()):
+    c = files_collection("en", gi + 20, label, dirs)
+    if c:
+        config["collections"].append(c)
+
+header = "# Sveltia CMS configuration for ALBION site — GENERATED FILE.\n# Regenerate: python scripts/gen-admin-config.py\n# Auth: GitHub OAuth via broker (see infra/cms-auth/README.md).\n\n"
+OUT.write_text(header + yaml.dump(config, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8", newline="\n")
 print("written", OUT)
-# validate yaml
-try:
-    import yaml
-    yaml.safe_load(OUT.read_text(encoding="utf-8"))
-    print("yaml valid")
-except ImportError:
-    print("pyyaml missing — skipping validation")
-except Exception as e:
-    print("YAML ERROR:", e)
+
+# validation: reread
+yaml.safe_load(OUT.read_text(encoding="utf-8"))
+nfiles = sum(len(c.get("files", [])) for c in config["collections"])
+print("yaml valid; collections:", len(config["collections"]), "| fixed page entries:", nfiles)
