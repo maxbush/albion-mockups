@@ -6,7 +6,7 @@ const KEY = "528a3b72637fb1a902313399352a6a094c1fbbb7";
 const HOST = "albion-consult.com";
 
 const xml = await (await fetch(`https://${HOST}/sitemap.xml`)).text();
-const urls = [...new Set([...xml.matchAll(/<loc>(https:\/\/albion-consult\.com\/[^<]+)<\/loc>/g)].map((m) => m[1]))];
+const urls = [...new Set([...xml.matchAll(/<loc>(https:\/\/albion-consult\.com\/[^<]*)<\/loc>/g)].map((m) => m[1]))];
 console.log(`URLs в sitemap: ${urls.length}`);
 
 const res = await fetch("https://api.indexnow.org/indexnow", {
