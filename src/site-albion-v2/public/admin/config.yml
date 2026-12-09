@@ -28,7 +28,13 @@ collections:
     encoding: ascii
     sanitize_replacement: '-'
   summary: '{{title}}'
+  preview_path: /ru/blog/{{slug}}/
   fields:
+  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
+    name: publish
+    widget: boolean
+    default: true
+    required: false
   - label: Заголовок страницы (title, до ~60 знаков)
     name: title
     widget: string
@@ -54,6 +60,18 @@ collections:
     widget: markdown
     required: true
     hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+  - name: url
+    widget: hidden
+    required: false
+  - name: url_pair
+    widget: hidden
+    required: false
+  - name: lang
+    widget: hidden
+    required: false
+  - name: page_type
+    widget: hidden
+    required: false
 - name: events
   label: События
   label_singular: События
@@ -66,7 +84,13 @@ collections:
     encoding: ascii
     sanitize_replacement: '-'
   summary: '{{title}}'
+  preview_path: /ru/sobytiya/{{slug}}/
   fields:
+  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
+    name: publish
+    widget: boolean
+    default: true
+    required: false
   - label: Заголовок страницы (title, до ~60 знаков)
     name: title
     widget: string
@@ -92,6 +116,18 @@ collections:
     widget: markdown
     required: true
     hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+  - name: url
+    widget: hidden
+    required: false
+  - name: url_pair
+    widget: hidden
+    required: false
+  - name: lang
+    widget: hidden
+    required: false
+  - name: page_type
+    widget: hidden
+    required: false
 - name: guides
   label: Гиды — новые
   label_singular: Гиды — новые
@@ -104,7 +140,13 @@ collections:
     encoding: ascii
     sanitize_replacement: '-'
   summary: '{{title}}'
+  preview_path: /ru/resursy/{{slug}}/
   fields:
+  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
+    name: publish
+    widget: boolean
+    default: true
+    required: false
   - label: Заголовок страницы (title, до ~60 знаков)
     name: title
     widget: string
@@ -130,6 +172,18 @@ collections:
     widget: markdown
     required: true
     hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+  - name: url
+    widget: hidden
+    required: false
+  - name: url_pair
+    widget: hidden
+    required: false
+  - name: lang
+    widget: hidden
+    required: false
+  - name: page_type
+    widget: hidden
+    required: false
 - name: en-blog
   label: EN · Blog posts
   label_singular: EN · Blog posts
@@ -142,7 +196,13 @@ collections:
     encoding: ascii
     sanitize_replacement: '-'
   summary: '{{title}}'
+  preview_path: /blog/{{slug}}/
   fields:
+  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
+    name: publish
+    widget: boolean
+    default: true
+    required: false
   - label: Заголовок страницы (title, до ~60 знаков)
     name: title
     widget: string
@@ -168,6 +228,18 @@ collections:
     widget: markdown
     required: true
     hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+  - name: url
+    widget: hidden
+    required: false
+  - name: url_pair
+    widget: hidden
+    required: false
+  - name: lang
+    widget: hidden
+    required: false
+  - name: page_type
+    widget: hidden
+    required: false
 - name: en-events
   label: EN · Events
   label_singular: EN · Events
@@ -180,7 +252,13 @@ collections:
     encoding: ascii
     sanitize_replacement: '-'
   summary: '{{title}}'
+  preview_path: /events/{{slug}}/
   fields:
+  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
+    name: publish
+    widget: boolean
+    default: true
+    required: false
   - label: Заголовок страницы (title, до ~60 знаков)
     name: title
     widget: string
@@ -206,6 +284,18 @@ collections:
     widget: markdown
     required: true
     hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+  - name: url
+    widget: hidden
+    required: false
+  - name: url_pair
+    widget: hidden
+    required: false
+  - name: lang
+    widget: hidden
+    required: false
+  - name: page_type
+    widget: hidden
+    required: false
 - name: en-guides
   label: EN · Guides — new
   label_singular: EN · Guides — new
@@ -218,7 +308,13 @@ collections:
     encoding: ascii
     sanitize_replacement: '-'
   summary: '{{title}}'
+  preview_path: /resources/{{slug}}/
   fields:
+  - label: Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)
+    name: publish
+    widget: boolean
+    default: true
+    required: false
   - label: Заголовок страницы (title, до ~60 знаков)
     name: title
     widget: string
@@ -244,6 +340,18 @@ collections:
     widget: markdown
     required: true
     hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+  - name: url
+    widget: hidden
+    required: false
+  - name: url_pair
+    widget: hidden
+    required: false
+  - name: lang
+    widget: hidden
+    required: false
+  - name: page_type
+    widget: hidden
+    required: false
 - name: ru-group0
   label: Главная и разделы
   delete: false
@@ -266,6 +374,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: blog
     label: Блог ALBION о британском образовании
     file: src/site-albion-v2/content/ru/blog/index.md
@@ -283,6 +406,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: resursy
     label: Ресурсы для семей
     file: src/site-albion-v2/content/ru/resursy/index.md
@@ -300,6 +438,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: sobytiya
     label: Вебинары и события ALBION
     file: src/site-albion-v2/content/ru/sobytiya/index.md
@@ -317,6 +470,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: kontakty
     label: Связаться с ALBION
     file: src/site-albion-v2/content/ru/kontakty/index.md
@@ -334,6 +502,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: anketa
     label: 'Анкета: расскажите о цели и сроках поступления'
     file: src/site-albion-v2/content/ru/anketa/index.md
@@ -351,6 +534,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: ru-group1
   label: Гиды (ресурсы)
   delete: false
@@ -373,6 +571,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: resursy-gid-po-intervyu
     label: Гид по вступительному интервью
     file: src/site-albion-v2/content/ru/resursy/gid-po-intervyu/index.md
@@ -390,6 +603,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: resursy-gid-po-testam
     label: Гид по вступительным тестам
     file: src/site-albion-v2/content/ru/resursy/gid-po-testam/index.md
@@ -407,6 +635,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: ru-group2
   label: Частные школы
   delete: false
@@ -429,6 +672,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: chastnye-shkoly-pansiony
     label: 'Поступление в школы-пансионы Англии: от подбора школ до опек'
     file: src/site-albion-v2/content/ru/chastnye-shkoly/pansiony/index.md
@@ -446,6 +704,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: chastnye-shkoly-dnevnye-shkoly
     label: 'Частные дневные школы Лондона и Великобритании: как выбрать '
     file: src/site-albion-v2/content/ru/chastnye-shkoly/dnevnye-shkoly/index.md
@@ -463,6 +736,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: chastnye-shkoly-vstupitelnye-ekzameny
     label: 'Вступительные экзамены в частные школы Англии: 11+, 13+, 16+'
     file: src/site-albion-v2/content/ru/chastnye-shkoly/vstupitelnye-ekzameny/index.md
@@ -480,6 +768,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: chastnye-shkoly-opeka
     label: 'Опекун в Англии для школьника: опека и сопровождение'
     file: src/site-albion-v2/content/ru/chastnye-shkoly/opeka/index.md
@@ -497,6 +800,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: ru-group3
   label: Поступление в вузы
   delete: false
@@ -519,6 +837,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: postuplenie-v-universitety-oksbridzh
     label: Как поступить в Оксфорд и Кембридж
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/oksbridzh/index.md
@@ -536,6 +869,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: postuplenie-v-universitety-ucas
     label: 'Подача заявки через UCAS: как это устроено и где нужна помощ'
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/ucas/index.md
@@ -553,6 +901,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: postuplenie-v-universitety-ekzameny
     label: Подготовка к вступительным тестам британских вузов
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/ekzameny/index.md
@@ -570,6 +933,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: postuplenie-v-universitety-magistratura
     label: Поступление в магистратуру в Великобритании и США
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/magistratura/index.md
@@ -587,6 +965,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: postuplenie-v-universitety-doktorantura
     label: Поступление в докторантуру в Великобритании и США
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/doktorantura/index.md
@@ -604,6 +997,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: postuplenie-v-universitety-motivatsionnoe-pismo
     label: 'Мотивационное письмо в британский университет: personal stat'
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/motivatsionnoe-pismo/index.md
@@ -621,6 +1029,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: postuplenie-v-universitety-evropa
     label: Поступление в европейские университеты
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/evropa/index.md
@@ -638,6 +1061,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: postuplenie-v-universitety-ssha
     label: Поступление в американские университеты
     file: src/site-albion-v2/content/ru/postuplenie-v-universitety/ssha/index.md
@@ -655,6 +1093,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: ru-group4
   label: Репетиторы
   delete: false
@@ -677,6 +1130,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: repetitory-a-level
     label: 'Тьюторы A-Level: выбор предметов, predicted grades и подгото'
     file: src/site-albion-v2/content/ru/repetitory/a-level/index.md
@@ -694,6 +1162,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: repetitory-gcse
     label: 'Тьюторы GCSE и IGCSE: подготовка по предметам и exam boards'
     file: src/site-albion-v2/content/ru/repetitory/gcse/index.md
@@ -711,6 +1194,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: repetitory-ib
     label: 'Тьюторы IB: подготовка к Diploma Programme'
     file: src/site-albion-v2/content/ru/repetitory/ib/index.md
@@ -728,6 +1226,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: repetitory-intensivy
     label: Интенсивные курсы подготовки к GCSE, A-Level и IB
     file: src/site-albion-v2/content/ru/repetitory/intensivy/index.md
@@ -745,6 +1258,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: repetitory-intensivy-paskha
     label: 'Пасхальные интенсивы A-Level и GCSE: экзаменационная техника'
     file: src/site-albion-v2/content/ru/repetitory/intensivy/paskha/index.md
@@ -762,6 +1290,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: ru-group5
   label: Летние школы и язык
   delete: false
@@ -784,6 +1327,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: letnie-shkoly-oksford
     label: 'Летние школы в Оксфорде: что есть для детей и подростков'
     file: src/site-albion-v2/content/ru/letnie-shkoly/oksford/index.md
@@ -801,6 +1359,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: yazykovaya-podgotovka
     label: 'Языковая подготовка: английский и другие языки для школьнико'
     file: src/site-albion-v2/content/ru/yazykovaya-podgotovka/index.md
@@ -818,6 +1391,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: domashnee-obuchenie
     label: Домашнее обучение с тьюторами ALBION
     file: src/site-albion-v2/content/ru/domashnee-obuchenie/index.md
@@ -835,6 +1423,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: ru-group6
   label: Взрослым и executive
   delete: false
@@ -857,6 +1460,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: executive-obrazovanie-mba
     label: 'Executive MBA и MBA в Великобритании: формат, отбор и страте'
     file: src/site-albion-v2/content/ru/executive-obrazovanie/mba/index.md
@@ -874,6 +1492,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: executive-obrazovanie-mba-oksford-said
     label: Поступление на MBA Saïd Business School Оксфорда
     file: src/site-albion-v2/content/ru/executive-obrazovanie/mba/oksford-said/index.md
@@ -891,6 +1524,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: executive-obrazovanie-mba-oksford-emba
     label: 'Oxford Executive MBA: поступление для действующих руководите'
     file: src/site-albion-v2/content/ru/executive-obrazovanie/mba/oksford-emba/index.md
@@ -908,6 +1556,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: executive-obrazovanie-upravlencheskie-programmy
     label: Управленческие программы для руководителей
     file: src/site-albion-v2/content/ru/executive-obrazovanie/upravlencheskie-programmy/index.md
@@ -925,6 +1588,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: karernoe-orientirovanie
     label: 'Карьерное ориентирование: от предметов к профессии'
     file: src/site-albion-v2/content/ru/karernoe-orientirovanie/index.md
@@ -942,6 +1620,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: ru-group7
   label: О компании
   delete: false
@@ -964,6 +1657,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: o-kompanii-missiya
     label: Лучшие двери открыты для Вашего ребёнка
     file: src/site-albion-v2/content/ru/o-kompanii/missiya/index.md
@@ -981,6 +1689,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: o-kompanii-rezultaty
     label: Цифры и результаты ALBION
     file: src/site-albion-v2/content/ru/o-kompanii/rezultaty/index.md
@@ -998,6 +1721,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: komanda
     label: Команда ALBION
     file: src/site-albion-v2/content/ru/komanda/index.md
@@ -1015,6 +1753,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: kejsy
     label: 'Кейсы: истории наших студентов'
     file: src/site-albion-v2/content/ru/kejsy/index.md
@@ -1032,6 +1785,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: otzyvy
     label: Отзывы семей и студентов ALBION
     file: src/site-albion-v2/content/ru/otzyvy/index.md
@@ -1049,6 +1817,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: ru-group8
   label: Оценка и прочее
   delete: false
@@ -1071,6 +1854,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: akademicheskaya-otsenka-apt
     label: 'APT (Academic Profiling Test): что измеряет и как читать рез'
     file: src/site-albion-v2/content/ru/akademicheskaya-otsenka/apt/index.md
@@ -1088,6 +1886,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: privacy
     label: Политика конфиденциальности
     file: src/site-albion-v2/content/ru/privacy/index.md
@@ -1105,6 +1918,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: en-group20
   label: EN · Home & sections
   delete: false
@@ -1127,6 +1955,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-blog
     label: The ALBION blog
     file: src/site-albion-v2/content/en/blog/index.md
@@ -1144,6 +1987,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-resources
     label: Resources
     file: src/site-albion-v2/content/en/resources/index.md
@@ -1161,6 +2019,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-events
     label: Events and webinars
     file: src/site-albion-v2/content/en/events/index.md
@@ -1178,6 +2051,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-contact
     label: Contact ALBION
     file: src/site-albion-v2/content/en/contact/index.md
@@ -1195,6 +2083,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-apply
     label: Start Your Application
     file: src/site-albion-v2/content/en/apply/index.md
@@ -1212,6 +2115,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: en-group21
   label: EN · Guides
   delete: false
@@ -1234,6 +2152,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-resources-interview-guide
     label: Guide to the Admissions Interview
     file: src/site-albion-v2/content/en/resources/interview-guide/index.md
@@ -1251,6 +2184,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-resources-entrance-tests-guide
     label: Guide to Entrance Tests for UK Schools and Universities
     file: src/site-albion-v2/content/en/resources/entrance-tests-guide/index.md
@@ -1268,6 +2216,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: en-group22
   label: EN · Private schools
   delete: false
@@ -1290,6 +2253,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-private-schools-boarding
     label: 'Boarding Schools in the UK: Admissions Support from One Team'
     file: src/site-albion-v2/content/en/private-schools/boarding/index.md
@@ -1307,6 +2285,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-private-schools-day-schools
     label: 'Private Day Schools in London and the UK: Prep, 11+ and Seni'
     file: src/site-albion-v2/content/en/private-schools/day-schools/index.md
@@ -1324,6 +2317,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-private-schools-entrance-exams
     label: 'Entrance exams for UK independent schools: 7+ to 16+'
     file: src/site-albion-v2/content/en/private-schools/entrance-exams/index.md
@@ -1341,6 +2349,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-private-schools-guardianship
     label: Educational guardianship for pupils at UK schools
     file: src/site-albion-v2/content/en/private-schools/guardianship/index.md
@@ -1358,6 +2381,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: en-group23
   label: EN · University admissions
   delete: false
@@ -1380,6 +2418,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-university-admissions-oxbridge
     label: Oxbridge Admissions Support
     file: src/site-albion-v2/content/en/university-admissions/oxbridge/index.md
@@ -1397,6 +2450,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-university-admissions-ucas
     label: UCAS Deadline, Application and Offers
     file: src/site-albion-v2/content/en/university-admissions/ucas/index.md
@@ -1414,6 +2482,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-university-admissions-admissions-tests
     label: 'University Admissions Test Preparation: LNAT, TMUA, ESAT, TA'
     file: src/site-albion-v2/content/en/university-admissions/admissions-tests/index.md
@@ -1431,6 +2514,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-university-admissions-masters
     label: Master's Admissions in the UK and US
     file: src/site-albion-v2/content/en/university-admissions/masters/index.md
@@ -1448,6 +2546,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-university-admissions-phd
     label: PhD admissions support
     file: src/site-albion-v2/content/en/university-admissions/phd/index.md
@@ -1465,6 +2578,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-university-admissions-personal-statement
     label: What Is a Personal Statement? How to Write One for Law and M
     file: src/site-albion-v2/content/en/university-admissions/personal-statement/index.md
@@ -1482,6 +2610,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-university-admissions-europe
     label: European university admissions
     file: src/site-albion-v2/content/en/university-admissions/europe/index.md
@@ -1499,6 +2642,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-university-admissions-usa
     label: US university admissions
     file: src/site-albion-v2/content/en/university-admissions/usa/index.md
@@ -1516,6 +2674,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: en-group24
   label: EN · Tutors
   delete: false
@@ -1538,6 +2711,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-tutors-a-level
     label: 'A-Level tutors: maths, sciences and the grades universities '
     file: src/site-albion-v2/content/en/tutors/a-level/index.md
@@ -1555,6 +2743,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-tutors-gcse
     label: GCSE and IGCSE tutors for maths, English, sciences and more
     file: src/site-albion-v2/content/en/tutors/gcse/index.md
@@ -1572,6 +2775,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-tutors-ib
     label: IB Tutors for the Diploma Programme
     file: src/site-albion-v2/content/en/tutors/ib/index.md
@@ -1589,6 +2807,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-tutors-revision-courses
     label: Revision Courses for GCSE, A-Level and IB
     file: src/site-albion-v2/content/en/tutors/revision-courses/index.md
@@ -1606,6 +2839,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-tutors-revision-courses-easter
     label: Easter Revision Courses for A-Level and GCSE
     file: src/site-albion-v2/content/en/tutors/revision-courses/easter/index.md
@@ -1623,6 +2871,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-tutors-homeschooling
     label: Homeschooling with our tutors
     file: src/site-albion-v2/content/en/tutors/homeschooling/index.md
@@ -1640,6 +2903,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: en-group25
   label: EN · Summer & language
   delete: false
@@ -1662,6 +2940,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-summer-schools-oxford
     label: 'Oxford Summer Schools: Day Camps and Options for Teens'
     file: src/site-albion-v2/content/en/summer-schools/oxford/index.md
@@ -1679,6 +2972,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-language-preparation
     label: English language preparation in the UK
     file: src/site-albion-v2/content/en/language-preparation/index.md
@@ -1696,6 +3004,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: en-group26
   label: EN · Adults & executive
   delete: false
@@ -1718,6 +3041,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-executive-education-mba
     label: 'MBA Admissions Consulting: Format, Selection and Strategy'
     file: src/site-albion-v2/content/en/executive-education/mba/index.md
@@ -1735,6 +3073,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-executive-education-mba-oxford-said
     label: 'MBA Oxford: Applying to the Oxford Saïd MBA'
     file: src/site-albion-v2/content/en/executive-education/mba/oxford-said/index.md
@@ -1752,6 +3105,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-executive-education-mba-oxford-executive-mba
     label: 'Oxford Executive MBA: Applying While You Keep Your Post'
     file: src/site-albion-v2/content/en/executive-education/mba/oxford-executive-mba/index.md
@@ -1769,6 +3137,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-executive-education-management-programmes
     label: Executive and Management Programmes
     file: src/site-albion-v2/content/en/executive-education/management-programmes/index.md
@@ -1786,6 +3169,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-career-guidance
     label: Career guidance for school students
     file: src/site-albion-v2/content/en/career-guidance/index.md
@@ -1803,6 +3201,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: en-group27
   label: EN · Company
   delete: false
@@ -1825,6 +3238,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-about-mission
     label: Our mission
     file: src/site-albion-v2/content/en/about/mission/index.md
@@ -1842,6 +3270,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-about-results
     label: Results and figures
     file: src/site-albion-v2/content/en/about/results/index.md
@@ -1859,6 +3302,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-team
     label: Our team
     file: src/site-albion-v2/content/en/team/index.md
@@ -1876,6 +3334,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-cases
     label: 'Case Studies: How UK School and University Applications Turn'
     file: src/site-albion-v2/content/en/cases/index.md
@@ -1893,6 +3366,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-reviews
     label: Client Reviews
     file: src/site-albion-v2/content/en/reviews/index.md
@@ -1910,6 +3398,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
 - name: en-group28
   label: EN · Assessment & misc
   delete: false
@@ -1932,6 +3435,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-assessment-apt
     label: 'APT (Academic Profiling Test): what it measures and how to r'
     file: src/site-albion-v2/content/en/assessment/apt/index.md
@@ -1949,6 +3467,21 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false
   - name: en-privacy
     label: Privacy Policy
     file: src/site-albion-v2/content/en/privacy/index.md
@@ -1966,3 +3499,18 @@ collections:
       widget: markdown
       required: true
       hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
+    - name: url
+      widget: hidden
+      required: false
+    - name: url_pair
+      widget: hidden
+      required: false
+    - name: lang
+      widget: hidden
+      required: false
+    - name: page_type
+      widget: hidden
+      required: false
+    - name: publish
+      widget: hidden
+      required: false

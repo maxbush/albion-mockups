@@ -12,21 +12,35 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "admin" / "config.yml"
 
+
+# Технические поля — hidden: не редактируются, но гарантированно round-trip'ятся
+# при сохранении (страховка от потери url/hreflang-пары при правках в CMS).
+TECH_HIDDEN = [
+    {"name": "url", "widget": "hidden", "required": False},
+    {"name": "url_pair", "widget": "hidden", "required": False},
+    {"name": "lang", "widget": "hidden", "required": False},
+    {"name": "page_type", "widget": "hidden", "required": False},
+]
+
+PUBLISH_TOGGLE = {"label": "Опубликовано (снять галочку = черновик, страница уйдёт с сайта при следующем деплое)", "name": "publish", "widget": "boolean", "default": True, "required": False}
+PUBLISH_HIDDEN = {"name": "publish", "widget": "hidden", "required": False}
+
 BODY_HINT = "Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###."
 
 ARTICLE_FIELDS = [
+    PUBLISH_TOGGLE,
     {"label": "Заголовок страницы (title, до ~60 знаков)", "name": "title", "widget": "string", "required": True},
     {"label": "Описание (description, до ~160 знаков)", "name": "description", "widget": "text", "required": True},
     {"label": "Дата публикации", "name": "datePublished", "widget": "datetime", "required": False, "date_format": "YYYY-MM-DD", "time_format": False},
     {"label": "Дата обновления", "name": "dateModified", "widget": "datetime", "required": False, "date_format": "YYYY-MM-DD", "time_format": False},
     {"label": "Текст статьи", "name": "body", "widget": "markdown", "required": True, "hint": BODY_HINT},
-]
+] + TECH_HIDDEN
 
 PAGE_FIELDS = [
     {"label": "Заголовок страницы (title, до ~60 знаков)", "name": "title", "widget": "string", "required": True},
     {"label": "Описание (description, до ~160 знаков)", "name": "description", "widget": "text", "required": True},
     {"label": "Текст страницы", "name": "body", "widget": "markdown", "required": True, "hint": BODY_HINT},
-]
+] + TECH_HIDDEN + [PUBLISH_HIDDEN]
 
 
 def h1_of(p):
@@ -36,6 +50,10 @@ def h1_of(p):
 
 
 def folder_coll(name, label, folder):
+    # preview: content/ru/blog -> /ru/blog/{{slug}}/, content/en/blog -> /blog/{{slug}}/
+    rel = folder.split("content/")[-1]
+    lang, sub = rel.split("/", 1)
+    base = ("/ru/" if lang == "ru" else "/") + sub + "/"
     return {
         "name": name,
         "label": label,
@@ -47,6 +65,7 @@ def folder_coll(name, label, folder):
         "create": True,
         "slug": {"encoding": "ascii", "sanitize_replacement": "-"},
         "summary": "{{title}}",
+        "preview_path": base + "{{slug}}/",
         "fields": [dict(f) for f in ARTICLE_FIELDS],
     }
 

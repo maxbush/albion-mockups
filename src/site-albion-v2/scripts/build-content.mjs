@@ -38,12 +38,19 @@ function frontmatter(text) {
   const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
   const fm = {};
   if (!m) return { fm, body: text };
+  // Толерантность к YAML folding: CMS может записать длинный скаляр многострочно —
+  // продолжение идёт с отступом и склеивается пробелом. Вложенных структур в нашем fm нет.
+  let lastKey = null;
   for (const line of m[1].split(/\r?\n/)) {
     const i = line.indexOf(":");
-    if (i > 0) {
+    const indented = /^\s+\S/.test(line);
+    if (i > 0 && !indented) {
       let v = line.slice(i + 1).trim();
       if (v.length > 1 && ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'")))) v = v.slice(1, -1);
-      fm[line.slice(0, i).trim()] = v;
+      lastKey = line.slice(0, i).trim();
+      fm[lastKey] = v;
+    } else if (indented && lastKey) {
+      fm[lastKey] = (fm[lastKey] + " " + line.trim()).trim();
     }
   }
   return { fm, body: text.slice(m[0].length) };
@@ -182,6 +189,7 @@ for (const lang of RU_ONLY ? ["ru"] : ["ru", "en"]) {
   for (const file of collect(dir)) {
     const raw = readFileSync(file, "utf8");
     const { fm, body } = frontmatter(raw);
+    if (String(fm.publish).toLowerCase() === "false") continue; // CMS draft: publish: false
     // CMS-created entries may omit technical frontmatter: the URL is derived from the file path,
     // which reproduces the existing convention exactly (content/ru/<path>/index.md -> /ru/<path>/).
     const relPath = file.slice(dir.length + 1).replace(/\\/g, "/").replace(/\/index\.md$/i, "");

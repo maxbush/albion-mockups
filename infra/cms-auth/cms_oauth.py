@@ -9,6 +9,8 @@ Env vars:
   GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET  - from the GitHub OAuth App
   PORT (default 8611), HOST (default 127.0.0.1)
 """
+import hashlib
+import hmac
 import json
 import os
 import secrets
@@ -54,10 +56,12 @@ class Handler(BaseHTTPRequestHandler):
         qs = urllib.parse.parse_qs(parsed.query)
 
         if path in ("/auth", ""):
-            state = secrets.token_urlsafe(16)
+            nonce = secrets.token_urlsafe(16)
+            sig = hmac.new(CLIENT_SECRET.encode(), nonce.encode(), hashlib.sha256).hexdigest()[:24]
+            state = f"{nonce}.{sig}"
             params = urllib.parse.urlencode({
                 "client_id": CLIENT_ID,
-                "scope": "repo",
+                "scope": "public_repo",  # репозиторий публичный; не таскать права на приватные
                 "state": state,
             })
             self.send_response(302)
@@ -66,6 +70,12 @@ class Handler(BaseHTTPRequestHandler):
             return
 
         if path == "/callback":
+            state = (qs.get("state") or [""])[0]
+            nonce, _, sig = state.partition(".")
+            expect = hmac.new(CLIENT_SECRET.encode(), nonce.encode(), hashlib.sha256).hexdigest()[:24]
+            if not nonce or not hmac.compare_digest(sig, expect):
+                self._send(400, ERROR_PAGE % "невалидный state (защита от CSRF)")
+                return
             code = (qs.get("code") or [""])[0]
             if not code:
                 self._send(400, ERROR_PAGE % "нет кода от GitHub")

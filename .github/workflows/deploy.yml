@@ -16,6 +16,7 @@ env:
   SITE_BASE_PATH: ""
   NEXT_PUBLIC_ENQUIRY_ENDPOINT: "https://api.albion-consult.com/enquiry"
   NEXT_PUBLIC_YM_ID: ${{ inputs.target == 'prod' && '112940153' || '' }}
+  NEXT_PUBLIC_GA4_ID: ${{ inputs.target == 'prod' && 'G-7LFYNETEV9' || '' }}
   SITE_ORIGIN: ${{ inputs.target == 'prod' && 'https://albion-consult.com' || 'https://dev.albion-consult.com' }}
   SITE_INDEXABLE: ${{ inputs.target == 'prod' && '1' || '0' }}
 
