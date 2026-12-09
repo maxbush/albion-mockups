@@ -111,6 +111,8 @@ def files_collection(lang, gi, label, dirs):
             "name": prefix + (d or "home").replace("/", "-"),
             "label": h1_of(p),
             "file": rel,
+            "format": "yaml-frontmatter",
+            "extension": "md",
             "fields": [dict(f) for f in PAGE_FIELDS],
         })
     if not files:
