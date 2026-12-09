@@ -68,6 +68,10 @@ dev.albion-consult.com {
     }
 }
 
+auth.albion-consult.com {
+    reverse_proxy 127.0.0.1:8611
+}
+
 api.albion-consult.com {
     reverse_proxy 127.0.0.1:8400
 }
