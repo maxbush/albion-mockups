@@ -57,6 +57,10 @@ a{color:#1e4fd8}
 li{margin:6px 0}
 small{color:#777}
 </style></head><body>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+<a href="https://albion-consult.com/admin/" style="font-size:15px">&larr; Вернуться в админку</a>
+<a href="https://dev.albion-consult.com/ru/" style="font-size:15px">Превью-стенд &rarr;</a>
+</div>
 <h1>Публикация сайта ALBION</h1>
 <div class="card">
 <ol>
@@ -368,6 +372,7 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 with urllib.request.urlopen(req, timeout=15) as resp:
                     if resp.status in (204, 201):
+                        self._audit("publish")
                         self._json(200, {"ok": True})
                         return
                     self._json(502, {"error": f"GitHub ответил {resp.status}"})
@@ -388,6 +393,7 @@ class Handler(BaseHTTPRequestHandler):
                 return
             try:
                 new_sha = revert_commit(sha)
+                self._audit("revert", f"target={sha} new={new_sha[:7]}")
                 self._json(200, {"ok": True, "commit": new_sha[:7]})
             except Exception as exc:  # noqa: BLE001
                 self._json(409, {"error": str(exc)})
@@ -412,12 +418,21 @@ class Handler(BaseHTTPRequestHandler):
                     errors.append(f"{c['sha']}: {exc}")
                     break
             if errors:
+                self._audit("revert-all", f"partial={reverted} errors=yes")
                 self._json(409, {"error": "; ".join(errors), "reverted": reverted})
             else:
+                self._audit("revert-all", f"reverted={reverted}")
                 self._json(200, {"ok": True, "reverted": reverted})
             return
 
         self._send(404, "not found", "text/plain")
+
+    def _audit(self, action, detail=""):
+        import sys
+        from datetime import datetime, timezone
+        ip = self.client_address[0] if self.client_address else "?"
+        ts = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        print(f"[audit] {ts} {action} ip={ip} {detail}", file=sys.stderr, flush=True)
 
     def log_message(self, fmt, *args):  # quieter logs
         pass
