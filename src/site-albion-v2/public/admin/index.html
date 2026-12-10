@@ -8,6 +8,28 @@
     <!-- Sveltia CMS: git-based admin. Auth via GitHub OAuth broker at base_url (see config.yml). -->
     <script src="https://unpkg.com/@sveltia/cms@5.1.0/dist/sveltia-cms.js"></script>
     <link rel="stylesheet" href="https://unpkg.com/@sveltia/cms@5.1.0/dist/sveltia-cms.css" />
+    <style>
+      /* Кнопка перехода на страницу публикации. Бесключевая: ключ сохраняется
+         в браузере после первого перехода по ссылке с ключом (один раз). */
+      #publish-link {
+        position: fixed;
+        right: 16px;
+        bottom: 16px;
+        z-index: 99999;
+        background: #1e4fd8;
+        color: #fff;
+        font: 500 14px/1 system-ui, sans-serif;
+        padding: 12px 18px;
+        border-radius: 8px;
+        text-decoration: none;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+      }
+      #publish-link:hover {
+        background: #1640b8;
+      }
+    </style>
   </head>
-  <body></body>
+  <body>
+    <a id="publish-link" href="https://auth.albion-consult.com/publish" target="_blank" rel="noopener">Публикация →</a>
+  </body>
 </html>
