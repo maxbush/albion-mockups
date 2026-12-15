@@ -119,14 +119,14 @@ const PILLAR_STATS: Record<Locale, { n: string; cap: string }[]> = {
     { n: "100%", cap: "клиентов — оффер минимум от одного вуза Russell Group" },
     { n: "3 из 4", cap: "кандидатов доходят до интервью в Оксбридж" },
     { n: "150+", cap: "преподавателей в разных часовых поясах" },
-    { n: "15 лет", cap: "опыта в британском образовании" },
+    { n: "20+ лет", cap: "опыта в британском образовании" },
   ],
   en: [
     { n: "96%", cap: "of pupils win a place at a chosen school" },
     { n: "100%", cap: "of clients receive at least one Russell Group offer" },
     { n: "3 in 4", cap: "of candidates reach the Oxbridge interview" },
     { n: "150+", cap: "tutors across time zones" },
-    { n: "15 years", cap: "of experience in British education" },
+    { n: "20+ years", cap: "of experience in British education" },
   ],
 };
 
