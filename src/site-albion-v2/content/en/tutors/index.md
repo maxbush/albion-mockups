@@ -1,10 +1,10 @@
 ---
+title: 'Private Tutoring: GCSE, A-Level & IB Tutors | ALBION Oxford'
+description: 'Private tutoring from 150+ tutors across time zones: GCSE, A-Level, IB, school and university entrance tests. Online or in Oxford, from £65 an hour.'
 url: /tutors/
 url_pair: /ru/repetitory/
 lang: en
 page_type: pillar
-title: "Private Tutoring: GCSE, A-Level & IB Tutors | ALBION Oxford"
-description: "Private tutoring from 150+ tutors across time zones: GCSE, A-Level, IB, school and university entrance tests. Online or in Oxford, from £65 an hour."
 publish: true
 ---
 
@@ -17,13 +17,9 @@ More than 150 tutors work with ALBION across different time zones, and together 
 ## Where to start
 
 - [GCSE and IGCSE tutors](/tutors/gcse/): subjects, exam boards and how a preparation plan is built, for Years 10 and 11 and for pupils moving into the British system.
-
 - [A-Level tutors](/tutors/a-level/): choosing subjects with a degree in mind, predicted grades and exam preparation.
-
 - [IB tutors](/tutors/ib/): the Diploma Programme, Extended Essay, TOK and CAS.
-
 - [Revision courses](/tutors/revision-courses/): structured holiday preparation before exam season, including [Easter revision](/tutors/revision-courses/easter/).
-
 - [Homeschooling with our tutors](/tutors/homeschooling/): for a child studying outside a school, with the whole timetable built around academic and non-academic needs.
 
 If the target is a place rather than a grade, see [entrance exams for 11+, 13+ and 16+](/private-schools/entrance-exams/) and [university admissions tests](/university-admissions/admissions-tests/).
@@ -31,7 +27,7 @@ If the target is a place rather than a grade, see [entrance exams for 11+, 13+ a
 ## What our tutoring services cover
 
 | **Need** | **What it covers** |
-|----|----|
+| --- | --- |
 | School exams | GCSE and IGCSE, A-Level, IB: subject teaching, gap work, past papers |
 | School entrance | 7+, 8+, 11+, 13+ and 16+: ISEB, Quest, UKiset, CAT4, English, maths, verbal and non-verbal reasoning, sciences; assessment and interview preparation |
 | University tests | LNAT, TMUA, ESAT, TARA and UCAT for the UK; SAT, GMAT and GRE for the US and business schools |
@@ -50,19 +46,19 @@ Teachers then write a report on each subject, and an ALBION consultant adds an o
 
 Tutor recruitment is led by Jonathan Mintram, BA (Hons), CELTA: every candidate is assessed for subject expertise, teaching method and the ability to work in an academically demanding environment. Each tutor is matched to the pupil's subject, age and exam board, and your consultant explains why a particular person is being recommended.
 
-## Formats and hourly rates
+## Tuition formats 
 
 Lessons run online, one to one, in your time zone. In Oxford they can also be held in person, for families who live in or visit the UK. Tutors can travel to a family anywhere in the world, during holidays or term time.
 
-Hourly rates are given below as starting points.
+Hourly rates are provided upon request. 
 
 | **Level** | **Who it suits** | **Academic lessons** | **Entrance exam and interview preparation** |
-|----|----|----|----|
-| Academic tutor | An experienced tutor for subject support, better results and exam preparation | from £65 | not offered at this level |
-| Specialist tutor | Subject expertise plus experience preparing candidates for competitive entry | from £85 | from £110 |
-| Senior specialist tutor | Extensive teaching and admissions experience and/or exceptional academic or professional record, including study at highly selective universities where relevant | from £95 | from £150 |
+| --- | --- | --- | --- |
+| Academic tutor | An experienced tutor for subject support, better results and exam preparation | TBD | not offered at this level |
+| Specialist tutor | Subject expertise plus experience preparing candidates for competitive entry | TBD | TBD |
+| Senior specialist tutor | Extensive teaching and admissions experience and/or exceptional academic or professional record, including study at highly selective universities where relevant | TBD | TBD |
 
-All figures are per hour. The level is settled with you, weighing the goal, how competitive the application is, how complex the task is and which specialists are available. For current school subjects an academic tutor is usually enough, whereas Oxbridge or selective school entry calls for a specialist. Tutoring is paid for separately from any admissions programme.
+All rates are provided upon request. The level is settled with you, weighing the goal, how competitive the application is, how complex the task is and which specialists are available. For current school subjects an academic tutor is usually enough, whereas Oxbridge or selective school entry calls for a specialist. Tutoring is paid for separately from any admissions programme.
 
 ## When tutoring is part of an application
 
