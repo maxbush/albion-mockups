@@ -1,5 +1,6 @@
 import Link from "@/lib/navlink";
 import Image from "next/image";
+import siteImages from "@/data/site-images.json";
 import { revealDelay } from "@/lib/css";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { path } from "@/lib/site";
@@ -75,7 +76,7 @@ export default function Team({ lang }: { lang: Locale }) {
               style={{ aspectRatio: "907 / 756" }}
             >
               <Image
-                src="/images/team/team-group-office.webp"
+                src={siteImages.team_group_photo}
                 alt={groupAlt}
                 fill
                 sizes="(min-width: 1024px) 42vw, 100vw"

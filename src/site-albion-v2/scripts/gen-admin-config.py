@@ -71,6 +71,28 @@ def folder_coll(name, label, folder):
 
 # Отзывы: единый источник src/data/reviews.json — сетка на странице отзывов
 # и featured-подборка на главной читают отсюда. File collection поверх JSON.
+IMAGES_COLL = {
+    "name": "site-images",
+    "label": "Фото на главной",
+    "files": [
+        {
+            "name": "site-images-data",
+            "label": "Фотографии главной страницы",
+            "file": "src/site-albion-v2/src/data/site-images.json",
+            "format": "json",
+            "fields": [
+                {
+                    "label": "Групповое фото команды (блок «Наша команда»)",
+                    "name": "team_group_photo",
+                    "widget": "image",
+                    "hint": "Загрузите новое фото — заменится на главной. Горизонтальное, до 500 КБ.",
+                    "required": False,
+                }
+            ],
+        }
+    ],
+}
+
 REVIEWS_COLL = {
     "name": "reviews",
     "label": "Отзывы Google (главная + страница отзывов)",
@@ -198,6 +220,7 @@ for gi, (label, dirs) in enumerate(RU_GROUPS.items()):
     c = files_collection("ru", gi, label, dirs)
     if c:
         config["collections"].append(c)
+config["collections"].append(IMAGES_COLL)
 config["collections"].append(REVIEWS_COLL)
 config["collections"].append(folder_coll("blog", "RU · Блог — статьи", "src/site-albion-v2/content/ru/blog"))
 config["collections"].append(folder_coll("events", "RU · События", "src/site-albion-v2/content/ru/sobytiya"))

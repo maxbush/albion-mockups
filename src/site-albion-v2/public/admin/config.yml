@@ -1489,6 +1489,19 @@ collections:
       widget: hidden
     - name: publish
       widget: hidden
+- name: site-images
+  label: Фото на главной
+  files:
+  - name: site-images-data
+    label: Фотографии главной страницы
+    file: src/site-albion-v2/src/data/site-images.json
+    format: json
+    fields:
+    - label: Групповое фото команды (блок «Наша команда»)
+      name: team_group_photo
+      widget: image
+      hint: Загрузите новое фото — заменится на главной. Горизонтальное, до 500 КБ.
+      required: false
 - name: reviews
   label: Отзывы Google (главная + страница отзывов)
   label_singular: Отзывы
