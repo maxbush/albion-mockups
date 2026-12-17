@@ -4,6 +4,7 @@ import EnquiryForm from "@/components/forms/EnquiryForm";
 import { BlockGroup } from "@/components/content/Blocks";
 import TutorsSection from "@/components/tutors/TutorsSection";
 import { crumbsFor, pageByUrl, siloOf, type Block, type ContentPageData } from "@/lib/content";
+import { allReviews, googleRating } from "@/lib/reviews";
 import { organizationJsonLd } from "@/lib/seo";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { CONTACT, REVIEW_LINKS } from "@/lib/site";
@@ -267,13 +268,46 @@ export default function ContentPage({ page }: { page: ContentPageData }) {
               </div>
             )}
             {showReviews && (
-              <div className="mt-10 border border-ink-2/15 p-[clamp(20px,3vw,32px)]" data-reveal>
-                <p className="label">{lang === "ru" ? "Отзывы" : "Reviews"}</p>
-                <p className="mt-6 text-[16px] leading-[1.7] text-ink-2/85">
-                  <a className="link-hair" href={REVIEW_LINKS.google} target="_blank" rel="noopener noreferrer">
-                    {lang === "ru" ? "Профиль ALBION на Google" : "ALBION on Google"}
+              <div className="mt-[clamp(40px,5vw,64px)]">
+                <div className="flex flex-wrap items-end gap-x-6 gap-y-3">
+                  <span className="font-display text-[clamp(3.4rem,2.4rem+3vw,5.6rem)] leading-[0.85] font-light tracking-[-0.03em] text-brass">
+                    {googleRating}
+                  </span>
+                  <span className="pb-1">
+                    <span aria-hidden="true" className="block text-[15px] tracking-[4px] text-brass">
+                      ★★★★★
+                    </span>
+                    <span className="mt-1 block text-[12px] font-medium tracking-[0.16em] text-ink-2/80 uppercase">
+                      {lang === "ru" ? "рейтинг на Google" : "rating on Google"}
+                    </span>
+                  </span>
+                  <a className="link-hair ml-auto pb-2 text-[14px]" href={REVIEW_LINKS.google} target="_blank" rel="noopener noreferrer">
+                    {lang === "ru" ? "Все отзывы на Google" : "All reviews on Google"}
                   </a>
-                </p>
+                </div>
+                <ul className="mt-8 grid gap-7 sm:grid-cols-2">
+                  {allReviews(lang).map((r) => (
+                    <li
+                      key={r.author + r.date}
+                      className="relative border border-ink-2/12 bg-[#f1ede1] px-6 pt-8 pb-5 shadow-[0_2px_0_rgba(22,30,46,0.04),0_18px_40px_-26px_rgba(15,21,34,0.45)]"
+                      data-reveal
+                    >
+                      <span aria-hidden="true" className="absolute top-2 left-4 font-display text-[46px] leading-none font-light text-brass/80 select-none">
+                        &ldquo;
+                      </span>
+                      <blockquote className="display-italic text-[1.1rem] leading-[1.35] text-ink-2/90">{r.text}</blockquote>
+                      <footer className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-ink-2/12 pt-3">
+                        <span className="text-[12px] font-semibold tracking-[0.16em] text-ink-2/80 uppercase">{r.author}</span>
+                        <span className="flex items-center gap-2 text-[11px] tracking-[0.12em] text-ink-2/55 uppercase">
+                          <span aria-hidden="true" className="tracking-[2px] text-brass">
+                            ★★★★★
+                          </span>
+                          Google
+                        </span>
+                      </footer>
+                    </li>
+                  ))}
+                </ul>
               </div>
             )}
             {showForm && (

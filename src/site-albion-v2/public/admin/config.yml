@@ -1489,6 +1489,45 @@ collections:
       widget: hidden
     - name: publish
       widget: hidden
+- name: reviews
+  label: Отзывы Google (главная + страница отзывов)
+  label_singular: Отзывы
+  files:
+  - name: reviews-data
+    label: Список отзывов
+    file: src/site-albion-v2/src/data/reviews.json
+    format: json
+    fields:
+    - label: Рейтинг Google (крупная цифра)
+      name: rating
+      widget: string
+      hint: Как в профиле Google, например 5.0
+    - label: Отзывы
+      name: reviews
+      widget: list
+      summary: '{{fields.author}}'
+      fields:
+      - label: Автор (как в Google, напр. «Anastasia K.»)
+        name: author
+        widget: string
+      - label: Текст (англ., оригинал)
+        name: text_en
+        widget: text
+      - label: Текст (рус., если хотите перевод; пусто = показывается оригинал)
+        name: text_ru
+        widget: text
+        required: false
+      - label: Показывать на главной (максимум 4)
+        name: featured
+        widget: boolean
+        default: false
+        required: false
+      - label: Дата отзыва
+        name: date
+        widget: datetime
+        date_format: YYYY-MM-DD
+        time_format: false
+        required: false
 - name: blog
   label: RU · Блог — статьи
   label_singular: RU · Блог — статьи

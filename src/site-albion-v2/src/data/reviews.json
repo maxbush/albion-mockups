@@ -1,0 +1,33 @@
+{
+  "rating": "5.0",
+  "reviews": [
+    {
+      "author": "Anastasia K.",
+      "text_en": "Huge thank you to the ALBION team for helping my daughter prepare to get into one of the top 2% schools in the UK, she performed brilliantly and got the offer.",
+      "text_ru": "",
+      "featured": true,
+      "date": "2025-10-01"
+    },
+    {
+      "author": "Alexandra L.",
+      "text_en": "After the consultation, we had a much clearer understanding of the education pathways in the UK and the options available to us.",
+      "text_ru": "",
+      "featured": true,
+      "date": "2025-09-15"
+    },
+    {
+      "author": "Kseniya O.",
+      "text_en": "Anfisa and her team do an absolutely stellar job!",
+      "text_ru": "",
+      "featured": true,
+      "date": "2025-08-20"
+    },
+    {
+      "author": "Daria S.",
+      "text_en": "We had a very good experience with the team.",
+      "text_ru": "",
+      "featured": true,
+      "date": "2025-07-10"
+    }
+  ]
+}

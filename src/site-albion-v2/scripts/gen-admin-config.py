@@ -69,6 +69,38 @@ def folder_coll(name, label, folder):
     }
 
 
+# Отзывы: единый источник src/data/reviews.json — сетка на странице отзывов
+# и featured-подборка на главной читают отсюда. File collection поверх JSON.
+REVIEWS_COLL = {
+    "name": "reviews",
+    "label": "Отзывы Google (главная + страница отзывов)",
+    "label_singular": "Отзывы",
+    "files": [
+        {
+            "name": "reviews-data",
+            "label": "Список отзывов",
+            "file": "src/site-albion-v2/src/data/reviews.json",
+            "format": "json",
+            "fields": [
+                {"label": "Рейтинг Google (крупная цифра)", "name": "rating", "widget": "string", "hint": "Как в профиле Google, например 5.0"},
+                {
+                    "label": "Отзывы",
+                    "name": "reviews",
+                    "widget": "list",
+                    "summary": "{{fields.author}}",
+                    "fields": [
+                        {"label": "Автор (как в Google, напр. «Anastasia K.»)", "name": "author", "widget": "string"},
+                        {"label": "Текст (англ., оригинал)", "name": "text_en", "widget": "text"},
+                        {"label": "Текст (рус., если хотите перевод; пусто = показывается оригинал)", "name": "text_ru", "widget": "text", "required": False},
+                        {"label": "Показывать на главной (максимум 4)", "name": "featured", "widget": "boolean", "default": False, "required": False},
+                        {"label": "Дата отзыва", "name": "date", "widget": "datetime", "date_format": "YYYY-MM-DD", "time_format": False, "required": False},
+                    ],
+                },
+            ],
+        }
+    ],
+}
+
 RU_GROUPS = {
     # Структура повторяет меню сайта (site.ts NAV) покрывает ВСЕ контентные страницы.
     # Служебные лендинги (блог/события) и черновики — в отдельной группе внизу.
@@ -166,6 +198,7 @@ for gi, (label, dirs) in enumerate(RU_GROUPS.items()):
     c = files_collection("ru", gi, label, dirs)
     if c:
         config["collections"].append(c)
+config["collections"].append(REVIEWS_COLL)
 config["collections"].append(folder_coll("blog", "RU · Блог — статьи", "src/site-albion-v2/content/ru/blog"))
 config["collections"].append(folder_coll("events", "RU · События", "src/site-albion-v2/content/ru/sobytiya"))
 config["collections"].append(folder_coll("guides", "RU · Гиды — новые", "src/site-albion-v2/content/ru/resursy"))
