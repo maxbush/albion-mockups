@@ -16,37 +16,8 @@ media_folder: src/site-albion-v2/public/images/uploads
 public_folder: /images/uploads
 collections:
 - name: ru-group0
-  label: RU · Главная и контакты
+  label: RU · Контакты
   files:
-  - name: home
-    label: 'Британское образование для семьи: от выбора школы до MBA'
-    file: src/site-albion-v2/content/ru/index.md
-    format: yaml-frontmatter
-    preview_path: /ru/
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-    - name: url_pair
-      widget: hidden
-    - name: lang
-      widget: hidden
-    - name: page_type
-      widget: hidden
-    - name: publish
-      widget: hidden
   - name: kontakty
     label: Связаться с ALBION
     file: src/site-albion-v2/content/ru/kontakty/index.md
@@ -1689,37 +1660,8 @@ collections:
   - name: page_type
     widget: hidden
 - name: en-group20
-  label: EN · Home & contact
+  label: EN · Contact
   files:
-  - name: en-home
-    label: British education consultancy, from school entry to the MBA
-    file: src/site-albion-v2/content/en/index.md
-    format: yaml-frontmatter
-    preview_path: /
-    fields:
-    - label: Заголовок страницы (title, до ~60 знаков)
-      name: title
-      widget: string
-      required: true
-    - label: Описание (description, до ~160 знаков)
-      name: description
-      widget: text
-      required: true
-    - label: Текст страницы
-      name: body
-      widget: markdown
-      required: true
-      hint: 'Картинка: перетащите файл в редактор или кнопка вставки изображения. Заголовки разделов — ##, вопросы FAQ — ###.'
-    - name: url
-      widget: hidden
-    - name: url_pair
-      widget: hidden
-    - name: lang
-      widget: hidden
-    - name: page_type
-      widget: hidden
-    - name: publish
-      widget: hidden
   - name: en-contact
     label: Contact ALBION
     file: src/site-albion-v2/content/en/contact/index.md
